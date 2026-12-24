@@ -27,6 +27,12 @@ def _google(consulta):
     return "https://news.google.com/rss/search?" + parametros
 
 
+def _google_exterior(consulta, idioma, pais, edicion):
+    parametros = urllib.parse.urlencode(
+        {"q": consulta + " after:2026-11-24", "hl": idioma, "gl": pais, "ceid": f"{pais}:{edicion}"})
+    return "https://news.google.com/rss/search?" + parametros
+
+
 # (nombre, url). En Google News el medio viene en cada entrada.
 FUENTES = [
     (None, _google('"Los Bronces"')),
@@ -38,6 +44,16 @@ FUENTES = [
     ("CIPER Chile", "https://www.ciperchile.cl/feed/"),
     ("The Clinic", "https://www.theclinic.cl/feed/"),
     ("Diario y Radio Universidad de Chile", "https://radio.uchile.cl/feed/"),
+    # Cobertura de fuera de Chile, en español y en inglés.
+    (None, _google_exterior('Mapocho (derrame OR contaminación OR minera)', "es-419", "AR", "es-419")),
+    (None, _google_exterior('"Anglo American" Chile (derrame OR contaminación OR Mapocho)', "es", "ES", "es")),
+    (None, _google_exterior('"Anglo American" Chile (spill OR river OR water OR "Los Bronces")', "en-US", "US", "en")),
+    (None, _google_exterior('Mapocho (spill OR contamination OR pollution OR mine)', "en-GB", "GB", "en")),
+    ("Mongabay", "https://es.mongabay.com/feed/"),
+    ("Mongabay", "https://news.mongabay.com/feed/"),
+    ("BBC", "https://feeds.bbci.co.uk/mundo/rss.xml"),
+    ("The Guardian", "https://www.theguardian.com/world/chile/rss"),
+    ("MINING.COM", "https://www.mining.com/feed/"),
 ]
 
 # Redes sociales que Google News entrega como si fueran medios.
@@ -49,10 +65,14 @@ EMPRESA = re.compile(r"\b(los bronces|anglo american)\b")
 CASO = re.compile(
     r"\b(derram\w*|relaves?\w*|contamina\w*|turbi\w*|verti\w*|filtracion\w*|fuga|rotura|"
     r"sulfatos?|metales|sernageomin|sma|superintendencia del medio ambiente|"
-    r"agua potable|calidad del agua|querella|formulacion de cargos|concentrado de cobre)\b")
+    r"agua potable|calidad del agua|querella|formulacion de cargos|concentrado de cobre|"
+    r"spill\w*|pollut\w*|tailings|toxic\w*|leak\w*)\b")
 # Con la empresa nombrada bastan términos más amplios.
 CASO_EMPRESA = re.compile(
     r"\b(aguas?|rios?|incidente|emergencia|ducto|sancion\w*|denuncia\w*|medio ambient\w*)\b")
+# En inglés esos términos solo cuentan si además se habla de Chile: la empresa opera en otros países.
+CASO_INGLES = re.compile(r"\b(water|rivers?|environment\w*|lawsuit|sues?|sued|fined?|shut\w*|halt\w*|suspend\w*)\b")
+CHILE = re.compile(r"\b(chile\w*|santiago|los bronces|mapocho|maipo)\b")
 
 
 def normalizar(texto):
@@ -70,10 +90,77 @@ def es_relevante(titulo, resumen=""):
     texto = normalizar(titulo + " " + resumen)
     empresa = EMPRESA.search(texto)
     if empresa:
-        return bool(CASO.search(texto) or CASO_EMPRESA.search(texto))
+        return bool(CASO.search(texto) or CASO_EMPRESA.search(texto)
+                    or (CHILE.search(texto) and CASO_INGLES.search(texto)))
     texto = OTRO_LUGAR.sub(" ", texto)
     return bool(LUGAR.search(texto) and CASO.search(texto))
 
+
+
+# Categorías según palabras del titular (sin tildes y en minúsculas).
+TEMAS = {
+    "legales": re.compile(
+        r"\b(querell\w*|demandas?(?! de (verdura|hortaliza|lechuga|fruta|agua))|demando|tribunal\w*|justicia|judicial\w*|"
+        r"juridic\w*|corte (admite|declar\w*|de apelaciones|suprema)|fiscal(ia)?|imputad\w*|delit\w*|penal(es)?|"
+        r"multa\w*|sancion\w*|clausur\w*|cautelar\w*|recurso de proteccion|denuncia (penal|contra)|"
+        r"(tercera|nueva|presenta) denuncia|cde|abogad\w*|ley(es)?|formulacion de cargos|dolo|"
+        r"lawsuit|sues?|sued|court|prosecutors?|legal|charges|fined?|sanctions?)\b"),
+    "cientificas": re.compile(
+        r"\b(cientific\w*|ciencia|academic\w*|investigador\w*|expert[oa]s?(?! de anglo)|estudios?|"
+        r"muestr(a|as|eos?)|biolog\w*|geolog\w*|hidrogeolog\w*|ecosistema\w*|redes troficas|"
+        r"scientists?|researchers?|study|experts?|samples?)\b"),
+    "salud": re.compile(
+        r"\b(salud|sanitari[oa]s?|minsal|seremi|colmed|colegio medico|medic[oa]s?|enfermedad\w*|"
+        r"hepatic\w*|renal|neurologic\w*|ocular|agua potable|agua embotellada|health\w*|"
+        r"drinking water|tap water)\b"),
+    "alimentacion": re.compile(
+        r"\b(lechugas?|verduras?|hortalizas?|frutas?|alimentos?|alimentari[oa]|ferias? libres?|feriantes|"
+        r"ferias|agricol\w*|agricultur\w*|agro|cultivos?|riego|regad[oa]s?|cosechas?|pesca|mariscos?|"
+        r"food|lettuce|vegetables?|crops?|farm\w*|irrigat\w*)\b"),
+}
+NOMBRES_CATEGORIAS = [*TEMAS, "internacionales", "otras"]
+
+# Medios de ciencia o universidades: sus notas cuentan como científicas.
+MEDIOS_CIENTIFICOS = re.compile(r"\b(ciencia|universidad de (o'higgins|valparaiso|concepcion)|catolica de chile)\b")
+
+# Medios de fuera de Chile (nombre normalizado, completo).
+MEDIOS_EXTRANJEROS = {
+    "afp", "agencia efe", "al jazeera", "ambito", "ambito financiero", "ap news", "associated press",
+    "bbc", "bbc news", "bbc news mundo", "bloomberg", "bloomberg linea", "bloomberg.com", "clarin",
+    "cnn", "cnn en espanol", "deutsche welle", "diario el sol mendoza", "diario las americas", "dw",
+    "dw.com", "efe", "efe - agencia de noticias", "efeverde", "el comercio", "el confidencial",
+    "el economista", "el mundo", "el nacional", "el pais", "el tiempo", "el universal", "euronews",
+    "europa press", "financial times", "forbes", "france 24", "gestion", "independent en espanol",
+    "infobae", "la jornada", "la nacion argentina", "la republica", "la vanguardia", "los andes",
+    "mdz online", "mining technology", "mining weekly", "mining.com", "mongabay",
+    "noticias ambientales", "perfil", "reuters", "rfi", "rt", "rt en espanol", "s&p global", "swissinfo",
+    "swissinfo.ch", "telemundo", "telesur", "the guardian", "the independent", "the new york times",
+    "the wall street journal", "the washington post", "univision", "voz de america", "yahoo finance",
+}
+# Dominios nacionales de otros países.
+PAISES = {"ar", "au", "bo", "br", "ca", "co", "cr", "cu", "de", "ec", "es", "fr", "gt", "it", "mx",
+          "pe", "py", "uk", "us", "uy", "ve"}
+
+
+def es_de_otro_pais(sitio):
+    return sitio.rsplit(".", 1)[-1] in PAISES
+
+
+def es_internacional(noticia):
+    if normalizar(noticia["medio"]) in MEDIOS_EXTRANJEROS:
+        return True
+    sitios = (noticia.get("sitio"), urllib.parse.urlsplit(noticia["url"]).hostname)
+    return any(sitio and es_de_otro_pais(sitio) for sitio in sitios)
+
+
+def clasificar(noticia):
+    titulo = normalizar(noticia["titulo"])
+    categorias = [nombre for nombre, patron in TEMAS.items()
+                  if patron.search(titulo)
+                  or (nombre == "cientificas" and MEDIOS_CIENTIFICOS.search(normalizar(noticia["medio"])))]
+    if es_internacional(noticia):
+        categorias.append("internacionales")
+    return categorias or ["otras"]
 
 
 def limpiar(texto):
@@ -121,13 +208,20 @@ def leer_rss(contenido, medio_fijo=None):
             titulo = titulo.removesuffix(" - " + medio)
         if not (es_publicable({"titulo": titulo, "medio": medio}) and es_relevante(titulo, resumen)):
             continue
-        noticias.append({
+        noticia = {
             "id": hashlib.sha1(url.encode()).hexdigest()[:16],
             "titulo": titulo,
             "medio": medio,
             "url": url,
             "publicado": fecha.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        })
+        }
+        # Google News indica la portada del medio; su dominio ayuda a saber de qué país es.
+        origen = item.find("source")
+        if not medio_fijo and origen is not None:
+            sitio = urllib.parse.urlsplit(origen.get("url", "")).hostname
+            if sitio and es_de_otro_pais(sitio):
+                noticia["sitio"] = sitio
+        noticias.append(noticia)
     return noticias
 
 
@@ -157,6 +251,8 @@ def combinar(historial, nuevas):
             continue
         clave = clave_titulo(noticia)
         anterior = por_titulo.get(clave)
+        if anterior and "sitio" not in anterior and "sitio" in noticia and anterior["medio"] == noticia["medio"]:
+            por_titulo[clave] = anterior = {**anterior, "sitio": noticia["sitio"]}
         if anterior is None:
             if noticia["id"] in ids:
                 continue
@@ -202,7 +298,8 @@ def actualizar(fuentes=FUENTES, datos=DATOS, obtener=descargar, ahora=None):
         return 1
 
     datos.mkdir(parents=True, exist_ok=True)
-    noticias = combinar(historial, nuevas)
+    # Se clasifica todo, también lo ya guardado, por si cambiaron las reglas.
+    noticias = [{**n, "categorias": clasificar(n)} for n in combinar(historial, nuevas)]
     if noticias != historial or not ruta.exists():
         escribir_json(ruta, {"noticias": noticias})
     ahora = ahora or datetime.now(timezone.utc)

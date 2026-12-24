@@ -59,6 +59,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .filtros button { padding: .5rem 0; border-bottom: 3px solid transparent; margin-bottom: -1px; }
 .filtros button:hover { border-bottom-color: var(--linea); }
 .filtros button[aria-pressed="true"] { border-bottom-color: var(--acento); font-weight: 700; }
+.filtros span { color: var(--suave); font-weight: 400; font-variant-numeric: tabular-nums; }
 
 .fila { display: grid; row-gap: .35rem; padding-block: 1.4rem; border-bottom: 1px solid var(--linea); }
 .fecha { font-size: .875rem; font-weight: 600; line-height: 1.4; }
@@ -67,6 +68,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .dia .fila { border: 0; padding: 0; }
 .dia { padding-block: 1.25rem; border-top: 1px solid var(--linea); }
+#lista-noticias .dia:first-child { border-top: 0; }
 .dia > h3 { font: 600 .875rem/1.4 var(--sans); }
 .dia li + li { margin-top: 1rem; }
 .titular { font: 400 1.125rem/1.35 var(--serif); }

@@ -7,6 +7,10 @@ const TIPOS = {
 };
 const ESTADOS = { en_investigacion: "En investigación", en_disputa: "En disputa" };
 const NOTICIAS_POR_TANDA = 20;
+const CATEGORIAS = {
+  legales: "Legales", cientificas: "Científicas", salud: "Salud", alimentacion: "Alimentación",
+  internacionales: "Internacionales", otras: "Otras",
+};
 
 const $ = (id) => document.getElementById(id);
 
@@ -162,7 +166,10 @@ async function cargarCronologia() {
 function prepararNoticias(datos) {
   const lista = Array.isArray(datos?.noticias) ? datos.noticias : [];
   return lista
-    .map((n) => ({ titulo: texto(n?.titulo), medio: texto(n?.medio), url: urlSegura(n?.url), cuando: new Date(texto(n?.publicado)) }))
+    .map((n) => ({
+      titulo: texto(n?.titulo), medio: texto(n?.medio), url: urlSegura(n?.url), cuando: new Date(texto(n?.publicado)),
+      categorias: Array.isArray(n?.categorias) ? n.categorias : ["otras"],
+    }))
     .filter((n) => n.titulo && n.url && !Number.isNaN(n.cuando.getTime()))
     .sort((a, b) => b.cuando - a.cuando);
 }
@@ -176,6 +183,28 @@ function bloqueDia([iso, noticias]) {
   return el("div", { className: "dia" },
     el("h3", { textContent: mayuscula(diaSemana.format(diaCalendario(iso)).replace(",", "")) }),
     el("ul", {}, ...items));
+}
+
+/* Una noticia puede estar en varias categorías, así que los conteos no suman el total. */
+function pintarCategorias(noticias, alElegir) {
+  const de = (c) => (c ? noticias.filter((n) => n.categorias.includes(c)) : noticias);
+  const presentes = Object.keys(CATEGORIAS).filter((c) => de(c).length);
+  if (!presentes.length) return;
+  const caja = $("filtros-noticias");
+  const botones = ["", ...presentes].map((categoria) => {
+    const nombre = categoria ? CATEGORIAS[categoria] : "Todas";
+    const b = el("button", { type: "button" }, `${nombre} `, el("span", { textContent: String(de(categoria).length) }));
+    b.setAttribute("aria-pressed", String(!categoria));
+    b.addEventListener("click", () => {
+      botones.forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+      const filtradas = de(categoria);
+      alElegir(filtradas);
+      $("cuenta-noticias").textContent = `${filtradas.length} ${filtradas.length === 1 ? "noticia" : "noticias"}`;
+    });
+    return b;
+  });
+  caja.replaceChildren(...botones);
+  caja.hidden = false;
 }
 
 async function cargarNoticias() {
@@ -193,19 +222,25 @@ async function cargarNoticias() {
     return;
   }
   const boton = $("mas-noticias");
+  let visibles = noticias;
   let cuantas = 0;
   const mostrar = () => {
     cuantas += NOTICIAS_POR_TANDA;
     const porDia = new Map();
-    for (const n of noticias.slice(0, cuantas)) {
+    for (const n of visibles.slice(0, cuantas)) {
       const iso = isoSantiago.format(n.cuando);
       if (!porDia.has(iso)) porDia.set(iso, []);
       porDia.get(iso).push(n);
     }
     destino.replaceChildren(...[...porDia].map(bloqueDia));
-    boton.hidden = cuantas >= noticias.length;
+    boton.hidden = cuantas >= visibles.length;
   };
   boton.addEventListener("click", mostrar);
+  pintarCategorias(noticias, (filtradas) => {
+    visibles = filtradas;
+    cuantas = 0;
+    mostrar();
+  });
   mostrar();
 }
 

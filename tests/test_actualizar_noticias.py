@@ -48,7 +48,43 @@ class Pruebas(unittest.TestCase):
         self.assertEqual([n["url"] for n in noticias],
                          ["https://uno.example/balance", "https://uno.example/nota"])
         self.assertEqual(noticias[1]["publicado"], "2026-11-26T12:00:00Z")
-        self.assertEqual(set(noticias[0]), {"id", "titulo", "medio", "url", "publicado"})
+        self.assertLessEqual({"id", "titulo", "medio", "url", "publicado", "categorias"}, set(noticias[0]))
+
+    def categorias(self, titulo, medio="Medio Uno", **extra):
+        return an.clasificar({"titulo": titulo, "medio": medio, "url": "https://uno.example/x", **extra})
+
+    def test_categorias_por_tema(self):
+        casos = {
+            "Gobierno presenta querella contra Anglo American": ["legales"],
+            "Científicos toman muestras en la desembocadura del Maipo": ["cientificas"],
+            "Colegio Médico advierte riesgos para la salud": ["salud"],
+            "Piden no vender lechugas regadas por el Mapocho": ["alimentacion"],
+            "Minsal pide no comercializar verduras": ["salud", "alimentacion"],
+            "Municipio cierra el parque por el derrame": ["otras"],
+            "SNA advierte caída en la demanda de verduras": ["alimentacion"],
+        }
+        for titulo, esperadas in casos.items():
+            with self.subTest(titulo):
+                self.assertEqual(self.categorias(titulo), esperadas)
+
+    def test_internacionales_segun_el_medio(self):
+        titulo = "Derrame en el río Mapocho"
+        self.assertEqual(self.categorias(titulo, "EL PAÍS"), ["internacionales"])
+        self.assertEqual(self.categorias(titulo, "Diario X", sitio="www.diariox.com.ar"), ["internacionales"])
+        self.assertEqual(self.categorias(titulo, "CNN Chile", sitio="www.cnnchile.com"), ["otras"])
+        self.assertEqual(self.categorias(titulo, "La Nación", sitio="www.lanacion.cl"), ["otras"])
+
+    def test_relevancia_en_ingles(self):
+        self.assertTrue(an.es_relevante("Anglo American halts Chile mine after river pollution"))
+        self.assertTrue(an.es_relevante("Toxic spill turns Chile's Mapocho river green"))
+        self.assertFalse(an.es_relevante("Anglo American shuts Australian coal mine"))
+
+    def test_clasifica_lo_ya_guardado(self):
+        vieja = {"id": "1", "titulo": "Querella por el derrame en el Mapocho", "medio": "Medio",
+                 "url": "https://uno.example/x", "publicado": "2026-12-01T00:00:00Z"}
+        (self.datos / "noticias.json").write_text(json.dumps({"noticias": [vieja]}), encoding="utf-8")
+        an.actualizar([("x", "v")], self.datos, lambda url: b'<rss version="2.0"><channel/></rss>', AHORA)
+        self.assertEqual(self.noticias()[0]["categorias"], ["legales"])
 
     def test_quita_sufijo_del_medio(self):
         self.correr([(None, "google")])
