@@ -1,0 +1,703 @@
+{
+ "actualizado": "2026-12-24T16:32:00-03:00",
+ "eventos": [
+  {
+   "id": "2025-05-20-alerta-color-mapocho",
+   "fecha": "2025-05-20",
+   "hora": null,
+   "titulo": "Antecedente: denuncian color inusual en el Mapocho",
+   "descripcion": "Se denunció ante la Dirección General de Aguas un cambio de color observado en el río entre abril y mayo de 2025, en Lo Barnechea. Según la prensa, un informe de la DGA detectó altos niveles de manganeso y arsénico y los antecedentes pasaron a la SMA. La Contraloría revisa cómo se tramitó.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Contraloría amplía investigación por Anglo American y revela alerta por contaminación desde 2025",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/contraloria-amplia-investigacion-por-crisis-de-anglo-american-y-apunta-a-denuncias-desde-2025.shtml"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "Contaminación del Mapocho: Contraloría indaga alerta de mayo de 2025 por agua \"calipso fluorescente\" cerca de Los Bronces",
+     "url": "https://www.meganoticias.cl/nacional/539201-contraloria-investiga-fiscalizacion-descargas-mina-los-bronces-rio-mapocho-21-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-aguas-andinas-detiene-captacion",
+   "fecha": "2026-11-25",
+   "hora": null,
+   "titulo": "Aguas Andinas detiene captación desde el Mapocho",
+   "descripcion": "La sanitaria suspendió la toma de agua del río y abasteció al sector oriente con otras fuentes. Según la prensa, Anglo American tardó más de 10 horas en avisarle del rebalse.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "“Lo pregunté y no me supieron decir”: Anglo American tardó más de 10 horas en reportar a Aguas Andinas primer rebalse de Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/lo-pregunte-y-no-me-supieron-decir-anglo-american-tardo-mas-de-10-horas-en-reportar-a-aguas-andinas-primer-rebalse-de-los-bronces/"
+    },
+    {
+     "medio": "Canal 9",
+     "titulo": "Anglo American demoró más de 10 horas en reportar el derrame que desató la crisis en Los Bronces",
+     "url": "https://www.canal9.cl/episodios/2026/12/22/revelan-que-anglo-american-tardo-mas-de-10-horas-en-informar-rebalse-que-inicio-crisis-en-los-bronces"
+    },
+    {
+     "medio": "Energía Futura",
+     "titulo": "Los Bronces: una falla eléctrica provoca una descarga de solución de cobre al estero San Francisco y Aguas Andinas detiene tres plantas",
+     "url": "https://energiafutura.cl/noticias/los-bronces-falla-electrica-provoca-descarga-de-solucion-de-cobre-al-estero-san-francisco-y-aguas-andinas-detiene-tres-plantas"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-25-falla-electrica-rebalse",
+   "fecha": "2026-11-25",
+   "hora": "03:40",
+   "titulo": "Falla eléctrica en Los Bronces provoca rebalse de solución ácida",
+   "descripcion": "Una falla eléctrica detuvo el bombeo y rebalsó solución de proceso desde la mina de Anglo American hacia el estero San Francisco, afluente del Mapocho. El reporte de la empresa sitúa el inicio a las 03:40.",
+   "tipo": "derrame",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "SMA (SNIFA)",
+     "titulo": "Anglo American Sur S.A., Res. Ex. N°1",
+     "url": "https://snifa.sma.gob.cl/General/Descargar/2060100101657"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo American informa rebalse hacia estero en mina Los Bronces: apunta a deshielo y \"El Niño\"",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/27/anglo-american-informa-rebalse-hacia-estero-en-mina-los-bronces-apunta-a-deshielo-y-el-nino.shtml"
+    },
+    {
+     "medio": "Energía Futura",
+     "titulo": "Los Bronces: una falla eléctrica provoca una descarga de solución de cobre al estero San Francisco y Aguas Andinas detiene tres plantas",
+     "url": "https://energiafutura.cl/noticias/los-bronces-falla-electrica-provoca-descarga-de-solucion-de-cobre-al-estero-san-francisco-y-aguas-andinas-detiene-tres-plantas"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-27-descarga-planta-neutralizacion",
+   "fecha": "2026-11-27",
+   "hora": null,
+   "titulo": "Comienza descarga continua desde la planta de neutralización",
+   "descripcion": "Se inició un vertimiento continuo desde la planta. Según la SMA, el reporte de la empresa de ese día fue incompleto y tardío; según La Tercera, se había roto la conducción que alimenta el clarificador. Anglo American sostiene que entregó la información de buena fe.",
+   "tipo": "derrame",
+   "estado": "en_disputa",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+     "url": "https://www.latercera.com/pulso/noticia/las-incognitas-del-desastre-en-los-bronces-que-contamino-el-rio-mapocho/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Los tres cargos que formuló la SMA contra Anglo American",
+     "url": "https://www.t13.cl/noticia/nacional/los-tres-cargos-formulo-superintendencia-del-medio-ambiente-anglo-american-17-12-2026"
+    },
+    {
+     "medio": "Emol",
+     "titulo": "Anglo American tras formulación de cargos de la SMA: \"La información se ha entregado de buena fe\"",
+     "url": "https://www.emol.com/noticias/Economia/2026/12/17/1220317/anglo-american-responde-cargos-sma.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-volumen-estimado",
+   "fecha": "2026-11-30",
+   "hora": null,
+   "titulo": "Entre el 30 de noviembre y el 9 de diciembre se habrían vertido 241 millones de litros",
+   "descripcion": "La cifra es una estimación periodística de BioBioChile a partir de memorandos técnicos de la propia empresa. No incluye el volumen descargado entre el 3 y 4 de diciembre y no es un balance oficial.",
+   "tipo": "derrame",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Desastre en Lo Barnechea: Anglo American vertió 241 millones de litros de solución industrial al río",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/desastre-en-lo-barnechea-anglo-american-vertio-241-millones-de-litros-de-solucion-industrial-al-rio.shtml"
+    },
+    {
+     "medio": "Página 7",
+     "titulo": "La reveladora cifra en los documentos de Anglo American sobre el desastre en Lo Barnechea",
+     "url": "https://www.pagina7.cl/actualidad/la-reveladora-cifra-en-los-documentos-de-anglo-american-sobre-el-desastre-en-lo-barnechea/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-sma-primeras-medidas",
+   "fecha": "2026-12-02",
+   "hora": null,
+   "titulo": "La SMA ordena medidas urgentes y cita a ejecutivos",
+   "descripcion": "La Superintendencia del Medio Ambiente exigió reducir de inmediato las descargas, desviar la solución a otras instalaciones de la faena e informar a diario. Citó a declarar a tres ejecutivos.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "SMA",
+     "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
+     "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a tres ejecutivos de la minera",
+     "url": "https://www.df.cl/empresas/medio-ambiente/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-sma-nuevas-medidas",
+   "fecha": "2026-12-07",
+   "hora": null,
+   "titulo": "La SMA refuerza las medidas y envía antecedentes a la Fiscalía",
+   "descripcion": "Ordenó monitoreo diario de caudales y calidad del agua y un plan preventivo. El mismo día remitió al Ministerio Público los antecedentes de las descargas, según la prensa.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "\"Urgentes y transitorias\": SMA ordena nuevas medidas a Anglo American por contingencia en Los Bronces",
+     "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219365/sma-medidas-anglo-american.html"
+    },
+    {
+     "medio": "SMA",
+     "titulo": "SMA dicta medidas urgentes a Anglo American por contingencia en Los Bronces y cita a declarar a representantes de la empresa",
+     "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-captacion-sigue-suspendida",
+   "fecha": "2026-12-07",
+   "hora": null,
+   "titulo": "La captación del Mapocho sigue suspendida",
+   "descripcion": "Aguas Andinas informó que volverá a tomar agua del río cuando pueda garantizar la calidad del suministro; mientras, usa fuentes alternativas.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "Aguas Andinas mantiene suspendida la captación de agua del río Mapocho: Suministro se sostiene con fuentes alternativas",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/07/1219348/aguas-andinas-los-bronces-angloamerican.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Aguas Andinas señala que captación desde río Mapocho volverá cuando se garantice calidad de suministro",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/07/aguas-andinas-senala-que-captacion-desde-rio-mapocho-volvera-cuando-se-garantice-calidad-de-suministro.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-sma-informa-cese",
+   "fecha": "2026-12-08",
+   "hora": null,
+   "titulo": "La SMA informa que la descarga se detuvo",
+   "descripcion": "La SMA comunicó el cese del vertimiento. Los días siguientes hubo reportes de nuevas descargas y metales sobre la norma.",
+   "tipo": "derrame",
+   "estado": "en_disputa",
+   "fuentes": [
+    {
+     "medio": "The Clinic",
+     "titulo": "Superintendencia del Medio Ambiente asegura que Los Bronces detuvo su descarga de aguas contaminadas al río Mapocho",
+     "url": "https://www.theclinic.cl/2026/12/08/superintendencia-del-medio-ambiente-asegura-que-los-bronces-detuvo-su-descarga-de-aguas-contaminadas-al-rio-mapocho"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Las incógnitas del desastre en Los Bronces que contaminó el río Mapocho",
+     "url": "https://www.latercera.com/pulso/noticia/las-incognitas-del-desastre-en-los-bronces-que-contamino-el-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-contraloria-fiscaliza",
+   "fecha": "2026-12-09",
+   "hora": null,
+   "titulo": "La Contraloría inicia una fiscalización",
+   "descripcion": "Abrió de oficio una revisión sobre cómo actuaron la SMA, la Dirección General de Aguas y la Superintendencia de Servicios Sanitarios.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "El Dínamo",
+     "titulo": "Derrames en Los Bronces: Contraloría amplía indagatoria a fiscalizadores e investigará denuncia de 2025",
+     "url": "https://www.eldinamo.cl/pais/2026/12/22/derrames-en-los-bronces-contraloria-amplia-indagatoria-a-fiscalizadores-e-investigara-denuncia-de-2025/"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Contraloría amplía investigación por Anglo American y revela alerta por contaminación desde 2025",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/contraloria-amplia-investigacion-por-crisis-de-anglo-american-y-apunta-a-denuncias-desde-2025.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-denuncia-vecinos-sma",
+   "fecha": "2026-12-11",
+   "hora": null,
+   "titulo": "Vecinos y organizaciones denuncian a la empresa ante la SMA",
+   "descripcion": "Habitantes de la cuenca y la Corporación Defensa de la Cuenca del Mapocho, con apoyo de la ONG FIMA, pidieron un proceso sancionatorio. Las municipalidades de Vitacura, Las Condes y Lo Barnechea anunciaron que evaluaban acciones legales.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "El Desconcierto",
+     "titulo": "Contaminación del río Mapocho: todo lo que necesitas saber sobre lo sucedido con Los Bronces de Anglo American",
+     "url": "https://eldesconcierto.cl/medio-ambiente/contaminacion-del-rio-mapocho-todo-lo-que-necesitas-saber-lo-sucedido-los-bronces-anglo-american-n5465018"
+    },
+    {
+     "medio": "The Clinic",
+     "titulo": "Por contaminación del Río Mapocho: Vitacura, Las Condes y Lo Barnechea evalúan tomar acciones legales contra Anglo American",
+     "url": "https://www.theclinic.cl/2026/12/12/por-contaminacion-del-rio-mapocho-vitacura-las-condes-y-lo-barnechea-evaluan-tomar-acciones-legales-contra-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-sma-formula-cargos",
+   "fecha": "2026-12-17",
+   "hora": null,
+   "titulo": "La SMA formula tres cargos contra Anglo American Sur",
+   "descripcion": "Uno gravísimo, por información incompleta y fuera de plazo; uno grave, por incumplir medidas ante deshielos, y uno leve. Arriesga multas, clausura o revocación del permiso ambiental. La empresa rechaza el cargo más severo.",
+   "tipo": "autoridades",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: SMA formula cargos contra Anglo American que arriesga millonarias multas y la revocación de su permiso ambiental",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-sma-formula-cargos-contra-anglo-american-que-arriesga-millonarias-multas-y-la-revocacion-de-su-permiso-ambiental/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Los tres cargos que formuló la SMA contra Anglo American",
+     "url": "https://www.t13.cl/noticia/nacional/los-tres-cargos-formulo-superintendencia-del-medio-ambiente-anglo-american-17-12-2026"
+    },
+    {
+     "medio": "Emol",
+     "titulo": "Anglo American tras formulación de cargos de la SMA: \"La información se ha entregado de buena fe\"",
+     "url": "https://www.emol.com/noticias/Economia/2026/12/17/1220317/anglo-american-responde-cargos-sma.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-querella-modatima",
+   "fecha": "2026-12-17",
+   "hora": null,
+   "titulo": "Admiten a trámite querella de Modatima",
+   "descripcion": "La justicia tramita una querella de la organización Modatima contra la empresa por el derrame.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Canal 9",
+     "titulo": "La Justicia tramita una querella de Modatima contra Anglo American por un derrame en Los Bronces",
+     "url": "https://www.canal9.cl/episodios/2026/12/17/justicia-admite-a-tramite-querella-de-modatima-contra-anglo-american-por-derrame-en-los-bronces"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-preocupacion-maipo",
+   "fecha": "2026-12-17",
+   "hora": null,
+   "titulo": "La preocupación llega al río Maipo en San Antonio",
+   "descripcion": "El Mapocho desemboca en el Maipo, fuente relevante de agua potable para el litoral central. Autoridades de la Región de Valparaíso manifestaron inquietud por la calidad del agua.",
+   "tipo": "agua",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "Preocupación por calidad de agua en el Mapocho se extiende hasta Río Maipo en San Antonio",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/17/1220261/preocupacion-mapocho-agua-maipo.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-peritajes-pdi",
+   "fecha": "2026-12-18",
+   "hora": null,
+   "titulo": "Fiscalía y PDI hacen peritajes en Los Bronces",
+   "descripcion": "En una diligencia de cerca de nueve horas incautaron equipos electrónicos y tomaron muestras de agua.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "PDI llega a Los Bronces para incautar aparatos y servidores vinculados a comunicación entre ejecutivos",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/18/fiscalia-y-pdi-llegan-a-la-mina-los-bronces-para-investigar-contaminacion-al-rio-mapocho.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Tras operativo de la PDI en Los Bronces: Incautan equipos electrónicos y toman muestras de agua por descargas en el río Mapocho",
+     "url": "https://www.cnnchile.com/pais/operativo-pdi-los-bronces-incautan-equipos-electronicos-y-toman-muestras-agua-descargas-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-nuevo-derrame",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "titulo": "Nuevo derrame tiñe de verde el Mapocho",
+   "descripcion": "Una nueva descarga, informada en unos 340 litros por segundo, llegó al estero San Francisco. La empresa la atribuyó a una falla en el sistema de neutralización. La SMA reportó concentraciones muy altas de hierro, cobre y arsénico.",
+   "tipo": "derrame",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "El Mostrador",
+     "titulo": "El día en que el río Mapocho se tiñó de verde tras un nuevo derrame de Anglo American",
+     "url": "https://www.elmostrador.cl/noticias/pais/2026/12/19/el-dia-en-que-el-rio-mapocho-se-tino-de-verde-tras-un-nuevo-derrame-de-anglo-american/"
+    },
+    {
+     "medio": "The Clinic",
+     "titulo": "Un derrame informado por WhatsApp y altas concentraciones de arsénico y hierro: los antecedentes que llevaron a la SMA a paralizar Los Bronces por 10 días",
+     "url": "https://www.theclinic.cl/2026/12/19/un-derrame-informado-por-whatsapp-y-altas-concentraciones-de-arsenico-y-hierro-los-antecedentes-que-llevaron-a-la-sma-a-paralizar-los-bronces-por-10-dias"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-paralizacion-10-dias",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "titulo": "Paralizan Los Bronces por 10 días",
+   "descripcion": "El Segundo Tribunal Ambiental autorizó a la SMA a detener la faena por 10 días corridos (había pedido 30). La empresa dijo que acataba, aunque cuestionó la efectividad de la medida.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Tribunal Ambiental",
+     "titulo": "Por 10 días corridos: Tribunal autorizó paralización de faenas de Los Bronces",
+     "url": "https://tribunalambiental.cl/por-10-dias-corridos-tribunal-autorizo-paralizacion-de-faenas-de-los-bronces/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Tribunal Ambiental autoriza a la SMA a paralizar Los Bronces por 10 días",
+     "url": "https://www.t13.cl/noticia/nacional/tribunal-ambiental-autoriza-sma-paralizar-bronces-por-10-dias-19-12-2026"
+    },
+    {
+     "medio": "The Clinic",
+     "titulo": "Un derrame informado por WhatsApp y altas concentraciones de arsénico y hierro: los antecedentes que llevaron a la SMA a paralizar Los Bronces por 10 días",
+     "url": "https://www.theclinic.cl/2026/12/19/un-derrame-informado-por-whatsapp-y-altas-concentraciones-de-arsenico-y-hierro-los-antecedentes-que-llevaron-a-la-sma-a-paralizar-los-bronces-por-10-dias"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-alerta-sanitaria-riego",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "titulo": "Alerta sanitaria, emergencia agrícola y cierre de bocatomas",
+   "descripcion": "Salud decretó alerta sanitaria e inició un tercer sumario, Agricultura declaró emergencia agrícola en la Región Metropolitana y se cerraron 19 bocatomas de riego del Mapocho.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Alerta sanitaria y paralización de Los Bronces por 10 días tras nuevo derrame al Mapocho",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alerta-sanitaria-y-paralizacion-de-los-bronces-por-10-dias-tras-nuevo/2026-12-19/125036.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno decreta emergencia agrícola y cursa tercer sumario sanitario a Los Bronces por derrames",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-decreta-emergencia-agricola-y-cursa-tercer-sumario-sanitario-a-los-bronces-por-derrames.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-plazo-sernageomin",
+   "fecha": "2026-12-19",
+   "hora": null,
+   "titulo": "Sernageomin da plazo hasta el 22 para corregir fallas",
+   "descripcion": "Junto al Ministerio de Minería exigió medidas para evitar nuevos vertimientos, incluidas las relativas al tranque Pérez Caldera.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: Minería y Sernageomin dan hasta el 22 de diciembre a Anglo American para corregir fallas tras derrame",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-mineria-y-sernageomin-dan-hasta-el-22-de-diciembre-a-anglo-american-para-corregir-fallas-tras-derrame/"
+    },
+    {
+     "medio": "Radio Agricultura",
+     "titulo": "Los Bronces: Sernageomin exige medidas correctivas antes del 22 de diciembre",
+     "url": "https://www.radioagricultura.cl/noticias/nacional/los-bronces-sernageomin-exige-medidas-correctivas-con-plazo-hasta-el-22-de-diciembre_20261219/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-cese-en-disputa",
+   "fecha": "2026-12-20",
+   "hora": "23:51",
+   "titulo": "Empresa y SMA discrepan sobre el fin del vertimiento",
+   "descripcion": "Anglo American asegura que las descargas cesaron el domingo 20 a las 23:51. La SMA sostiene que continuaron el lunes 21 y presentó una nueva denuncia a la Fiscalía.",
+   "tipo": "derrame",
+   "estado": "en_disputa",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Anglo American confronta a la SMA: Insistió \"categóricamente\" que detuvo el último derrame",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-american-confronta-a-la-sma-insistio-categoricamente-que-detuvo/2026-12-22/142729.html"
+    },
+    {
+     "medio": "El Mostrador",
+     "titulo": "SMA desmiente a Anglo American por derrames en Los Bronces y presenta tercera denuncia a Fiscalía",
+     "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-anuncios-presidente",
+   "fecha": "2026-12-21",
+   "hora": null,
+   "titulo": "El presidente Kast anuncia sanciones y evaluaciones",
+   "descripcion": "Tras un comité de emergencia, pidió las sanciones más altas, encargó acciones judiciales al Consejo de Defensa del Estado y creó un equipo para estudiar el daño de largo plazo.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "T13",
+     "titulo": "Sanciones, fiscalizaciones y evaluaciones: Estos fueron los 9 anuncios del Presidente Kast por derrame de Los Bronces",
+     "url": "https://www.t13.cl/noticia/nacional/estos-fueron-9-anuncios-del-presidente-kast-derrame-bronces-21-12-2026"
+    },
+    {
+     "medio": "Mongabay",
+     "titulo": "Chile: tras derrames de minera británica en la cuenca del río Mapocho, Kast anuncia acciones judiciales",
+     "url": "https://es.mongabay.com/short-article/2026/12/chile-derrames-minera-contaminan-cuenca-rio-mapocho-kast-acciones-judiciales/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-cde-querella",
+   "fecha": "2026-12-21",
+   "hora": null,
+   "titulo": "El Consejo de Defensa del Estado se querella",
+   "descripcion": "Presentó una querella penal contra el gerente general de Los Bronces y la gerenta de Medio Ambiente, y una demanda por daño ambiental contra Anglo American Sur. Las responsabilidades están por determinarse.",
+   "tipo": "justicia",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "CDE se querella contra altos ejecutivos de Anglo American y solicita medidas urgentes para evitar nuevos derrames",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/22/1220654/cde-querella-ejecutivos-anglo-american.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "CDE se querella contra gerentes de Anglo American y activa demanda de reparación ambiental por contaminación desde Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/cde-se-querella-contra-gerentes-de-anglo-american-y-activa-demanda-de-reparacion-ambiental-por-contaminacion-desde-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-agua-potable-siss",
+   "fecha": "2026-12-21",
+   "hora": null,
+   "titulo": "La SISS sostiene que el agua potable es segura",
+   "descripcion": "La Superintendencia de Servicios Sanitarios informó más de 2.000 análisis desde noviembre en Las Condes, Vitacura y Lo Barnechea, y afirma que la calidad del agua distribuida no se ha visto comprometida.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Contaminación del Mapocho: SISS afirma que calidad del agua potable en Las Condes, Vitacura y Lo Barnechea está dentro de los rangos normales",
+     "url": "https://www.latercera.com/nacional/noticia/contaminacion-del-mapocho-siss-afirma-que-calidad-del-agua-potable-en-las-condes-vitacura-y-lo-barnechea-esta-dentro-de-los-rangos-normales/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "¿Es seguro tomar agua de la llave en Santiago? SISS responde ante preocupación por caso Los Bronces",
+     "url": "https://www.cnnchile.com/pais/es-seguro-tomar-agua-de-la-llave-en-santiago-siss-responde-ante-preocupacion-por-caso-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-llega-ceo",
+   "fecha": "2026-12-22",
+   "hora": null,
+   "titulo": "El director ejecutivo global de Anglo American pide disculpas",
+   "descripcion": "Duncan Wanblad llegó a Chile y se disculpó públicamente por la contaminación.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "CEO mundial de Anglo American llega al país: \"Quiero disculparme profundamente con el pueblo de Chile\"",
+     "url": "https://www.emol.com/noticias/Economia/2026/12/22/1220678/ceo-mundial-anglo-american-chile.html"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "CEO de Anglo American llega a Chile tras crisis de Los Bronces: “Quiero disculparme profundamente con el pueblo de Chile y la gente de Santiago”",
+     "url": "https://www.cnnchile.com/pais/ceo-de-anglo-american-llega-a-chile-tras-crisis-de-los-bronces-quiero-disculparme-profundamente-con-el-pueblo-de-chile-y-la-gente-de-santiago/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-sernapesca-denuncia",
+   "fecha": "2026-12-22",
+   "hora": null,
+   "titulo": "Sernapesca presenta denuncia penal",
+   "descripcion": "Advirtió acidez y metales en los ríos y posible daño a especies nativas. El servicio aún no puede precisar cuánto tiempo estuvieron expuestos los ecosistemas.",
+   "tipo": "justicia",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Sernapesca presenta denuncia por descargas de Los Bronces a río San Francisco por presencia de metales",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/sernapesca-presenta-denuncia-por-descargas-de-los-bronces-a-rio-san-francisco-por-presencia-de-metales.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Informe de Sernapesca advierte sobre acidez y metales en ríos tras descargas de Los Bronces y deriva en denuncia penal",
+     "url": "https://www.latercera.com/pulso/noticia/informe-de-sernapesca-advierte-sobre-acidez-y-metales-en-rios-tras-descargas-de-los-bronces-y-deriva-en-denuncia-penal/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-mueren-aves-peces",
+   "fecha": "2026-12-22",
+   "hora": null,
+   "titulo": "Reportan muerte de cisnes, patos y peces en laguna de Las Condes",
+   "descripcion": "El Club de Golf Los Leones, cuya laguna se alimentaba del Mapocho, informó la mortandad. La causa no está establecida.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Club de Golf Los Leones reporta muerte de cisnes, patos y peces en su laguna tras contaminación del río Mapocho",
+     "url": "https://www.df.cl/empresas/industria/club-de-golf-los-leones-reporta-muerte-de-cisnes-patos-y-peces-en-su"
+    },
+    {
+     "medio": "Radio Universidad de Chile",
+     "titulo": "Mueren cisnes, patos y peces en Club de Golf Los Leones tras derrames de Anglo American",
+     "url": "https://radio.uchile.cl/2026/12/23/mueren-cisnes-patos-y-peces-en-club-de-golf-los-leones-tras-derrames-de-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-querellas-municipales",
+   "fecha": "2026-12-22",
+   "hora": null,
+   "titulo": "Municipios anuncian querellas",
+   "descripcion": "Alcaldes advirtieron riesgo de nuevos derrames y anunciaron acciones penales. Según Ex-Ante, la Municipalidad de Santiago ya presentó una querella contra la empresa y sus directivos.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Tras reunión con ministro Mas alcaldes advierten nuevos derrames al río Mapocho y anuncian querellas",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/tras-reunion-con-ministro-mas-alcaldes-advierten-nuevos-derrames-al-rio-mapocho-y-anuncian-querellas.shtml"
+    },
+    {
+     "medio": "Ex-Ante",
+     "titulo": "Desbordes se suma a ofensiva contra Anglo American: querella",
+     "url": "https://www.ex-ante.cl/nacional/desbordes-ofensiva-contra-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ceo-declara",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "El director ejecutivo declara como imputado",
+   "descripcion": "Wanblad declaró ante la Fiscalía Metropolitana Oriente en la investigación penal. Declarar como imputado no equivale a una formalización ni a una condena.",
+   "tipo": "justicia",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "Chilevisión",
+     "titulo": "Quién es Duncan Wanblad: el CEO de Anglo American que declaró como imputado por crisis en Los Bronces",
+     "url": "https://www.chilevision.cl/noticias/nacional/quien-es-duncan-wanblad-el-ceo-de-anglo-american-que-declaro-como-imputado-por-crisis-en-los-bronces/"
+    },
+    {
+     "medio": "Minería en Línea",
+     "titulo": "CEO de Anglo American declaró como imputado en caso de contaminación hídrica Los Bronces en Chile",
+     "url": "https://mineriaenlinea.com/2026/12/ceo-de-anglo-american-declaro-como-imputado-en-caso-de-contaminacion-hidrica-los-bronces-en-chile/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-clausura-sernageomin",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Sernageomin clausura temporalmente las faenas",
+   "descripcion": "El servicio concluyó que la empresa incumplió cuatro exigencias de seguridad. Detuvo extracción y producción, salvo el manejo del agua, el control de la emergencia y la estabilidad del tranque Pérez Caldera.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "Sernageomin ordena clausura de Los Bronces tras no cumplirse exigencias de seguridad hechas a la empresa",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/23/1220839/mas-clausura-los-bronces.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "\"No cumplieron los mandatos\": Sernageomin ordena clausurar operación de Los Bronces hasta nuevo aviso",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/sernageomin-ordena-clausurar-la-operacion-de-los-bronces-hasta-cumplir-disposiciones-de-seguridad.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-humedal-maipo",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Investigan posibles daños en el humedal del río Maipo",
+   "descripcion": "El santuario de la naturaleza en la desembocadura, de unas 60 hectáreas y con más de 180 especies de aves, está bajo observación. No hay daño confirmado.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "The Clinic",
+     "titulo": "Derrames de Los Bronces amenazan al humedal Río Maipo: investigan posibles daños en santuario con más de 180 especies de aves",
+     "url": "https://www.theclinic.cl/2026/12/23/derrames-de-los-bronces-amenazan-al-humedal-rio-maipo-investigan-posibles-danos-en-santuario-con-mas-de-180-especies-de-aves"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-riesgo-racionamiento",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Se plantean escenarios de racionamiento en el sector oriente",
+   "descripcion": "Si no se reanuda la captación del Mapocho, se proyecta un déficit de agua que, según la prensa, podría afectar a unas 40 mil personas. No hay racionamiento decretado.",
+   "tipo": "agua",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "Meganoticias",
+     "titulo": "Sin el aporte del Mapocho: los escenarios de posible racionamiento de agua que podría afectar a 40 mil personas del sector oriente",
+     "url": "https://meganoticias.cl/nacional/539360-escenarios-eventual-racionamiento-agua-40-mil-personas-sector-oriente-mapocho-23-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-querella-seguridad-estado",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "El Gobierno anuncia querella por Ley de Seguridad del Estado",
+   "descripcion": "El ministro de Minería informó la acción penal contra la empresa y señaló que no hubo nuevos vertimientos en 24 horas y que las bocatomas se abrirán gradualmente. Anglo American rechaza que haya culpa o dolo.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "El Desconcierto",
+     "titulo": "Invocan Ley de Seguridad del Estado: Gobierno se querella contra Anglo American tras derrames en Los Bronces",
+     "url": "https://eldesconcierto.cl/actualidad/invocan-ley-seguridad-del-estado-gobierno-se-querella-contra-anglo-american-derrames-los-bronces-n5465230"
+    },
+    {
+     "medio": "Canal 9",
+     "titulo": "Gobierno emprenderá acciones legales contra Anglo American al amparo de la Ley de Seguridad del Estado",
+     "url": "https://www.canal9.cl/episodios/2026/12/24/gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-suspension-15-dias",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "Anglo American confirma suspensión por 15 días hábiles",
+   "descripcion": "La empresa informó que las operaciones seguirán detenidas desde el 24 de diciembre, plazo que puede extenderse o reducirse.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo American confirma suspensión de las operaciones de Los Bronces por 15 días hábiles",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/anglo-american-confirma-suspension-de-las-operaciones-de-los-bronces-por-15-dias-habiles.shtml"
+    },
+    {
+     "medio": "Sharecast",
+     "titulo": "Anglo American extends Los Bronces shutdown after toxic spill into river",
+     "url": "https://sharecast.com/news/news-and-announcements/anglo-american-extends-los-bronces-shutdown-after-toxic-spill-into-river--24503938.html"
+    }
+   ]
+  }
+ ]
+}

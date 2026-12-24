@@ -41,7 +41,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 
 | Fase | Documento | Archivos que toca | Estado |
 |---|---|---|---|
-| 1. Investigación y cronología | `docs/fase-1-cronologia.md` | `site/data/cronologia.json`, `docs/fuentes.md` | pendiente |
+| 1. Investigación y cronología | `docs/fase-1-cronologia.md` | `site/data/cronologia.json`, `docs/fuentes.md` | hecha (24-12-2026) |
 | 2. Diseño e interfaz | `docs/fase-2-diseno.md` | `site/*.html`, `site/css/`, `site/js/`, `site/fonts/` | hecha |
 | 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | pendiente |
 | 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | pendiente (después de 1 a 3) |
@@ -51,3 +51,5 @@ Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos
 Pendiente de la fase 2 (para la fase 4):
 - Revisar la página con la cronología real (se probó con datos de ejemplo): "Qué pasó" muestra el primer hecho de tipo `derrame`.
 - En `noticias.json` hay titulares que son slugs (p. ej. `querella-anglo-american-desastre-mapocho`); filtrarlos en el script.
+
+Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4 debe revisar los enlaces y cifras (ver `docs/fuentes.md`). Actualizar la cronología con hechos posteriores al 24-12.
