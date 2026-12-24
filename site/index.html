@@ -4,15 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Derrame desde Los Bronces al río Mapocho: cronología y noticias</title>
-  <meta name="description" content="Cronología con fuentes y noticias del derrame desde la mina Los Bronces al río Mapocho, afluente del Maipo. Sitio no oficial.">
+  <meta name="description" content="Agua, alimentos, mediciones, cronología con fuentes y noticias del derrame desde la mina Los Bronces al río Mapocho, afluente del Maipo. Sitio no oficial.">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231f4a63'/%3E%3C/svg%3E">
   <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/estilo.css">
-  <link rel="stylesheet" href="css/graficos.css">
-  <script src="js/app.js" defer></script>
-  <script src="js/graficos.js" defer></script>
+  <link rel="stylesheet" href="css/portada.css">
+  <script src="js/portada.js" defer></script>
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -20,10 +18,7 @@
   <header class="cabecera ancho">
     <p class="nombre">Derrame Mapocho–Maipo</p>
     <nav aria-label="Secciones">
-      <a href="#resumen">Resumen</a>
       <a href="alimentos.html">Alimentos</a>
-      <a href="#cifras">En cifras</a>
-      <a href="#cronologia">Cronología</a>
       <a href="linea-de-tiempo.html">Línea de tiempo</a>
       <a href="#noticias">Noticias</a>
       <a href="#sobre">Acerca de</a>
@@ -31,98 +26,23 @@
   </header>
 
   <main id="contenido" class="ancho">
-    <div class="portada">
-      <h1>El derrame desde Los&nbsp;Bronces al río&nbsp;Mapocho</h1>
-      <p class="bajada">Cronología con fuentes y noticias sobre el derrame desde la mina de Anglo American al Mapocho, río que desemboca en el Maipo.</p>
-      <p class="revision">Sitio no oficial. <span id="revision" aria-live="polite">Consultando la última revisión…</span></p>
-      <p class="acceso"><a href="alimentos.html">¿Qué se puede comer? Lechugas, verduras y agua →</a></p>
-      <p class="acceso"><a href="linea-de-tiempo.html">Línea de tiempo: qué se sabía y cuánto tardó cada medida →</a></p>
-      <noscript><p class="aviso">Para ver la cronología y las noticias es necesario activar JavaScript.</p></noscript>
+    <div class="entrada">
+      <h1 id="titulo">El derrame desde Los&nbsp;Bronces al río&nbsp;Mapocho</h1>
+      <p class="meta"><strong>Sitio no oficial.</strong> <span id="revision-textos"></span> Toca una pregunta para ver el detalle y las fuentes.</p>
+      <p class="meta" id="revision-noticias" aria-live="polite"></p>
+      <noscript><p>Para ver esta página es necesario activar JavaScript.</p></noscript>
     </div>
-
-    <section id="resumen" aria-labelledby="t-resumen">
-      <h2 id="t-resumen" class="oculto">Resumen</h2>
-      <div class="resumen">
-        <div>
-          <h3>Qué pasó</h3>
-          <div id="que-paso"><p class="aviso">Cargando…</p></div>
-        </div>
-        <div>
-          <h3>Lo último en la cronología</h3>
-          <div id="ultimo"><p class="aviso">Cargando…</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="cifras" aria-labelledby="t-cifras">
-      <div class="encabezado">
-        <h2 id="t-cifras">En cifras</h2>
-        <p class="nota">Mediciones y cálculos de terceros, cada uno con su fuente.</p>
-      </div>
-      <p id="g-aviso" class="aviso">Cargando las cifras…</p>
-      <div id="g-contenido" hidden>
-        <div class="grafico">
-          <h3>Cuántas veces se superó el límite de riego</h3>
-          <p class="clave">Veces sobre el límite de la norma chilena de riego (NCh 1333), el 26 de noviembre. La línea punteada marca 1, el límite; no es el límite de agua potable.</p>
-          <div id="g-metales"></div>
-          <div id="g-tabla"></div>
-          <h3 class="subtitulo">Después: valores más bajos</h3>
-          <p class="clave">Son de otros puntos y laboratorios, por lo que no muestran una evolución de los de arriba.</p>
-          <ul id="g-posteriores"></ul>
-          <p id="g-oficial" class="meta"></p>
-        </div>
-        <div class="grafico">
-          <h3>Cómo cambió la concentración en un mismo punto</h3>
-          <p class="clave">Metal total en el río Mapocho, estación Los Almendros, en mg/L. Cada punto es una muestra; la línea une solo días seguidos. La escala vertical es logarítmica: cada marca principal es diez veces la anterior.</p>
-          <div id="g-serie"></div>
-        </div>
-        <div class="grafico">
-          <h3>Por dónde pasa el agua afectada</h3>
-          <p class="clave">Esquema sin escala, de la mina al mar. Línea gruesa: tramos con mediciones sobre la norma o restricciones. Línea punteada: sin excesos informados.</p>
-          <ol id="g-rio" class="rio"></ol>
-        </div>
-        <div class="grafico">
-          <h3>Cuánto se habría vertido</h3>
-          <div id="g-volumen"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="cronologia" aria-labelledby="t-cronologia">
-      <div class="encabezado">
-        <h2 id="t-cronologia">Cronología</h2>
-        <p id="nota-cronologia" class="nota">De lo más antiguo a lo más reciente.</p>
-      </div>
-      <div id="filtros" class="filtros" role="group" aria-label="Filtrar la cronología por tema" hidden></div>
-      <p id="cuenta" class="oculto" aria-live="polite"></p>
-      <div id="eventos"><p class="aviso">Cargando la cronología…</p></div>
-    </section>
-
-    <section id="noticias" aria-labelledby="t-noticias">
-      <div class="encabezado">
-        <h2 id="t-noticias">Noticias</h2>
-        <p class="nota">Titulares de otros medios, con enlace a la publicación original.</p>
-      </div>
-      <div id="filtros-noticias" class="filtros" role="group" aria-label="Filtrar las noticias por categoría" hidden></div>
-      <p id="cuenta-noticias" class="oculto" aria-live="polite"></p>
-      <div id="lista-noticias"><p class="aviso">Cargando las noticias…</p></div>
-      <button id="mas-noticias" type="button" class="mas" hidden>Ver noticias anteriores</button>
-    </section>
-
-    <section id="sobre" aria-labelledby="t-sobre">
-      <div class="encabezado">
-        <h2 id="t-sobre">Sobre este sitio</h2>
-      </div>
-      <div class="texto">
-        <p>Este es un sitio no oficial. No pertenece a Anglo American, a ningún organismo del Estado ni a un medio de comunicación.</p>
-        <p>Las noticias se recogen de forma automática, cada hora, desde canales RSS. Solo se muestran el titular, el medio, la fecha y el enlace; que una noticia aparezca aquí no significa que su contenido haya sido verificado.</p>
-        <p>La cronología no es automática: se redacta aparte y cada hecho indica sus fuentes. Cuando algo está en investigación o en disputa, se señala. Fue preparada con asistencia de IA. Parte de las fuentes se cotejó en la página original y el resto solo se vio en titulares y resultados de búsqueda: conviene revisar la fuente original.</p>
-        <p>Las fechas y horas corresponden a Santiago de Chile.</p>
-      </div>
-    </section>
+    <div id="preguntas"><p class="meta">Cargando…</p></div>
   </main>
 
   <footer class="ancho">
+    <details id="sobre">
+      <summary>Sobre este sitio</summary>
+      <p>Este es un sitio no oficial. No pertenece a Anglo American, a ningún organismo del Estado ni a un medio de comunicación.</p>
+      <p>Las noticias se recogen de forma automática, cada hora, desde canales RSS. Solo se muestran el titular, el medio, la fecha y el enlace; que una noticia aparezca aquí no significa que su contenido haya sido verificado.</p>
+      <p>Las respuestas de la portada, la cronología y las cifras no son automáticas: se redactan aparte, con sus fuentes. Cuando algo está en investigación o en disputa, se señala. Fueron preparadas con asistencia de IA. Parte de las fuentes se cotejó en la página original y el resto solo se vio en titulares y resultados de búsqueda: conviene revisar la fuente original.</p>
+      <p>Las fechas y horas corresponden a Santiago de Chile.</p>
+    </details>
     <p><a href="https://github.com/ptflores1/derrame-mapocho-maipo">Código y datos en GitHub</a></p>
   </footer>
 </body>

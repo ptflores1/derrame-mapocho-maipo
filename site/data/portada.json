@@ -1,0 +1,28 @@
+{
+  "revisado": "2026-12-24",
+  "titulo": "El derrame desde Los Bronces al río Mapocho",
+  "preguntas": {
+    "agua": {
+      "respuesta": "La de la llave sí, según el Ministerio de Salud (24 dic).",
+      "matiz": "La del río y sus canales no: ni beber, cocinar, hacer hielo o lavar alimentos."
+    },
+    "comer": {
+      "respuesta": "No compres lechugas regadas por surcos con el Mapocho.",
+      "matiz": "Frutas sin restricciones, según Salud. Sobre otras verduras de hoja hay reparos."
+    },
+    "grave": {
+      "respuesta": "El cobre llegó a 900 veces el límite de riego y el manganeso, a 476.",
+      "matiz": "Máximos en el río Mapocho, 19 y 20 de diciembre. No es la norma de agua potable ni muestra el estado actual."
+    },
+    "estado": {
+      "respuesta": "Faena paralizada, cargos, querellas y alerta sanitaria.",
+      "matiz": "La paralización se autorizó 24 días después del primer rebalse; la SMA fiscalizó al día siguiente."
+    },
+    "cuando": {
+      "respuesta": "Empezó el 25 de noviembre con un rebalse; hubo otro derrame el 19 de diciembre."
+    },
+    "noticias": {
+      "matiz": "Se recogen solos y no están verificados."
+    }
+  }
+}

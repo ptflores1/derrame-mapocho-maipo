@@ -7,6 +7,19 @@ al río Mapocho, que desemboca en el Maipo.
 - **Noticias:** GitHub Actions (`.github/workflows/publicar.yml`) lee canales RSS cada hora con
   `scripts/actualizar_noticias.py`, guarda `site/data/noticias.json` y publica `site/`.
 - **Cronología:** `site/data/cronologia.json`, editada a mano (formato en `docs/PLAN.md`).
+- **Portada:** seis preguntas que se despliegan (`site/js/portada.js`). Lee los JSON de `site/data/` al abrir la página.
+
+## Cómo actualizar los textos de la portada
+Lo escrito a mano está en `site/data/portada.json`: el título y, por pregunta, `respuesta` (la frase grande) y `matiz`.
+
+1. Revisa **todas** las respuestas contra las fuentes vigentes (cronología, `alimentos.json`, `graficos.json`, `hitos.json`),
+   no solo la que cambia.
+2. Edita el texto y pon en `revisado` la fecha de la revisión (`AAAA-MM-DD`). La portada la muestra.
+3. Valida con `python3 -m json.tool site/data/portada.json` y publica en `main`.
+
+Las cifras de los dibujos salen solas de los otros JSON, pero las escritas dentro de `respuesta` y `matiz` (días,
+veces sobre el límite, fechas) no: corrígelas a mano. Las etiquetas "se puede tomar" y "no usar" del dibujo del agua
+están en `portada.js`; si cambia la indicación sanitaria, edítalas también.
 
 ## Cómo corregir un hecho
 1. Edita el evento en `site/data/cronologia.json`. Todo hecho necesita al menos una fuente con URL.

@@ -51,6 +51,8 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 8. Concentraciones en el tiempo | `docs/fase-8-serie-temporal.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
 | 9. Noticias clasificadas | `docs/fase-9-categorias.md` | `scripts/`, `tests/`, `site/data/noticias.json`, noticias en `site/` | hecha (24-12-2026) |
 | 10. Alimentos | `docs/fase-10-alimentos.md` | `site/alimentos.html`, `site/data/alimentos.json`, `site/js/alimentos.js`, `site/css/alimentos.css` y enlaces en `site/*.html` | hecha (24-12-2026) |
+| 11. Maquetas | `docs/fase-11-maquetas.md` | rama `maquetas` | hecha; elegida la A |
+| 12. Aplicar la maqueta A | `docs/fase-12-aplicar-maqueta-a.md` | `site/`, `README.md` | hecha (24-12-2026) |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
 
@@ -109,3 +111,9 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
   (no se encontraron).
 - Página de otra persona con una idea parecida: mapochoverde.cl (la red la bloquea; solo se vio en resultados de búsqueda).
   De ella no se copió texto, datos ni diseño.
+
+## Pendientes de la fase 12
+- Los textos de portada (`site/data/portada.json`) son un corte al 24-12 y no se actualizan solos (ver `README.md`).
+- El máximo de la serie es cobre, 900 veces el límite de riego (180 mg/L el 19-12), no manganeso (476, el 20-12): la portada
+  muestra ambos. Los dos vienen del gráfico de Diario Financiero, sin cotejo con el expediente de la SMA (ver fase 8).
+- `app.js`, `graficos.js` y `graficos.css` se reemplazaron por `portada.js` y `portada.css`.
