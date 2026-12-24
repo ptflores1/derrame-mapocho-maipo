@@ -90,5 +90,5 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 ## Pendientes de la fase 7
 - No abrieron (red del entorno): Cooperativa, El Mostrador, El Desconcierto, El Dínamo, CNN Chile, SMA, SNIFA, Tribunal Ambiental,
   Google News, entre otros. Los hechos que dependen solo de ellos siguen sin cotejar (ver `docs/fuentes.md`).
-- Comprobar el sitio publicado en GitHub Pages (se revisó en local, en 360 px y escritorio).
+- Sitio publicado comprobado en 360 px y escritorio (Pages ya está habilitado).
 - `site/data/hitos.json` y `cronologia.json` llegan hasta el 24-12; agregar hechos posteriores.
