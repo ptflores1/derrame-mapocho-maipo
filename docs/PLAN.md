@@ -51,7 +51,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 8. Concentraciones en el tiempo | `docs/fase-8-serie-temporal.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
 | 9. Noticias clasificadas | `docs/fase-9-categorias.md` | `scripts/`, `tests/`, `site/data/noticias.json`, noticias en `site/` | hecha (24-12-2026) |
 | 10. Alimentos | `docs/fase-10-alimentos.md` | `site/alimentos.html`, `site/data/alimentos.json`, `site/js/alimentos.js`, `site/css/alimentos.css` y enlaces en `site/*.html` | hecha (24-12-2026) |
-| 11. Maquetas (rama `maquetas`, no publicar) | `docs/fase-11-maquetas.md` | `maquetas/`, `docs/PLAN.md` | hecha (24-12-2026), falta que el dueño elija |
+| 11. Maquetas (rama `maquetas`, no publicar) | `docs/fase-11-maquetas.md` | `maquetas/`, `docs/PLAN.md` | hecha (24-12-2026); el dueño eligió la A |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
 
@@ -114,7 +114,7 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 ## Pendientes de la fase 11
 - `maquetas/a.html` (preguntas) y `maquetas/b.html` (río y calendario); capturas en `maquetas/capturas/`.
   Se generan con `python3 maquetas/generar.py` desde `maquetas/src/` y `site/data/`; llevan una copia de los datos de ese momento.
-- El dueño debe elegir. Falta después: llevar la elegida a `site/` (leer los JSON con `fetch`, unir las tres páginas).
+- El dueño eligió la maqueta A. Falta: llevar la elegida a `site/` (leer los JSON con `fetch`, unir las tres páginas).
 - Los textos de portada (respuestas, cifras de cada tramo) están escritos a mano en `src/a.js` y `src/b.js`:
   no se actualizan con los datos; habría que llevarlos a un JSON.
 - Probado solo en Chromium; sin lector de pantalla ni teléfono real.
