@@ -1,6 +1,41 @@
 {
  "noticias": [
   {
+   "id": "b040c3f133291cc7",
+   "titulo": "Chile: clausuran por tiempo indefinido Los Bronces por derrames de minera Anglo American",
+   "medio": "teleSUR",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PcWJyaEhEQmhkR2hocnVqUjV5UzRqM2s0dTNkOHl3ZGdla29EYnRPam14VUdGQWdEVE1DUXRYN1lrMHU0TjZ1OWZmZUhPOWNGd3ozclVILUlscXJvTW5Ua3pud01kaFhja0xINXoybk1lNGg4aTNR",
+   "publicado": "2026-12-24T20:26:45Z"
+  },
+  {
+   "id": "e2b9b4edbeae352b",
+   "titulo": "Denuncias fauna silvestre que presenta signos de afectación por contaminación río Mapocho",
+   "medio": "Home | SAG",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0dLVEI4Ul8tWi1ZOC1Oc0dwbkNMUmJQUDl3OGJhN09oU1p6bTNzSUFZY0t1X3ZZNGdmMENZeFR2Z2dINk1lUV9DTnlVOThrMmpVaVJnOU5OdmUxVGlLVk1LalRJN1g3TWpMM2RmX0FjQk9qMVg2cnpaRndrSFQwLVVnYjBqU1JEdlNFRnFzb3k4NmZ3YzhmNWRjamxhU0VVTUVTSjFfWkZoM21mZGZ3S2xKYTJENWJIWVUxODZ3",
+   "publicado": "2026-12-24T20:19:06Z"
+  },
+  {
+   "id": "90b35d485ff8258a",
+   "titulo": "Renuncian 6 expertos de Anglo American tras crisis ambiental de Los Bronces en el río Mapocho: Académica de la UdeC entre los involucrados",
+   "medio": "Sabes.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRU9pTkk4bnNSMmhLdTh5TU5FU3hKSU4xWVllSFdhNzlhMmdOTUpWaEdWN2tvOTd4RTI5ZXYzeTFEa0ROQUFwUEE1R3NUeEtCNkZXTmctOV93R0NxNXBxc0VTQWxFWUNzSUlOZURHWEM2ODMzSHFMeUpjWVk3SUFfRkJYR09QN0E2Yl9zQTJyRUEtWmlUNUs5V0FRZEoxT2I1U0ZDM2s3NndYNTg2WHBQQ3lUUDBjVE1IZTA0bjkzRmxvYmhhM1BQTENXaVVLSzI5b2JybjlUZXhvRUtfUUFGeUY5dlQ5Z1c5SU40cHBITTJ6TFJpZ2ZtQXp3",
+   "publicado": "2026-12-24T20:08:11Z"
+  },
+  {
+   "id": "087cd625c1295270",
+   "titulo": "Anglo American: Cierran mina en Chile por contaminación al río Mapocho",
+   "medio": "Diario Las Américas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczZjYng3ZjZwQmR5MU9RWmNUaXlvTzBKUnNCZVpqUmVfdWVFQUIyeko5bUlvd01SZVh5MTJ1MEFjSU5BNEk4TkV1cHhxXzRheHNreG56Mk0tUnlWZU9fSlEyWF9TeGdkZFBWR1huZUZwWnRZa2llNzQydkpQUEZ2Vl9XZjFVWklCMjZUQms3NDBkWkJ1X1R5ZDBRTUk2aXhlMGZraUJwR2ZJcFBQVHRhU2hJcGYwekJtUjhsWtIBwgFBVV95cUxNeEQ2THpWUzJJb3I4RnNISVVRZElnU0xMMVhvUGMxNjk0WWRsZm5uT2o0NmxSclZaQmRvUm5WdlhYaVZxYnpMUUlQVXFxMkYyamh0dktiMVV4VzRBNW14YXlvZW0ydGlGRmlLTElWeGhEOHU2SUF1NDRwbV83UUFYeFh5WC1oSjlGUFBVZ2FEWUp1OTNaNjJkeFZuNWRTS3ZuWGRHdlB5bTk3OGJWWkdxaGpmU3dNUXAwaVJYZVBnRE9vQQ",
+   "publicado": "2026-12-24T20:06:00Z"
+  },
+  {
+   "id": "a116efbf69cf6485",
+   "titulo": "Mapa interactivo muestra como se dispersa el manganeso en el río Mapocho por derrame de Los Bronces",
+   "medio": "elciudadano.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ01aRlE5RXZCcUROVF9UYUxiLXMwbGdUT3hRcUQtQkRCRUpMSnVXbjNwNW9PWG9JYlVpUFRsZUtwTGNUUU1TaFJJYUpfUmwyNFB5OHJWY29ZeUJVVnByRVdqSEVZR2VqaUgwREFTS0Mzb2VtVldfZFNpcl9kV1VMR2lNMFVya04xOW0yX3hJTkZzT3hDWEJGQnpSOE05MkFSSk45Y3JuaVNydDB3a29pY2tSREpxeWgxaWVVSDVJS3RhSk94RWJqTVJkQ19NeThmMmRJLTZmQQ",
+   "publicado": "2026-12-24T20:05:22Z"
+  },
+  {
    "id": "2121695e6305b8bf",
    "titulo": "Claudio Orrego: “Si falta (usar) una herramienta legal como el estado de Catástrofe, al gobierno no le puede temblar la mano”",
    "medio": "La Tercera",
@@ -286,6 +321,13 @@
    "medio": "BioBioChile",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeThmbnBSYkZKd3JqWkdsN1AxLTBfSnlfYnMwUGlndTZPUVZobFZSVmhYbGtxeE9qTllwOWdDRzhRdlRfVE81VDRUeFQ1M1dvZFExNlZZQmU3RTFMemRCQTFnT1hWNUVteUJaTlMtcnQyc3o2UEJvRDdLUEN3VHprcW1udnBOWkhoeXhqeU9LaXBUVmNDcXI3YWdfT2luMTk0LWY3UzBvMDFYM3ZRMW5yUDdCampubjZTUGF0dW9NZ1JiVUctajFZNU0wOHAzWlRwZ0w0Mm1RLWdBdldhQjBIaVhYdFJsUVkybzFKMW1PRTNwZGg2LU5MQ3dEOENUTUM4ZmYtZ3d6QWJadw",
    "publicado": "2026-12-24T16:57:20Z"
+  },
+  {
+   "id": "c4004f5594c52e80",
+   "titulo": "Gobierno querella a Anglo American por Ley de Seguridad del Estado por derrames en Los Bronces",
+   "medio": "Reporte Minero",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnNZTkhocG5jTkdhVVVVeDU3LVdOVkxTR2JldThPMHNMbGdlZjRlSXRmekNXQUNhdHZ5NkUxNTdFNF9XZXk4MUQwYm5KYW8zb2kyUDVOSldjTS1sMWQzdjVTRjZJTEhpM2tIRktuX3VtcE9yX2FEQXl0VDhPNWZHRFRHWUZIejJqQ1FIWDRYZzJKYU52VlZlcnpCTzYzWDRZV0dwV0ZPTTgwMGZwc21PVmxkSEZMay00Ri1pQw",
+   "publicado": "2026-12-24T16:57:00Z"
   },
   {
    "id": "b848c1ce2065cb82",
@@ -1399,6 +1441,13 @@
    "medio": "BioBioChile",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUjJBUDhRQ2o5a2xjbGlWTngtQnFxUjJXYkQ2MUZBTFdMZVpHRXR5TXlhWllxUHN1aVpzYVlBdTEzdEhLVWwxNkRMMGp3ZHN0ZE9YZVNnUlpCT1AySjIwb1RZZ2VLZjREZjFMYm12NGJtWEZBdldwVG00VXc3VnBxb2JXdTdlYk05Tnh0d3E3d2QydnhsZE1LYi1HazN2VHZtckNyRnJoVl9mWmptVW00TEh3aU00UE1fQlBZOE02N3oxRWkxYzMweDdBQ08yOGNZQ2FjWmtyZGxWSjNEbTIwQ1Fhb3d1ZkZHWTF1Q09EaTUzOUE0TWZwU213",
    "publicado": "2026-12-22T19:37:11Z"
+  },
+  {
+   "id": "037f8755dbd13d38",
+   "titulo": "Los Bronces: Quién es quién en la plana mayor de Anglo American en Chile y lo que investiga la SMA",
+   "medio": "Ex-ante",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ual9jX0t6aDRPZDcwNGc5bTZRX2NXbXNWcTVzRDA0Ty1IcERaVHVpcm9ZMVdFck9KYWZDSk5fTlFHc2R4TUdObzZFVGZtaVd4bGxMVHdGdWgxZ2pnZUlBazVfbzE2WHVqbUIyamJrQ0hvQi11Y0R5MmVFaVhpMGM",
+   "publicado": "2026-12-22T19:36:46Z"
   },
   {
    "id": "edfde987bf461f5f",
