@@ -1,5 +1,14 @@
 # Notas de verificación
 
+## Fase 7 (24-12-2026)
+Buena parte de las notas ya abrió y la cronología se cotejó contra ellas. Se corrigió: el número de comunas en las acciones
+legales (19 hasta ese momento, no 52), la retirada de equipos "voluntaria" en los peritajes (no se encontró) y las fuentes
+de la hora del rebalse y del cese del 20-12.
+
+Siguen sin cotejar porque ninguna de sus fuentes abrió: la declaración del director ejecutivo como imputado, el
+racionamiento que afectaría a 40 mil personas, el cierre del Parque Los Reyes y el llamado a no vender lechugas.
+Tampoco abrió la fuente propia de la querella de la Municipalidad de Santiago.
+
 ## Fase 4 (24-12-2026)
 La red del entorno volvió a bloquear todas las páginas de los medios: ninguna nota se leyó completa. La cronología se
 contrastó con resultados de búsqueda (resúmenes automáticos y titulares) y con los titulares de `noticias.json`.

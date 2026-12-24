@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T16:38:00-03:00",
+ "actualizado": "2026-12-24T23:00:00-03:00",
  "eventos": [
   {
    "id": "2025-05-20-alerta-color-mapocho",
@@ -27,7 +27,7 @@
    "fecha": "2026-11-25",
    "hora": "03:40",
    "titulo": "Falla eléctrica en Los Bronces provoca rebalse de solución ácida",
-   "descripcion": "Una falla eléctrica detuvo el bombeo y rebalsó solución de proceso desde la mina de Anglo American hacia el estero San Francisco, afluente del Mapocho. BioBioChile y Diario Constitucional sitúan el inicio a las 03:40.",
+   "descripcion": "Una falla eléctrica detuvo el bombeo y rebalsó solución de proceso desde la mina de Anglo American hacia el estero San Francisco, afluente del Mapocho. El Consejo de Defensa del Estado, citado por La Tercera, sitúa el rebalse a las 03:40.",
    "tipo": "derrame",
    "estado": "confirmado",
    "fuentes": [
@@ -50,6 +50,11 @@
      "medio": "Diario Constitucional",
      "titulo": "Falló la electricidad en Los Bronces y el río Mapocho entró en crisis: la cronología, paso a paso",
      "url": "https://www.diarioconstitucional.cl/ambiental/fallo-la-electricidad-en-los-bronces-y-el-rio-mapocho-entro-en-crisis-la-cronologia-paso-a-paso"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American tardó más de 10 horas en reportar a Aguas Andinas",
+     "url": "https://www.latercera.com/nacional/noticia/lo-pregunte-y-no-me-supieron-decir-anglo-american-tardo-mas-de-10-horas-en-reportar-a-aguas-andinas-primer-rebalse-de-los-bronces/"
     }
    ]
   },
@@ -144,6 +149,11 @@
      "medio": "Meganoticias",
      "titulo": "Aguas Andinas paraliza seis plantas de agua potable por problemas en el río Mapocho: ¿Qué pasa con el suministro?",
      "url": "https://meganoticias.cl/nacional/537743-aguas-andinas-paraliza-seis-plantas-de-agua-potable-por-anomalias-en-calidad-del-agua-de-rio-mapocho-por-actividad-minera-los-bronces-01-12-2026.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "La cronología del desastre y que Kast abordó 26 días después",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/la-cronologia-del-desastre-ambiental-de-anglo-american-en-el-mapocho-y-que-kast-abordo-26-dias-despues.shtml"
     }
    ]
   },
@@ -215,7 +225,7 @@
    "fecha": "2026-12-08",
    "hora": null,
    "titulo": "La SMA informa que la descarga se detuvo",
-   "descripcion": "El superintendente informó que se constató descarga cero. El cese fue temporal: después la SMA constató una nueva descarga, el 11 de diciembre, y se reportaron otras en los días siguientes.",
+   "descripcion": "El superintendente informó que se constató descarga cero. El cese fue temporal: después se informaron nuevas descargas y filtraciones, una de ellas constatada por la SMA en una fiscalización.",
    "tipo": "derrame",
    "estado": "confirmado",
    "fuentes": [
@@ -275,6 +285,11 @@
      "medio": "El Desconcierto",
      "titulo": "Nueva denuncia contra Anglo American: vecinos del Mapocho acuden a la SMA y piden sanciones urgentes",
      "url": "https://eldesconcierto.cl/medio-ambiente/nueva-denuncia-contra-anglo-american-vecinos-del-mapocho-acuden-la-sma-y-piden-sanciones-urgentes-n5464861"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
     }
    ]
   },
@@ -351,7 +366,7 @@
    "fecha": "2026-12-18",
    "hora": null,
    "titulo": "Fiscalía y PDI hacen peritajes en Los Bronces",
-   "descripcion": "En una diligencia de cerca de nueve horas tomaron muestras de agua y retiraron equipos electrónicos, que según la PDI fueron entregados voluntariamente.",
+   "descripcion": "En una diligencia de cerca de nueve horas tomaron muestras de agua e incautaron equipos informáticos.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [
@@ -369,6 +384,11 @@
      "medio": "El Dínamo",
      "titulo": "",
      "url": "https://eldinamo.cl/pais/2026/12/18/contaminacion-en-rio-mapocho-fiscalia-y-pdi-concretan-allanamiento-en-los-bronces"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "La agenda de Kast en pleno desastre ambiental",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/de-ceremonias-religiosas-a-una-gira-al-norte-la-agenda-de-kast-en-pleno-desastre-ambiental-los-bronces.shtml"
     }
    ]
   },
@@ -471,7 +491,7 @@
    "fecha": "2026-12-20",
    "hora": null,
    "titulo": "Empresa y SMA discrepan sobre el fin del vertimiento",
-   "descripcion": "Anglo American asegura que las descargas cesaron la noche del domingo 20. La SMA sostiene que continuaban el lunes 21 y presentó una tercera denuncia a la Fiscalía.",
+   "descripcion": "Anglo American asegura que las descargas cesaron el domingo 20 a las 23:51. El superintendente del Medio Ambiente señaló que una fiscalización del lunes 21 constató que continuaban.",
    "tipo": "derrame",
    "estado": "en_disputa",
    "fuentes": [
@@ -489,6 +509,11 @@
      "medio": "24 Horas",
      "titulo": "SMA acusa a Anglo American de entregar información falsa: descargas continuaban pese a anuncio de suspensión",
      "url": "https://www.24horas.cl/actualidad/nacional/sma-acusa-a-anglo-american-de-entregar-informacion-falsa"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Informe de Sernapesca advierte sobre acidez y metales en ríos",
+     "url": "https://www.latercera.com/pulso/noticia/informe-de-sernapesca-advierte-sobre-acidez-y-metales-en-rios-tras-descargas-de-los-bronces-y-deriva-en-denuncia-penal/"
     }
    ]
   },
@@ -565,7 +590,7 @@
    "fecha": "2026-12-21",
    "hora": null,
    "titulo": "Gobierno Regional y municipios anuncian acciones legales",
-   "descripcion": "El gobernador Claudio Orrego anunció acciones del Gobierno Regional y los 52 municipios de la región. Vitacura, Las Condes y Lo Barnechea, y también Santiago, presentaron querellas; Providencia anunció que se sumaría a la de las tres primeras.",
+   "descripcion": "El gobernador Claudio Orrego anunció acciones legales coordinadas del Gobierno Regional y municipios de la región, que hasta entonces sumaban 19 comunas según BioBioChile. Vitacura, Las Condes y Lo Barnechea, y también Santiago, presentaron querellas; Providencia anunció que se sumaría a la de las tres primeras.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [

@@ -90,3 +90,6 @@ footer { border-top: 1px solid var(--linea); padding-block: 1.25rem 2.5rem; font
   .repetida { visibility: hidden; }
   .texto, .mas { margin-left: calc(var(--columna) + var(--calle)); }
 }
+
+.acceso { margin-top: 1rem; }
+.acceso a { display: inline-block; padding: .6rem .9rem; border: 2px solid var(--acento); font-weight: 600; text-decoration: none; }

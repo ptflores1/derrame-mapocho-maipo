@@ -1,0 +1,29 @@
+nav a[aria-current="page"] { font-weight: 700; }
+
+/* Mapa del mes: un solo color de acento; el tipo se lee por el carril y su nombre. */
+.mapa { display: grid; gap: 1rem; }
+.carril-nombre { font-size: .8125rem; font-weight: 600; margin-bottom: .3rem; }
+.pista { display: grid; grid-template-columns: repeat(var(--dias), minmax(0, 1fr)); }
+.carril .pista { height: 2rem; background: repeating-linear-gradient(to right, #f1f1f1 0, #f1f1f1 1px, transparent 1px, transparent calc(100% / var(--dias))); border-bottom: 1px solid var(--linea); }
+.marca { display: block; grid-row: 1; margin: 0 1px 4px; border-radius: 2px 2px 0 0; min-width: 0; }
+.marca.vertido { background: var(--acento); }
+.marca.intermitente { background: repeating-linear-gradient(135deg, var(--acento) 0, var(--acento) 2px, #fff 2px, #fff 5px); border: 1px solid var(--acento); }
+.marca.estado { background: var(--texto); }
+.marca.justicia { background: #fff; border: 2px solid var(--texto); }
+.marca:hover { filter: brightness(1.4); }
+.eje { font-size: .75rem; color: var(--suave); margin-top: -.6rem; }
+.eje .fin { text-align: right; }
+.lectura { margin-top: .9rem; min-height: 3.2em; font-size: .875rem; color: var(--suave); border-left: 3px solid var(--acento); padding-left: .75rem; }
+
+.plazos li { padding-block: .55rem; border-bottom: 1px solid var(--linea); }
+.plazo-texto { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; font-size: .9375rem; }
+.plazo-texto a { color: var(--texto); text-decoration-color: #9a9a9a; }
+.plazo-dias { color: var(--suave); white-space: nowrap; }
+.plazo-dias strong { color: var(--texto); }
+.riel { margin-top: .35rem; height: .5rem; }
+.barra { display: block; height: 100%; min-width: 3px; background: var(--acento); border-radius: 0 4px 4px 0; }
+
+.rotulo { font-size: .8125rem; font-weight: 600; color: var(--suave); margin-bottom: .2rem; }
+.fila:target { background: #f2f4f6; }
+.fila { scroll-margin-top: 1rem; }
+.dia-texto { display: block; }

@@ -46,7 +46,8 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | hecha (falta habilitar Pages) |
 | 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | hecha (24-12-2026), sin leer las notas completas |
 | 5. Visualizaciones | `docs/fase-5-graficos.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
-| 6. Línea de tiempo (rama aparte) | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | pendiente |
+| 6. Línea de tiempo | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | hecha (24-12-2026); publicada en la fase 7 |
+| 7. Publicar la línea de tiempo y verificar hechos | `docs/fase-7-publicar-linea.md` | `site/`, `docs/` | hecha (24-12-2026) |
 | 8. Concentraciones en el tiempo | `docs/fase-8-serie-temporal.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
@@ -85,3 +86,9 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 - Faltan 25-11 a 2-12, 7 y 8-12, y todo lo posterior al 20-12 (SMA; resúmenes de búsqueda citan 4,80 y 3,30 mg/L el 21 y 22).
 - Serie del manganeso disuelto en la bocatoma San Enrique (umbral 0,6 mg/L): solo hay valores sueltos (0,95 el 23-12;
   0,83 y 0,795 el 24-12). La tienen SISS, Aguas Andinas y gob.cl/reportemapocho.
+
+## Pendientes de la fase 7
+- No abrieron (red del entorno): Cooperativa, El Mostrador, El Desconcierto, El Dínamo, CNN Chile, SMA, SNIFA, Tribunal Ambiental,
+  Google News, entre otros. Los hechos que dependen solo de ellos siguen sin cotejar (ver `docs/fuentes.md`).
+- Comprobar el sitio publicado en GitHub Pages (se revisó en local, en 360 px y escritorio).
+- `site/data/hitos.json` y `cronologia.json` llegan hasta el 24-12; agregar hechos posteriores.
