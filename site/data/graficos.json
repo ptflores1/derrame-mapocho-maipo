@@ -1,0 +1,362 @@
+{
+ "actualizado": "2026-12-24",
+ "metales": {
+  "norma": "NCh 1333/1987, requisitos para aguas de riego",
+  "ph_minimo": 5.5,
+  "ph_maximo": 9,
+  "puntos": [
+   {
+    "id": 1,
+    "curso": "Río San Francisco",
+    "lugar": "Camino La Disputada",
+    "fecha": "2026-11-26",
+    "hora": "15:21",
+    "quien": "Laboratorio AirTestLab, por encargo de la Municipalidad de Lo Barnechea",
+    "url": "https://lobarnechea.cl/Noticias/estudio-encargado-por-la-municipalidad-detecta-siete-metales-por-sobre-los-limites-para-aguas-de-riego-en-la-cuenca-del-rio-mapocho/",
+    "ph": 3.81,
+    "mediciones": [
+     {
+      "metal": "Manganeso",
+      "valor": 10.9,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 54.5
+     },
+     {
+      "metal": "Cobre",
+      "valor": 8.416,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 42.1
+     },
+     {
+      "metal": "Cadmio",
+      "valor": 0.101,
+      "unidad": "mg/L",
+      "limite": 0.01,
+      "veces": 10.1
+     },
+     {
+      "metal": "Hierro",
+      "valor": 36.6,
+      "unidad": "mg/L",
+      "limite": 5,
+      "veces": 7.3
+     },
+     {
+      "metal": "Cobalto",
+      "valor": 0.315,
+      "unidad": "mg/L",
+      "limite": 0.05,
+      "veces": 6.3
+     },
+     {
+      "metal": "Aluminio",
+      "valor": 15.09,
+      "unidad": "mg/L",
+      "limite": 5,
+      "veces": 3.0
+     },
+     {
+      "metal": "Zinc",
+      "valor": 3.57,
+      "unidad": "mg/L",
+      "limite": 2,
+      "veces": 1.8
+     },
+     {
+      "metal": "Níquel",
+      "valor": 0.253,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 1.3
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "curso": "Río San Francisco",
+    "lugar": "Camino a Farellones 40601",
+    "fecha": "2026-11-26",
+    "hora": "16:09",
+    "quien": "Laboratorio AirTestLab, por encargo de la Municipalidad de Lo Barnechea",
+    "url": "https://lobarnechea.cl/Noticias/estudio-encargado-por-la-municipalidad-detecta-siete-metales-por-sobre-los-limites-para-aguas-de-riego-en-la-cuenca-del-rio-mapocho/",
+    "ph": 6.92,
+    "mediciones": [
+     {
+      "metal": "Manganeso",
+      "valor": 7.254,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 36.3
+     },
+     {
+      "metal": "Cobre",
+      "valor": 5.882,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 29.4
+     },
+     {
+      "metal": "Cadmio",
+      "valor": 0.096,
+      "unidad": "mg/L",
+      "limite": 0.01,
+      "veces": 9.6
+     },
+     {
+      "metal": "Hierro",
+      "valor": 38.49,
+      "unidad": "mg/L",
+      "limite": 5,
+      "veces": 7.7
+     },
+     {
+      "metal": "Cobalto",
+      "valor": 0.236,
+      "unidad": "mg/L",
+      "limite": 0.05,
+      "veces": 4.7
+     },
+     {
+      "metal": "Aluminio",
+      "valor": 9.542,
+      "unidad": "mg/L",
+      "limite": 5,
+      "veces": 1.9
+     },
+     {
+      "metal": "Zinc",
+      "valor": 3.964,
+      "unidad": "mg/L",
+      "limite": 2,
+      "veces": 2.0
+     },
+     {
+      "metal": "Níquel",
+      "valor": 0.225,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 1.1
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "curso": "Río Mapocho",
+    "lugar": "Camino El Bajo 17300",
+    "fecha": "2026-11-26",
+    "hora": "16:51",
+    "quien": "Laboratorio AirTestLab, por encargo de la Municipalidad de Lo Barnechea",
+    "url": "https://lobarnechea.cl/Noticias/estudio-encargado-por-la-municipalidad-detecta-siete-metales-por-sobre-los-limites-para-aguas-de-riego-en-la-cuenca-del-rio-mapocho/",
+    "ph": 6.83,
+    "mediciones": [
+     {
+      "metal": "Manganeso",
+      "valor": 1.542,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 7.7
+     },
+     {
+      "metal": "Cobre",
+      "valor": 1.806,
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": 9.0
+     },
+     {
+      "metal": "Cadmio",
+      "valor": 0.088,
+      "unidad": "mg/L",
+      "limite": 0.01,
+      "veces": 8.8
+     },
+     {
+      "metal": "Hierro",
+      "valor": 42.07,
+      "unidad": "mg/L",
+      "limite": 5,
+      "veces": 8.4
+     },
+     {
+      "metal": "Cobalto",
+      "valor": 0.112,
+      "unidad": "mg/L",
+      "limite": 0.05,
+      "veces": 2.2
+     },
+     {
+      "metal": "Aluminio",
+      "valor": 7.095,
+      "unidad": "mg/L",
+      "limite": 5,
+      "veces": 1.4
+     },
+     {
+      "metal": "Zinc",
+      "valor": 2.955,
+      "unidad": "mg/L",
+      "limite": 2,
+      "veces": 1.5
+     },
+     {
+      "metal": "Níquel",
+      "valor": "<0,200",
+      "unidad": "mg/L",
+      "limite": 0.2,
+      "veces": null
+     }
+    ]
+   }
+  ]
+ },
+ "posteriores": [
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.83,
+   "unidad": "mg/L",
+   "fecha": "2026-12-24",
+   "fecha_es": "informada",
+   "punto": "Río Mapocho, captación de San Enrique",
+   "quien": "Gobierno (ministro de Minería), sobre el último reporte de agua potable",
+   "texto": "Es unas 4 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El Gobierno dijo que es el valor más bajo desde el inicio de la emergencia.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/ministro-mas-anuncia-apertura-gradual-de-bocatomas-de-riego-del-mapocho-tras-crisis-en-los-bronces.shtml",
+   "medio": "BioBioChile"
+  },
+  {
+   "titulo": "Bocatoma del canal Mallarauco",
+   "valor": "Bajo el límite de riego",
+   "unidad": "(metales pesados)",
+   "fecha": "2026-12-24",
+   "fecha_es": "informada",
+   "punto": "Canal Mallarauco",
+   "quien": "Gobierno",
+   "texto": "Cuatro días seguidos bajo los límites de riego, según el Gobierno, que anunció su reapertura.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/ministro-mas-anuncia-apertura-gradual-de-bocatomas-de-riego-del-mapocho-tras-crisis-en-los-bronces.shtml",
+   "medio": "BioBioChile"
+  },
+  {
+   "titulo": "Muestra en Peñaflor",
+   "valor": "Casi 4",
+   "unidad": "veces el límite de riego (manganeso)",
+   "fecha": "2026-12-23",
+   "fecha_es": "publicada",
+   "punto": "Río Mapocho, puente Pelvín, Peñaflor",
+   "quien": "Académicos de la Universidad Católica, para T13",
+   "texto": "En la misma muestra, el hierro superaba el límite más de tres veces y el cobre más de una vez y media. La nota no informa el día de la toma.",
+   "url": "https://www.t13.cl/noticia/nacional/los-metales-encontraron-medicion-agua-del-rio-mapocho-23-12-2026",
+   "medio": "T13"
+  }
+ ],
+ "reporte_oficial": {
+  "url": "https://www.gob.cl/reportemapocho/"
+ },
+ "tramos": [
+  {
+   "nombre": "Mina Los Bronces",
+   "lugar": "Cordillera, Lo Barnechea",
+   "afectado": true,
+   "origen": true,
+   "texto": "El 25 de noviembre una falla eléctrica en las bombas provocó el rebalse de solución de proceso. Hubo nuevas descargas en diciembre.",
+   "fuentes": [
+    {
+     "medio": "Energía Futura",
+     "titulo": "Una falla eléctrica provoca una descarga de solución de cobre al estero San Francisco",
+     "url": "https://energiafutura.cl/noticias/los-bronces-falla-electrica-provoca-descarga-de-solucion-de-cobre-al-estero-san-francisco-y-aguas-andinas-detiene-tres-plantas"
+    }
+   ]
+  },
+  {
+   "nombre": "Estero y río San Francisco",
+   "lugar": "Lo Barnechea",
+   "afectado": true,
+   "texto": "Recibe las descargas. El 26 de noviembre, dos puntos tenían ocho metales sobre el límite de riego; en el primero, el pH era 3,81.",
+   "fuentes": [
+    {
+     "medio": "Municipalidad de Lo Barnechea",
+     "titulo": "Estudio detecta siete metales por sobre los límites para aguas de riego",
+     "url": "https://lobarnechea.cl/Noticias/estudio-encargado-por-la-municipalidad-detecta-siete-metales-por-sobre-los-limites-para-aguas-de-riego-en-la-cuenca-del-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "nombre": "Río Mapocho en la zona oriente y centro",
+   "lugar": "Desde la unión con el río Molina, por Santiago",
+   "afectado": true,
+   "texto": "Siete metales sobre el límite de riego en Camino El Bajo el 26 de noviembre. Aguas Andinas detuvo preventivamente tres plantas de agua potable.",
+   "fuentes": [
+    {
+     "medio": "Municipalidad de Lo Barnechea",
+     "titulo": "Estudio detecta siete metales por sobre los límites para aguas de riego",
+     "url": "https://lobarnechea.cl/Noticias/estudio-encargado-por-la-municipalidad-detecta-siete-metales-por-sobre-los-limites-para-aguas-de-riego-en-la-cuenca-del-rio-mapocho/"
+    },
+    {
+     "medio": "Energía Futura",
+     "titulo": "Aguas Andinas detiene tres plantas",
+     "url": "https://energiafutura.cl/noticias/los-bronces-falla-electrica-provoca-descarga-de-solucion-de-cobre-al-estero-san-francisco-y-aguas-andinas-detiene-tres-plantas"
+    }
+   ]
+  },
+  {
+   "nombre": "Río Mapocho aguas abajo",
+   "lugar": "Padre Hurtado, Peñaflor, Talagante; canales hacia Curacaví y María Pinto",
+   "afectado": true,
+   "texto": "Se cerraron 19 bocatomas de riego y Talagante clausuró campings. El 24 de diciembre comenzó la reapertura gradual, con el canal Mallarauco.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Alcaldes de la RM advierten impacto ambiental y económico",
+     "url": "https://www.latercera.com/nacional/noticia/alcaldes-de-la-rm-advierten-impacto-ambiental-y-economico-por-contaminacion-del-rio-mapocho-y-exigen-respuestas-al-gobierno/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Talagante advierte que agricultores perderán toda su siembra",
+     "url": "https://www.t13.cl/noticia/nacional/talagante-advierte-agricultores-perderan-toda-su-siembra-por-contaminacion-del-20-12-2026"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Ministro Mas anuncia reapertura gradual de bocatomas de riego del Mapocho",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/ministro-mas-anuncia-apertura-gradual-de-bocatomas-de-riego-del-mapocho-tras-crisis-en-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "nombre": "Río Maipo",
+   "lugar": "Recibe al Mapocho y sigue hacia la Región de Valparaíso",
+   "afectado": false,
+   "texto": "Al 21 de diciembre, las mediciones de manganeso se mantenían en rangos normales, según Esval y las autoridades regionales. Expertos advertían que los metales podrían acumularse.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Preocupación en Valparaíso por vertimientos en Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/21/preocupacion-en-valparaiso-por-vertimientos-en-los-bronces-alertan-posible-dano-a-ecosistemas-marinos.shtml"
+    }
+   ]
+  },
+  {
+   "nombre": "Humedal y mar",
+   "lugar": "Desembocadura del Maipo, San Antonio y Santo Domingo",
+   "afectado": false,
+   "texto": "Hay preocupación por el humedal y el ecosistema marino. No encontramos un daño confirmado.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Preocupación en Valparaíso por vertimientos en Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/21/preocupacion-en-valparaiso-por-vertimientos-en-los-bronces-alertan-posible-dano-a-ecosistemas-marinos.shtml"
+    }
+   ]
+  }
+ ],
+ "volumen": {
+  "valor": 241574400,
+  "unidad": "litros",
+  "desde": "2026-11-30",
+  "hasta": "2026-12-09",
+  "piscina_litros": 2500000,
+  "punto": "Descargas al río San Francisco",
+  "quien": "Cálculo de BioBioChile a partir de cuatro memorandos técnicos de Anglo American",
+  "medio": "BioBioChile",
+  "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/desastre-en-lo-barnechea-anglo-american-vertio-241-millones-de-litros-de-solucion-industrial-al-rio.shtml"
+ }
+}

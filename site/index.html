@@ -10,7 +10,9 @@
   <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/graficos.css">
   <script src="js/app.js" defer></script>
+  <script src="js/graficos.js" defer></script>
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -19,6 +21,7 @@
     <p class="nombre">Derrame Mapocho–Maipo</p>
     <nav aria-label="Secciones">
       <a href="#resumen">Resumen</a>
+      <a href="#cifras">En cifras</a>
       <a href="#cronologia">Cronología</a>
       <a href="#noticias">Noticias</a>
       <a href="#sobre">Acerca de</a>
@@ -43,6 +46,35 @@
         <div>
           <h3>Lo último en la cronología</h3>
           <div id="ultimo"><p class="aviso">Cargando…</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cifras" aria-labelledby="t-cifras">
+      <div class="encabezado">
+        <h2 id="t-cifras">En cifras</h2>
+        <p class="nota">Mediciones y cálculos de terceros, cada uno con su fuente.</p>
+      </div>
+      <p id="g-aviso" class="aviso">Cargando las cifras…</p>
+      <div id="g-contenido" hidden>
+        <div class="grafico">
+          <h3>Cuántas veces se superó el límite de riego</h3>
+          <p class="clave">Veces sobre el límite de la norma chilena de riego (NCh 1333), el 26 de noviembre. La línea punteada marca 1, el límite; no es el límite de agua potable.</p>
+          <div id="g-metales"></div>
+          <div id="g-tabla"></div>
+          <h3 class="subtitulo">Después: valores más bajos</h3>
+          <p class="clave">Son de otros puntos y laboratorios, por lo que no muestran una evolución de los de arriba.</p>
+          <ul id="g-posteriores"></ul>
+          <p id="g-oficial" class="meta"></p>
+        </div>
+        <div class="grafico">
+          <h3>Por dónde pasa el agua afectada</h3>
+          <p class="clave">Esquema sin escala, de la mina al mar. Línea gruesa: tramos con mediciones sobre la norma o restricciones. Línea punteada: sin excesos informados.</p>
+          <ol id="g-rio" class="rio"></ol>
+        </div>
+        <div class="grafico">
+          <h3>Cuánto se habría vertido</h3>
+          <div id="g-volumen"></div>
         </div>
       </div>
     </section>

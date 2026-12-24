@@ -1,0 +1,43 @@
+/* Sección "En cifras" */
+#cifras h3 { font: 600 1.3125rem/1.3 var(--serif); margin-bottom: .35rem; }
+#cifras h4 { font: 700 .9375rem/1.4 var(--sans); }
+.grafico + .grafico { margin-top: 3rem; border-top: 1px solid var(--linea); padding-top: 1.5rem; }
+.grafico > p, .grafico > div > p, .grafico > details, #g-tabla { max-width: 44rem; }
+.clave { color: var(--suave); font-size: .9375rem; margin-bottom: .5rem; }
+
+.barras { font-size: .875rem; max-width: 44rem; }
+.barras li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) 2.75rem; align-items: center; column-gap: .6rem; height: 1.5rem; }
+.pista { position: relative; align-self: stretch; border-left: 1px solid #9a9a9a; }
+.pista::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--limite); border-left: 1px dashed var(--texto); z-index: 1; }
+.barra { position: absolute; left: 0; top: .375rem; height: .75rem; background: var(--acento); border-radius: 0 4px 4px 0; }
+.cifra { text-align: right; font-variant-numeric: tabular-nums; }
+
+details { margin-block: 1rem .25rem; font-size: .875rem; }
+summary { cursor: pointer; color: var(--acento); padding-block: .25rem; }
+.tabla { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 30rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: .35rem .5rem; border-bottom: 1px solid var(--linea); }
+th:first-child { text-align: left; padding-left: 0; }
+
+.subtitulo { margin-top: 2rem; }
+.valor { font: 600 1.125rem/1.35 var(--serif); margin-block: .15rem; }
+
+.rio li { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); column-gap: .9rem; }
+.rio li > div { padding-bottom: 1.5rem; }
+.lugar { margin: 0 0 .25rem; }
+.trazo { width: 24px; height: 100%; overflow: visible; }
+.cauce { stroke: var(--acento); stroke-width: 5; }
+.cauce.tenue { stroke: #9a9a9a; stroke-width: 2; stroke-dasharray: 4 4; }
+.hito { fill: var(--fondo); stroke: var(--acento); stroke-width: 3; }
+.hito.tenue { stroke: #8a8a8a; }
+.mina { fill: var(--texto); }
+
+.gran-cifra { font: 600 clamp(1.75rem, 6vw, 2.5rem)/1.15 var(--serif); margin-bottom: .35rem; }
+.piscinas { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; max-width: 22rem; margin-block: 1rem; }
+.piscinas span { aspect-ratio: 2 / 1; background: #e6e6e6; }
+.piscinas i { display: block; height: 100%; background: var(--acento); }
+
+@media (min-width: 46rem) {
+  #g-metales .fila { padding-block: 1rem; }
+  .grafico > .clave, .grafico > h3, #g-tabla, .rio, #g-volumen, #g-oficial { margin-left: calc(var(--columna) + var(--calle)); }
+}

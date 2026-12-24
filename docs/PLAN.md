@@ -45,7 +45,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 2. Diseño e interfaz | `docs/fase-2-diseno.md` | `site/*.html`, `site/css/`, `site/js/`, `site/fonts/` | hecha |
 | 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | hecha (falta habilitar Pages) |
 | 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | hecha (24-12-2026), sin leer las notas completas |
-| 5. Visualizaciones | `docs/fase-5-graficos.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | pendiente |
+| 5. Visualizaciones | `docs/fase-5-graficos.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
 | 6. Línea de tiempo (rama aparte) | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | pendiente |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
@@ -70,3 +70,10 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 - Habilitar Pages (ver arriba) y revisar el sitio publicado.
 - Actualizar la cronología con hechos posteriores al 24-12.
 - El filtro aún puede aceptar notas de la comuna o provincia de Maipo sobre agua potable o contaminación.
+
+## Pendientes de la fase 5
+- Cifras leídas en la fuente: estudio de Lo Barnechea (tabla completa en lobarnechea.cl), 241 millones de litros (BioBio),
+  0,83 mg/L y Mallarauco (BioBio, 24-12), muestra de Peñaflor (T13), Maipo (BioBio, 21-12).
+- No abiertos: gob.cl/reportemapocho (403), minsal.cl (bloqueado por la red). El sitio enlaza el reporte oficial y lo dice.
+- El valor de 0,83 mg/L y los de Mallarauco son dichos del Gobierno recogidos por la prensa; actualizar con datos oficiales.
+- El mapa y los "valores más bajos" son un corte al 24-12; se editan en `site/data/graficos.json`.
