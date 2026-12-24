@@ -1,0 +1,60 @@
+name: Publicar
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main # lo último, aunque la ejecución haya esperado en cola
+      - name: Pruebas
+        if: github.event_name != 'schedule'
+        run: python3 -m unittest discover -s tests -v
+      - name: Actualizar noticias
+        id: noticias
+        # Si fallan todas las fuentes en un push, igual se publica el sitio.
+        continue-on-error: ${{ github.event_name != 'schedule' }}
+        run: python3 scripts/actualizar_noticias.py
+      - name: Guardar noticias si cambiaron
+        run: |
+          git add site/data/noticias.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiza noticias"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  desplegar:
+    needs: actualizar
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4

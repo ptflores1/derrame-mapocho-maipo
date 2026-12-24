@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""Actualiza site/data/noticias.json desde RSS. Solo biblioteca estándar.
+
+De cada noticia se guardan titular, medio, fecha y enlace; nada del texto.
+"""
+import hashlib
+import html
+import json
+import re
+import sys
+import unicodedata
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+DATOS = Path(__file__).resolve().parent.parent / "site" / "data"
+DESDE = datetime(2026, 11, 25, 3, 0, tzinfo=timezone.utc)  # 00:00 en Chile
+MAXIMO_BYTES = 5_000_000
+
+
+def _google(consulta):
+    parametros = urllib.parse.urlencode(
+        {"q": consulta + " after:2026-11-24", "hl": "es-419", "gl": "CL", "ceid": "CL:es-419"})
+    return "https://news.google.com/rss/search?" + parametros
+
+
+# (nombre, url). En Google News el medio viene en cada entrada.
+FUENTES = [
+    (None, _google('"Los Bronces"')),
+    (None, _google('Mapocho (derrame OR relaves OR contaminación OR minera)')),
+    (None, _google('Maipo (derrame OR relaves OR contaminación OR minera)')),
+    (None, _google('"Anglo American" (derrame OR Mapocho OR Maipo OR relaves)')),
+    ("BioBioChile", "https://www.biobiochile.cl/feed"),
+    ("Cooperativa.cl", "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml"),
+    ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"),
+    ("El Mostrador", "https://www.elmostrador.cl/feed/"),
+    ("CIPER Chile", "https://www.ciperchile.cl/feed/"),
+    ("The Clinic", "https://www.theclinic.cl/feed/"),
+    ("El Desconcierto", "https://eldesconcierto.cl/feed"),
+    ("Diario y Radio Universidad de Chile", "https://radio.uchile.cl/feed/"),
+]
+
+# Patrones sobre texto en minúsculas y sin tildes.
+LUGAR = re.compile(r"\b(mapocho|maipo)\b")
+EMPRESA = re.compile(r"\b(los bronces|anglo american)\b")
+CASO = re.compile(
+    r"\b(derram\w*|relaves?\w*|contamina\w*|turbi\w*|verti\w*|filtracion\w*|fuga|rotura|"
+    r"sulfatos?|metales|sernageomin|sma|superintendencia del medio ambiente|"
+    r"agua potable|calidad del agua|querella|formulacion de cargos|concentrado de cobre)\b")
+# Con la empresa nombrada bastan términos más amplios.
+CASO_EMPRESA = re.compile(
+    r"\b(aguas?|rios?|incidente|emergencia|ducto|sancion\w*|denuncia\w*|medio ambient\w*)\b")
+
+
+def normalizar(texto):
+    sin_tildes = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", sin_tildes.lower()).strip()
+
+
+def es_relevante(titulo, resumen=""):
+    texto = normalizar(titulo + " " + resumen)
+    empresa = EMPRESA.search(texto)
+    if not (empresa or LUGAR.search(texto)):
+        return False
+    return bool(CASO.search(texto) or (empresa and CASO_EMPRESA.search(texto)))
+
+
+def limpiar(texto):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", texto or ""))).strip()
+
+
+def limpiar_url(url):
+    partes = urllib.parse.urlsplit(url.strip())
+    if partes.scheme not in ("http", "https") or not partes.netloc:
+        return None
+    consulta = [(k, v) for k, v in urllib.parse.parse_qsl(partes.query, keep_blank_values=True)
+                if not k.startswith("utm_") and k not in ("fbclid", "gclid", "oc")]
+    return urllib.parse.urlunsplit(
+        (partes.scheme, partes.netloc, partes.path, urllib.parse.urlencode(consulta), ""))
+
+
+def leer_fecha(texto):
+    try:
+        fecha = parsedate_to_datetime(texto.strip())
+    except (AttributeError, TypeError, ValueError, IndexError):
+        return None
+    if fecha.tzinfo is None:
+        fecha = fecha.replace(tzinfo=timezone.utc)
+    return fecha.astimezone(timezone.utc)
+
+
+def leer_rss(contenido, medio_fijo=None):
+    """Devuelve las noticias relevantes de un RSS. Lanza ValueError si no es RSS."""
+    raiz = ET.fromstring(contenido)
+    if raiz.tag != "rss":
+        raise ValueError("la respuesta no es RSS")
+    noticias = []
+    for item in raiz.iter("item"):
+        titulo = limpiar(item.findtext("title"))
+        medio = medio_fijo or limpiar(item.findtext("source"))
+        url = limpiar_url(item.findtext("link") or "")
+        fecha = leer_fecha(item.findtext("pubDate"))
+        if not (titulo and medio and url and fecha) or fecha < DESDE:
+            continue
+        resumen = ""
+        if medio_fijo:
+            resumen = limpiar(item.findtext("description"))
+        else:
+            # Google News agrega " - Medio" al titular; su resumen repite otros titulares.
+            titulo = titulo.removesuffix(" - " + medio)
+        if not es_relevante(titulo, resumen):
+            continue
+        noticias.append({
+            "id": hashlib.sha1(url.encode()).hexdigest()[:16],
+            "titulo": titulo,
+            "medio": medio,
+            "url": url,
+            "publicado": fecha.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        })
+    return noticias
+
+
+def clave_titulo(noticia):
+    titulo = re.sub(r"[^a-z0-9]", "", normalizar(noticia["titulo"]))
+    if len(titulo) >= 40:
+        return titulo
+    # Un titular corto puede repetirse entre medios sin ser la misma noticia.
+    return normalizar(noticia["medio"]) + "|" + titulo
+
+
+def es_de_google(noticia):
+    return urllib.parse.urlsplit(noticia["url"]).netloc == "news.google.com"
+
+
+def combinar(historial, nuevas):
+    """Une sin duplicados. Lo ya publicado se conserva; un enlace directo reemplaza al de Google."""
+    por_titulo = {}
+    ids = set()
+    for noticia in historial + nuevas:
+        clave = clave_titulo(noticia)
+        anterior = por_titulo.get(clave)
+        if anterior is None:
+            if noticia["id"] in ids:
+                continue
+        elif not (es_de_google(anterior) and not es_de_google(noticia)):
+            continue
+        por_titulo[clave] = noticia
+        ids.add(noticia["id"])
+    return sorted(por_titulo.values(), key=lambda n: (n["publicado"], n["id"]), reverse=True)
+
+
+def descargar(url):
+    pedido = urllib.request.Request(
+        url, headers={"User-Agent": "Mozilla/5.0 (compatible; lector-rss)"})
+    with urllib.request.urlopen(pedido, timeout=30) as respuesta:
+        contenido = respuesta.read(MAXIMO_BYTES + 1)
+    if len(contenido) > MAXIMO_BYTES:
+        raise ValueError("respuesta demasiado grande")
+    return contenido
+
+
+def escribir_json(ruta, datos):
+    temporal = ruta.with_suffix(".tmp")
+    temporal.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    temporal.replace(ruta)
+
+
+def actualizar(fuentes=FUENTES, datos=DATOS, obtener=descargar, ahora=None):
+    ruta = datos / "noticias.json"
+    # Si el historial está dañado se aborta: es preferible a perderlo.
+    historial = json.loads(ruta.read_text(encoding="utf-8"))["noticias"] if ruta.exists() else []
+    nuevas, leidas = [], 0
+    for nombre, url in fuentes:
+        try:
+            encontradas = leer_rss(obtener(url), nombre)
+        except Exception as error:  # una fuente caída no detiene el resto
+            print(f"FALLA {nombre or 'Google News'} <{url}>: {error}", file=sys.stderr)
+            continue
+        leidas += 1
+        nuevas += encontradas
+        print(f"ok {nombre or 'Google News'}: {len(encontradas)} relevantes <{url}>")
+    if not leidas:
+        print("Fallaron todas las fuentes; se conservan los datos.", file=sys.stderr)
+        return 1
+
+    datos.mkdir(parents=True, exist_ok=True)
+    noticias = combinar(historial, nuevas)
+    if noticias != historial or not ruta.exists():
+        escribir_json(ruta, {"noticias": noticias})
+    ahora = ahora or datetime.now(timezone.utc)
+    escribir_json(datos / "estado.json", {"revisado": ahora.strftime("%Y-%m-%dT%H:%M:%SZ")})
+    print(f"{len(noticias)} noticias en total ({leidas}/{len(fuentes)} fuentes leídas)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(actualizar())

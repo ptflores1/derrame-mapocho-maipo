@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Ejemplo ficticio</title>
+<item><title>Ejemplo: derrame desde Los Bronces llega al río Mapocho - Medio Uno</title>
+<link>https://news.google.com/rss/articles/AAA?oc=5</link>
+<pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate><source url="https://uno.example">Medio Uno</source></item>
+<item><title>Ejemplo: derrame en el Maipo antes del periodo - Medio Uno</title>
+<link>https://news.google.com/rss/articles/BBB</link>
+<pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate><source url="https://uno.example">Medio Uno</source></item>
+<item><title>Ejemplo: viñas del Valle del Maipo premiadas - Medio Dos</title>
+<link>https://news.google.com/rss/articles/CCC</link>
+<pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate><source url="https://dos.example">Medio Dos</source></item>
+</channel></rss>

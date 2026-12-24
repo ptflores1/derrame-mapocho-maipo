@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Ejemplo ficticio</title>
+<item><title>Ejemplo: derrame desde Los Bronces llega al río Mapocho</title>
+<link>https://uno.example/nota?utm_source=rss</link>
+<pubDate>Thu, 26 Nov 2026 09:00:00 -0300</pubDate><description>&lt;p&gt;Texto&lt;/p&gt;</description></item>
+<item><title>Ejemplo: autoridades entregan balance</title>
+<link>https://uno.example/balance</link>
+<pubDate>Sat, 28 Nov 2026 09:00:00 -0300</pubDate>
+<description>Sobre la contaminación del río Maipo.</description></item>
+<item><title>Ejemplo: enlace no válido sobre relaves en el Mapocho</title>
+<link>javascript:alert(1)</link><pubDate>Sat, 28 Nov 2026 09:00:00 -0300</pubDate></item>
+</channel></rss>
