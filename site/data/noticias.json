@@ -1,6 +1,41 @@
 {
  "noticias": [
   {
+   "id": "b82f2b34eb8daed7",
+   "titulo": "¿Qué hortalizas podemos comer? Lo que dice la evidencia científica tras la contaminación del Mapocho",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNHMyNVVSRXc2QUtMVkJRdGN0WWZMbS1lZHc3b0M0emZtMVVrT04yS3pINnVyX0ZvTlZlWVpkUWt6MXUwR1ZEX0Z5bWt1OHJDRVBtUldKcE02dWJjOUNFUW16bGJRN2N3dTZBNi1Db3ZjUWdjV0FPS091TFN4UTFNOWI3X21qRk53WFI4ZXRfeDRGRFFSZ0E2SFlwaGlkZklKeFJYS3JsSlRyMVlVMnVtTnRqWXRuV1R3OG1kcHNZMjVxQmJMc1V5SDl6TXPSAdIBQVVfeXFMTUpBWGpSdnNmeUs4c05HdXVpckFrcjVmYkluMEtfVHRieHdvN1d3b2Y0UC11MnQ2WW5Pb2w3VFhVZ045T0lwNXlZWm1ZYXBQMng2YkNoV2FaeUptam44eEluaXZ6ZTF0WnlRbkR0WU5ubzgzYmVHMGNMRTdWTVMzSGhqRkNKNV9NcVp6bC01cTRyLVJhaGpnVlg5TmduRVV5WkQzcHFCQVhYanVOVjBEWkdiSGVGU2p3UnFUX0VIUkJlYjhyLXdHVE4zMFNuVW4yTGJn",
+   "publicado": "2026-12-24T21:12:00Z"
+  },
+  {
+   "id": "6c0fa2acdccce169",
+   "titulo": "Contaminación del Mapocho: efectos en la salud humana",
+   "medio": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHU4dC1VQ3hPNFJjV3VZYVladGVCa2d1ck9LOENfSDdfelk5Ukp5M0h0NHBERkw5QVNUdlhjRmxtUHMzSzZUOExzYVlsTXl1OHlvenVxMEt3aUJna0xkTDFlSmJreHN6SEl5U1JzNTJhYWxhWEVNYzVKQWVQaDV0eG8wa19LbGY2MUpvbUR3WkZJMGVOVnVPUUh6blExNldFQU1MLUQ4akcwZw",
+   "publicado": "2026-12-24T21:03:57Z"
+  },
+  {
+   "id": "9e6c90fbe27e33ff",
+   "titulo": "Tras contaminación del río Mapocho: SNA pide claridad al Gobierno por medidas sobre consumo de frutas y verduras",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRUl4VmNVTWJ6SDlpMWV1dnk5RHlOelktVjNkMWVWTmlVRW1HVnJ4OVJMTmlUR2Z6N2Z6VmJPVFZiSGlHNXB5WVBaZXY4RV9SUzF2cUU3cmIwNjBONWhFMkt4eEpPVlRoeDkzSkt3SkVPNnpwMzZFOW9QLVZuWWxZbDhUSllSUXN0cTdyOXU2aDZOSHJYZ20zNmFJMlNqQWotS19FRGRDU3M1ckotalZlRG1CN2FOb1hrVmJsWVEwRy1PYVVsSGFXSXBNN0RkXzVOTXJrOHNkWnU5UkFJUVJqeDVsOFk4dzk1bEJDc2xn",
+   "publicado": "2026-12-24T21:03:31Z"
+  },
+  {
+   "id": "30c29bc1e87d4df0",
+   "titulo": "Qué contempla el estado de catástrofe, la medida que autoridades piden que Kast adopte tras la crisis por Los Bronces",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/24/que-contempla-el-estado-de-catastrofe-la-medida-que-autoridades-piden-que-kast-adopte-tras-la-crisis-por-los-bronces/",
+   "publicado": "2026-12-24T21:00:00Z"
+  },
+  {
+   "id": "60c6bb5a4222107c",
+   "titulo": "Renuncia masiva sacude a órgano consultivo externo de Anglo American",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/renuncia-masiva-sacude-a-organo-consultivo-externo-de-anglo-american/2026-12-24/174509.html",
+   "publicado": "2026-12-24T20:45:09Z"
+  },
+  {
    "id": "b040c3f133291cc7",
    "titulo": "Chile: clausuran por tiempo indefinido Los Bronces por derrames de minera Anglo American",
    "medio": "teleSUR",
@@ -48,6 +83,13 @@
    "medio": "El Dínamo",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3dXRzFEck0yQUl3VmNQU1NFbVlwTUtYbDEyRnRNbHk4TXlaTGc0eUhiZnNuZ1JoaDBscnQxeU1hMnhsc0dIb2RjTGJ5SWx3X0VjZU9ZWEpTSnZlZ1Z0TEtaaUtrdFd0UnlPZlNFcUg0bjk2TUdUQzVoMkwzSVVEYS1GdVFOZlA0YmZfWjg3dmNBS1BrZ080SXU4QzFEZnd6VmJsMks5NlJlZ3g1MXJ1WUV4ZC1DTXVrWWljdjIwSWEwcFBPOWdELU9COGw4TXl5YWY1aVlGWDJLbTV5bHBJ",
    "publicado": "2026-12-24T19:58:56Z"
+  },
+  {
+   "id": "8b6a007e0f2c6041",
+   "titulo": "Los personajes claves en la contaminación del Río Mapocho y cómo lo ven otros actores de la minería",
+   "medio": "Tele13 Radio",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2c2eEtlaTRxbl85YkhYR0p1WDhBbFQyRlpEaC1pQXE2VDR0TjM5aF9DQmxjN0xUb1Jmdms3empzeUQtd29BQlAxMnhSYmJHV1E5TE9UbGhaTU0tcVRYRjR1LTRCT0ZoVWtoTlpabTFnWEdPcFNPWU9NdENaYTh3dDNkRzRWdU1uVERVSXltTFRmNUdBX2g4WWZnY180LTFqSVBNa0t2TktVdUd1UDVzRWJ5NUx0ZkJzNjlQLVEySXRuNlVrcE02cldB",
+   "publicado": "2026-12-24T19:55:19Z"
   },
   {
    "id": "4fc3639ff6a95932",
@@ -216,6 +258,13 @@
    "medio": "Mongabay",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUC12T21JUFVtNDRxSHZVU0tUcnBENGFneUdjUVJFbjA3eEhPb0k3RlljSGRfeS1IX3NTUkVvRnB6RWk3aGhWZllnc3dIUjdkQjIzQjFNUllQdGtGQk5wQTdTdXI2eXBVV08zNENLbElRVkNub1ZseVpEdG9WZnRaR1NEVHJIWk9ZeDR2VzRiaFNoWVdjRlg3b09PRzl1M1Z6V2ZkNUFVOWx6bWZzMkVmU1pULTB0OVJUaGlUMG9BN0pxNWxKSkE",
    "publicado": "2026-12-24T18:15:18Z"
+  },
+  {
+   "id": "2513039eb3e486e2",
+   "titulo": "Defensa del Mapocho por contaminación de Los Bronces: “Urge que el Estado decrete estado de catástrofe”",
+   "medio": "Observatorio Latinoamericano de Conflictos Ambientales (OLCA)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tUDZXOVB3TzBEY3VPNWR6RGE4dmtmSjloLTVza3dtMTNmai1CNHlkTWNETEpxam12czdMelFoeUJNZnNialJtbGRPbU9ZUzRNN2E3UF9n",
+   "publicado": "2026-12-24T18:12:38Z"
   },
   {
    "id": "3f5d0cf11e22a9ab",
@@ -657,6 +706,13 @@
    "medio": "La Tercera",
    "url": "https://www.latercera.com/pulso/noticia/informe-de-sernapesca-advierte-sobre-acidez-y-metales-en-rios-tras-descargas-de-los-bronces-y-deriva-en-denuncia-penal/",
    "publicado": "2026-12-24T15:11:14Z"
+  },
+  {
+   "id": "c936c91bf5e87ab1",
+   "titulo": "Frente Amplio presenta recurso de protección contra Anglo American y el Gobierno por contaminación del río Mapocho",
+   "medio": "G5noticias",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdmdSYkV0SmFMM2Fpa0tBcmtwU1MxdUxYaFpIckNwdmZHd0RwcXlGNTFOSHdYMFA2YTNTWEthanI2UWpxRWpWU3o1bktlakpYTlhOSTZUOUVfVjRpMjhMU1JMbGRQdEdJZ1NKWkFhUGtCMGhmOC1WTV8zOVhpdEdLYWlsLU1WZHA1eVFETV9FLS1ZLVRoRjJNbGNmb2Q1UmpzNkFGdG1CLXE5SGRjNGdsY3RuZFh6RUtSWloxVTlHbDllQWNSeWF0TnRWU2VoX18xSUdQb2RSZy1Sc2Y2MmppUDZn",
+   "publicado": "2026-12-24T15:07:34Z"
   },
   {
    "id": "0bb7bb60559aadb4",
