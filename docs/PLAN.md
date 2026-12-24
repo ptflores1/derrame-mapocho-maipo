@@ -49,6 +49,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 6. Línea de tiempo | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | hecha (24-12-2026); publicada en la fase 7 |
 | 7. Publicar la línea de tiempo y verificar hechos | `docs/fase-7-publicar-linea.md` | `site/`, `docs/` | hecha (24-12-2026) |
 | 8. Concentraciones en el tiempo | `docs/fase-8-serie-temporal.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
+| 9. Noticias clasificadas | `docs/fase-9-categorias.md` | `scripts/`, `tests/`, `site/data/noticias.json`, noticias en `site/` | hecha (24-12-2026) |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
 
@@ -92,3 +93,9 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
   Google News, entre otros. Los hechos que dependen solo de ellos siguen sin cotejar (ver `docs/fuentes.md`).
 - Sitio publicado comprobado en 360 px y escritorio (Pages ya está habilitado).
 - `site/data/hitos.json` y `cronologia.json` llegan hasta el 24-12; agregar hechos posteriores.
+
+## Pendientes de la fase 9
+- Las categorías salen de palabras del titular; "Otras" agrupa lo que no calza (cerca de un 30 %). Reglas en `scripts/actualizar_noticias.py`.
+- "Internacionales" depende de la lista `MEDIOS_EXTRANJEROS` y del dominio de país: un medio extranjero nuevo con dominio
+  `.com` no se marca hasta agregarlo a la lista.
+- MINING.COM responde 403 a su RSS directo; sus notas llegan por Google News.

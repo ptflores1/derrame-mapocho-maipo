@@ -53,7 +53,6 @@ FUENTES = [
     ("Mongabay", "https://news.mongabay.com/feed/"),
     ("BBC", "https://feeds.bbci.co.uk/mundo/rss.xml"),
     ("The Guardian", "https://www.theguardian.com/world/chile/rss"),
-    ("MINING.COM", "https://www.mining.com/feed/"),
 ]
 
 # Redes sociales que Google News entrega como si fueran medios.
@@ -102,9 +101,10 @@ TEMAS = {
     "legales": re.compile(
         r"\b(querell\w*|demandas?(?! de (verdura|hortaliza|lechuga|fruta|agua))|demando|tribunal\w*|justicia|judicial\w*|"
         r"juridic\w*|corte (admite|declar\w*|de apelaciones|suprema)|fiscal(ia)?|imputad\w*|delit\w*|penal(es)?|"
-        r"multa\w*|sancion\w*|clausur\w*|cautelar\w*|recurso de proteccion|denuncia (penal|contra)|"
+        r"penalmente|denuncia (ante|a (dos )?ejecutivos)|multa\w*|sancion\w*|clausur\w*|cautelar\w*|recurso de proteccion|denuncia (penal|contra)|"
         r"(tercera|nueva|presenta) denuncia|cde|abogad\w*|ley(es)?|formulacion de cargos|dolo|"
-        r"lawsuit|sues?|sued|court|prosecutors?|legal|charges|fined?|sanctions?)\b"),
+        r"lawsuit|sues?|sued|court|prosecut\w*|legal|charges|criminal|complaint|defendant|testif\w*|"
+        r"orders?|ordered|fined?|sanctions?)\b"),
     "cientificas": re.compile(
         r"\b(cientific\w*|ciencia|academic\w*|investigador\w*|expert[oa]s?(?! de anglo)|estudios?|"
         r"muestr(a|as|eos?)|biolog\w*|geolog\w*|hidrogeolog\w*|ecosistema\w*|redes troficas|"
@@ -136,6 +136,17 @@ MEDIOS_EXTRANJEROS = {
     "noticias ambientales", "perfil", "reuters", "rfi", "rt", "rt en espanol", "s&p global", "swissinfo",
     "swissinfo.ch", "telemundo", "telesur", "the guardian", "the independent", "the new york times",
     "the wall street journal", "the washington post", "univision", "voz de america", "yahoo finance",
+    "afp.com", "agencia noticias argentinas", "ansa latina", "antigua news", "asktraders.com",
+    "bae negocios", "bnamericas", "business and human rights centre", "cambio colombia", "clarin.com",
+    "demerara waves", "diario 13 san juan", "diario epoca corrientes", "diario huarpe", "diario panorama",
+    "dukagjini.com", "el nuevo diario", "el patagonico", "free malaysia today", "goa chronicle",
+    "gurufocus", "intellinews", "la izquierda diario", "la prensa panama", "latin times", "magzter",
+    "marketscreener.com", "mercopress", "miningmx", "minutouno", "moncloa.com", "mundiario", "naiz:",
+    "nasdaq", "news24", "newsbreak: local news & alerts", "newsghana",
+    "nodal - noticias de america latina y el caribe", "ntd news", "politica argentina",
+    "proactive financial news", "resumen latinoamericano -", "salta mining", "seeking alpha",
+    "shanghai metals market", "startup fortune", "taylorville daily news", "tech times", "telesur english",
+    "the edge singapore", "the northern miner", "tradingview", "upi", "wsj", "yahoo",
 }
 # Dominios nacionales de otros países.
 PAISES = {"ar", "au", "bo", "br", "ca", "co", "cr", "cu", "de", "ec", "es", "fr", "gt", "it", "mx",

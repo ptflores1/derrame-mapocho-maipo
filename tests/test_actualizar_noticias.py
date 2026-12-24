@@ -61,6 +61,8 @@ class Pruebas(unittest.TestCase):
             "Piden no vender lechugas regadas por el Mapocho": ["alimentacion"],
             "Minsal pide no comercializar verduras": ["salud", "alimentacion"],
             "Municipio cierra el parque por el derrame": ["otras"],
+            "Chile files criminal complaint against Anglo American": ["legales"],
+            "Chile denuncia penalmente a ejecutivos": ["legales"],
             "SNA advierte caída en la demanda de verduras": ["alimentacion"],
         }
         for titulo, esperadas in casos.items():
