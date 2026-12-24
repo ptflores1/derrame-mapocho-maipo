@@ -60,6 +60,10 @@ class Pruebas(unittest.TestCase):
         an.actualizar([("x", "v")], self.datos, lambda url: XML_VACIO, AHORA)
         self.assertEqual(len(self.noticias()), 2)
 
+    def test_descarta_redes_sociales(self):
+        xml = XML["google"].replace(b">Medio Uno</source>", b">Instagram</source>")
+        self.assertEqual(an.leer_rss(xml), [])
+
     def test_una_fuente_caida(self):
         self.assertEqual(self.correr([("Otra", "no-existe"), ("Medio Uno", "medio")]), 0)
         self.assertEqual(len(self.noticias()), 2)

@@ -43,7 +43,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 |---|---|---|---|
 | 1. Investigación y cronología | `docs/fase-1-cronologia.md` | `site/data/cronologia.json`, `docs/fuentes.md` | hecha (24-12-2026) |
 | 2. Diseño e interfaz | `docs/fase-2-diseno.md` | `site/*.html`, `site/css/`, `site/js/`, `site/fonts/` | hecha |
-| 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | pendiente |
+| 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | hecha (falta habilitar Pages) |
 | 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | pendiente (después de 1 a 3) |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
@@ -53,3 +53,12 @@ Pendiente de la fase 2 (para la fase 4):
 - En `noticias.json` hay titulares que son slugs (p. ej. `querella-anglo-american-desastre-mapocho`); filtrarlos en el script.
 
 Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4 debe revisar los enlaces y cifras (ver `docs/fuentes.md`). Actualizar la cronología con hechos posteriores al 24-12.
+
+## Pendientes de la fase 3
+- Habilitar Pages (dueño del repo): Settings > Pages > Source: GitHub Actions, y luego ejecutar el workflow "Publicar".
+  Hasta entonces el job `desplegar` falla con 404; las noticias sí se actualizan y se guardan.
+- Comprobar el primer despliegue y la primera ejecución programada (GitHub puede atrasarla).
+- En repos públicos, GitHub desactiva el `schedule` tras 60 días sin actividad.
+- BioBioChile, El Mostrador y El Desconcierto daban 404 en su RSS directo; sus noticias llegan por Google News.
+- Los enlaces de Google News apuntan a news.google.com, que redirige al medio.
+- Actions avisa que Node 20 está obsoleto: subir las versiones de las acciones.

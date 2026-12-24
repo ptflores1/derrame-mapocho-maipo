@@ -33,15 +33,15 @@ FUENTES = [
     (None, _google('Mapocho (derrame OR relaves OR contaminación OR minera)')),
     (None, _google('Maipo (derrame OR relaves OR contaminación OR minera)')),
     (None, _google('"Anglo American" (derrame OR Mapocho OR Maipo OR relaves)')),
-    ("BioBioChile", "https://www.biobiochile.cl/feed"),
     ("Cooperativa.cl", "https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml"),
     ("La Tercera", "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml"),
-    ("El Mostrador", "https://www.elmostrador.cl/feed/"),
     ("CIPER Chile", "https://www.ciperchile.cl/feed/"),
     ("The Clinic", "https://www.theclinic.cl/feed/"),
-    ("El Desconcierto", "https://eldesconcierto.cl/feed"),
     ("Diario y Radio Universidad de Chile", "https://radio.uchile.cl/feed/"),
 ]
+
+# Redes sociales que Google News entrega como si fueran medios.
+NO_SON_MEDIOS = {"instagram", "facebook", "tiktok", "x.com"}
 
 # Patrones sobre texto en minúsculas y sin tildes.
 LUGAR = re.compile(r"\b(mapocho|maipo)\b")
@@ -105,6 +105,8 @@ def leer_rss(contenido, medio_fijo=None):
         fecha = leer_fecha(item.findtext("pubDate"))
         if not (titulo and medio and url and fecha) or fecha < DESDE:
             continue
+        if medio.lower() in NO_SON_MEDIOS:
+            continue
         resumen = ""
         if medio_fijo:
             resumen = limpiar(item.findtext("description"))
@@ -140,6 +142,8 @@ def combinar(historial, nuevas):
     por_titulo = {}
     ids = set()
     for noticia in historial + nuevas:
+        if noticia["medio"].lower() in NO_SON_MEDIOS:
+            continue
         clave = clave_titulo(noticia)
         anterior = por_titulo.get(clave)
         if anterior is None:
