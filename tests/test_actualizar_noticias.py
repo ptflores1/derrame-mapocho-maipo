@@ -38,6 +38,10 @@ class Pruebas(unittest.TestCase):
         self.assertFalse(an.es_relevante("Lluvias elevan las aguas del Mapocho"))
         self.assertFalse(an.es_relevante("Derrame de combustible en Valparaíso"))
 
+    def test_descarta_otros_lugares(self):
+        self.assertFalse(an.es_relevante("Derrame de aceite en el Cajón del Maipo"))
+        self.assertFalse(an.es_relevante("Rotura de matriz en calle Mapocho"))
+
     def test_filtra_limpia_y_ordena(self):
         self.assertEqual(self.correr([(None, "google"), ("Medio Uno", "medio")]), 0)
         noticias = self.noticias()

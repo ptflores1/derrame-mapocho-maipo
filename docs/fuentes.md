@@ -1,12 +1,31 @@
-# Notas de verificación (fase 1, 24-12-2026)
+# Notas de verificación
 
-## Cómo se verificó
+## Fase 4 (24-12-2026)
+La red del entorno volvió a bloquear todas las páginas de los medios: ninguna nota se leyó completa. La cronología se
+contrastó con resultados de búsqueda (resúmenes automáticos y titulares) y con los titulares de `noticias.json`.
+
+Se corrigió o quitó por no sostenerse: el envío a la Fiscalía del 7-12; la atribución de cada cargo de la SMA a una
+infracción; la hora 23:51 del cese; las "cuatro exigencias" de Sernageomin; las 60 hectáreas y 180 especies del
+humedal; los "más de 2.000 análisis" de la SISS; la causa del derrame del 19-12 y el cobre entre los metales de ese
+día; la respuesta de la empresa a la paralización; y la fecha de la querella de Modatima.
+
+Sin verificar (se mantienen con las fuentes de la fase 1):
+- Detalle de las medidas de la SMA del 2-12 (desviar solución, informar a diario, tres ejecutivos).
+- Evaluación de acciones legales de los tres municipios el 11-12 (solo titular).
+- Racionamiento que afectaría a 40 mil personas (solo el titular de Meganoticias).
+- Fecha exacta de las querellas municipales.
+- Los titulares de `fuentes` de la fase 1 no se compararon con la página.
+
+## Fase 1 (24-12-2026)
+
+### Cómo se verificó
 La red del entorno no permitió abrir las páginas de los medios. Cada URL de `cronologia.json` se vio en resultados de
 búsqueda, y el contenido proviene de los resúmenes de esos resultados, no de la lectura de la nota completa.
 Conviene que la fase 4, o una persona, abra los enlaces y confirme cifras, fechas y titulares.
 
 ## Contradicciones entre fuentes
-- Duración del rebalse del 25-11: la SMA habla de cerca de 3 horas; el reporte de la empresa, de 2.
+- Duración del rebalse del 25-11: los resúmenes dan cifras distintas para la SMA (cerca de 2 o de 3 horas). No se publicó.
+- Modatima: BioBioChile da la querella por admitida; El Dínamo (22-12) decía que aún no se resolvía.
 - Fin de las descargas de diciembre: la SMA informó cese el 8-12; La Tercera señala una última descarga reportada el 9-12; luego se informaron nuevas descargas.
 - Fin del derrame del 19-12: la empresa dice 20-12 a las 23:51; la SMA, que continuó el 21-12.
 - Volumen: 241 millones de litros (BioBioChile, memorandos de la empresa, 30-11 a 9-12); Mapocho Verde calcula 222 millones (rango 201 a 279) por caudal; otros medios hablan de más de 366 millones o de 72 millones en las primeras 38 horas. Solo se publicó la primera, atribuida.

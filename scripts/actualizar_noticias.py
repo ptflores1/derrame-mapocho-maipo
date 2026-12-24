@@ -60,12 +60,20 @@ def normalizar(texto):
     return re.sub(r"\s+", " ", sin_tildes.lower()).strip()
 
 
+# "Maipo" y "Mapocho" también nombran comunas, calles, estaciones y viñas.
+OTRO_LUGAR = re.compile(
+    r"\b(cajon del maipo|valle del maipo|provincia (de |del )?maipo|estacion mapocho|"
+    r"centro cultural (estacion )?mapocho|calle mapocho|avenida mapocho)\b")
+
+
 def es_relevante(titulo, resumen=""):
     texto = normalizar(titulo + " " + resumen)
     empresa = EMPRESA.search(texto)
-    if not (empresa or LUGAR.search(texto)):
-        return False
-    return bool(CASO.search(texto) or (empresa and CASO_EMPRESA.search(texto)))
+    if empresa:
+        return bool(CASO.search(texto) or CASO_EMPRESA.search(texto))
+    texto = OTRO_LUGAR.sub(" ", texto)
+    return bool(LUGAR.search(texto) and CASO.search(texto))
+
 
 
 def limpiar(texto):

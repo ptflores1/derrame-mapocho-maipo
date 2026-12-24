@@ -62,7 +62,7 @@ function prepararEventos(datos) {
   return lista
     .map((e) => ({ ...e, dia: diaCalendario(texto(e?.fecha)), titulo: texto(e?.titulo) }))
     .filter((e) => e.dia && e.titulo)
-    .sort((a, b) => a.fecha.localeCompare(b.fecha) || texto(a.hora).localeCompare(texto(b.hora)));
+    .sort((a, b) => a.fecha.localeCompare(b.fecha) || (texto(a.hora) || "99").localeCompare(texto(b.hora) || "99"));
 }
 
 function fuentesDe(evento) {
