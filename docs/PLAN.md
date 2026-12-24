@@ -1,0 +1,49 @@
+# Plan de implementación
+
+## Objetivo
+Página pública que muestra la cronología del caso y las noticias nuevas, actualizada cada hora.
+
+## Arquitectura
+- `site/`: lo único que se publica en GitHub Pages. Rutas siempre relativas (el sitio vive en `/derrame-mapocho-maipo/`).
+- Noticias: automáticas. GitHub Actions ejecuta cada hora `scripts/actualizar_noticias.py`, que lee RSS y publica. Sin IA ni claves.
+- Cronología: curada en `site/data/cronologia.json`, con fuentes. No se genera automáticamente para no publicar hechos sin revisar.
+
+## Contrato de datos
+
+`site/data/cronologia.json`
+```json
+{
+  "actualizado": "2026-12-24T12:00:00-03:00",
+  "eventos": [{
+    "id": "2026-11-25-primera-descarga",
+    "fecha": "2026-11-25",
+    "hora": null,
+    "titulo": "Frase corta",
+    "descripcion": "Una a tres frases.",
+    "tipo": "derrame | agua | autoridades | empresa | justicia | ambiente",
+    "estado": "confirmado | en_investigacion | en_disputa",
+    "fuentes": [{"medio": "Emol", "titulo": "Titular", "url": "https://..."}]
+  }]
+}
+```
+
+`site/data/noticias.json` (ordenadas de la más nueva a la más antigua)
+```json
+{"noticias": [{"id": "hash", "titulo": "", "medio": "", "url": "https://...", "publicado": "2026-12-24T12:00:00Z"}]}
+```
+
+`site/data/estado.json` (se genera en cada ejecución, no se versiona)
+```json
+{"revisado": "2026-12-24T12:00:00Z"}
+```
+
+## Fases (una sesión de Claude por fase)
+
+| Fase | Documento | Archivos que toca | Estado |
+|---|---|---|---|
+| 1. Investigación y cronología | `docs/fase-1-cronologia.md` | `site/data/cronologia.json`, `docs/fuentes.md` | pendiente |
+| 2. Diseño e interfaz | `docs/fase-2-diseno.md` | `site/*.html`, `site/css/`, `site/js/`, `site/fonts/` | pendiente |
+| 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | pendiente |
+| 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | pendiente (después de 1 a 3) |
+
+Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
