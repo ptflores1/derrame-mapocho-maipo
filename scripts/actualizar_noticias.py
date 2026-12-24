@@ -105,15 +105,13 @@ def leer_rss(contenido, medio_fijo=None):
         fecha = leer_fecha(item.findtext("pubDate"))
         if not (titulo and medio and url and fecha) or fecha < DESDE:
             continue
-        if medio.lower() in NO_SON_MEDIOS:
-            continue
         resumen = ""
         if medio_fijo:
             resumen = limpiar(item.findtext("description"))
         else:
             # Google News agrega " - Medio" al titular; su resumen repite otros titulares.
             titulo = titulo.removesuffix(" - " + medio)
-        if not es_relevante(titulo, resumen):
+        if not (es_publicable({"titulo": titulo, "medio": medio}) and es_relevante(titulo, resumen)):
             continue
         noticias.append({
             "id": hashlib.sha1(url.encode()).hexdigest()[:16],
@@ -123,6 +121,11 @@ def leer_rss(contenido, medio_fijo=None):
             "publicado": fecha.strftime("%Y-%m-%dT%H:%M:%SZ"),
         })
     return noticias
+
+
+def es_publicable(noticia):
+    # Un titular sin espacios es la dirección de la página (slug), no un titular.
+    return noticia["medio"].lower() not in NO_SON_MEDIOS and " " in noticia["titulo"]
 
 
 def clave_titulo(noticia):
@@ -142,7 +145,7 @@ def combinar(historial, nuevas):
     por_titulo = {}
     ids = set()
     for noticia in historial + nuevas:
-        if noticia["medio"].lower() in NO_SON_MEDIOS:
+        if not es_publicable(noticia):
             continue
         clave = clave_titulo(noticia)
         anterior = por_titulo.get(clave)

@@ -64,6 +64,11 @@ class Pruebas(unittest.TestCase):
         xml = XML["google"].replace(b">Medio Uno</source>", b">Instagram</source>")
         self.assertEqual(an.leer_rss(xml), [])
 
+    def test_descarta_titulares_que_son_slugs(self):
+        slug = {"id": "1", "titulo": "querella-anglo-american-desastre-mapocho",
+                "medio": "Medio", "url": "https://uno.example/x", "publicado": "2026-12-01T00:00:00Z"}
+        self.assertEqual(an.combinar([slug], []), [])
+
     def test_una_fuente_caida(self):
         self.assertEqual(self.correr([("Otra", "no-existe"), ("Medio Uno", "medio")]), 0)
         self.assertEqual(len(self.noticias()), 2)
