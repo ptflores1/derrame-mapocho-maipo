@@ -50,6 +50,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 7. Publicar la línea de tiempo y verificar hechos | `docs/fase-7-publicar-linea.md` | `site/`, `docs/` | hecha (24-12-2026) |
 | 8. Concentraciones en el tiempo | `docs/fase-8-serie-temporal.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | hecha (24-12-2026) |
 | 9. Noticias clasificadas | `docs/fase-9-categorias.md` | `scripts/`, `tests/`, `site/data/noticias.json`, noticias en `site/` | hecha (24-12-2026) |
+| 10. Alimentos | `docs/fase-10-alimentos.md` | `site/alimentos.html`, `site/data/alimentos.json`, `site/js/alimentos.js`, `site/css/alimentos.css` y enlaces en `site/*.html` | hecha (24-12-2026) |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
 
@@ -99,3 +100,12 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 - "Internacionales" depende de la lista `MEDIOS_EXTRANJEROS` y del dominio de país: un medio extranjero nuevo con dominio
   `.com` no se marca hasta agregarlo a la lista.
 - MINING.COM responde 403 a su RSS directo; sus notas llegan por Google News.
+
+## Pendientes de la fase 10
+- `site/data/alimentos.json` es un corte al 24-12 y no se actualiza solo: revisarlo ante cada anuncio (lechugas, bocatomas,
+  resultados de suelo y hortalizas, medidas de Agricultura o del SAG).
+- Sin indicación encontrada: peces, leche, carne, huevos, vino y elaborados; nada específico sobre alimentos regados con el Maipo.
+- No se publicó la orden de eliminar plantaciones de lechuga (solo vista en resúmenes de búsqueda), ni declaraciones del SAG
+  (no se encontraron).
+- Página de otra persona con una idea parecida: mapochoverde.cl (la red la bloquea; solo se vio en resultados de búsqueda).
+  De ella no se copió texto, datos ni diseño.

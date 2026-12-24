@@ -1,0 +1,434 @@
+{
+ "revisado": "2026-12-24T19:00:00-03:00",
+ "general": [
+  {
+   "quien": "Ministerio de Salud",
+   "fecha": "2026-12-24",
+   "zona": "Bocatomas de riego del Mapocho",
+   "texto": "Autorizó reabrir la del canal Mallarauco, tras cuatro días bajo la norma. Las otras 18 de 19 siguen cerradas.",
+   "fuentes": [
+    {
+     "medio": "Minsal",
+     "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+     "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+    }
+   ]
+  },
+  {
+   "quien": "Ministerio de Salud",
+   "fecha": "2026-12-22",
+   "zona": "Cuenca del Mapocho",
+   "texto": "Informó que suspendió el riego de hortalizas a ras de suelo y que hace un muestreo junto con Achipia.",
+   "fuentes": [
+    {
+     "medio": "Minsal",
+     "titulo": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos",
+     "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/"
+    }
+   ]
+  },
+  {
+   "quien": "Miguel Ángel Rincón, académico del INTA (U. de Chile)",
+   "fecha": "2026-12-24",
+   "zona": "Lavado en casa",
+   "texto": "Lavar quita tierra y polvo adheridos, pero sirve poco o nada contra metales que la planta ya absorbió.",
+   "fuentes": [
+    {
+     "medio": "T13",
+     "titulo": "Derrame en el río Mapocho: qué es verdad y qué no",
+     "url": "https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026"
+    }
+   ]
+  }
+ ],
+ "productos": [
+  {
+   "id": "lechugas-surco",
+   "grupo": "no",
+   "nombre": "Lechugas regadas por surcos con agua del Mapocho",
+   "resumen": "El Ministerio de Salud pidió a los agricultores no venderlas. Es una medida preventiva.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud (ministra May Chomali)",
+     "fecha": "2026-12-24",
+     "zona": "Cuenca del Mapocho",
+     "texto": "Pidió a quienes riegan lechugas por surcos en la cuenca que no las comercialicen (el titular del comunicado habla de prohibición). Una de 12 muestras de suelos y hortalizas, una lechuga, tenía cobre sobre lo esperado; no se sabe si se debe al riego o al suelo. La medida no incluye otros cultivos.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+       "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+      }
+     ]
+    },
+    {
+     "quien": "Achipia, citada por la ministra de Salud",
+     "fecha": "2026-12-24",
+     "zona": "Cuenca del Mapocho",
+     "texto": "El riesgo para las personas por consumir lechuga se estimó insignificante, el nivel más bajo de la escala, y que las lechugas que hoy están en el mercado no representan un peligro.",
+     "fuentes": [
+      {
+       "medio": "T13",
+       "titulo": "Ministra de Salud pide no comercializar lechugas regadas por surcos del río Mapocho",
+       "url": "https://www.t13.cl/noticia/nacional/ministra-salud-pide-no-comercializar-lechugas-regadas-surcos-rio-mapocho-24-12-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agua-canales",
+   "grupo": "no",
+   "nombre": "Agua del río Mapocho y de sus canales",
+   "resumen": "No usarla para beber, cocinar, hacer hielo ni lavar alimentos.",
+   "dichos": [
+    {
+     "quien": "Gobierno de Santiago (Gobierno Regional)",
+     "fecha": "2026-12-19",
+     "zona": "Río Mapocho, estero San Francisco y sus canales",
+     "texto": "Recomendó no usar esa agua para beber, cocinar, preparar mamaderas o hielo ni para lavar alimentos, y evitar que mascotas y ganado la beban.",
+     "fuentes": [
+      {
+       "medio": "Meganoticias",
+       "titulo": "Recomendaciones del Gobierno de Santiago para la población, los animales y la agricultura",
+       "url": "https://www.meganoticias.cl/nacional/539047-contaminacion-rio-mapocho-recomendaciones-19-12-2026.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silvestres",
+   "grupo": "no",
+   "nombre": "Plantas y verduras silvestres de las orillas",
+   "resumen": "El Ministerio de Salud pide no consumirlas.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud",
+     "fecha": "2026-12-22",
+     "zona": "Bordes de los canales",
+     "texto": "Pidió no consumir vegetales silvestres que crecen junto a los canales.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos",
+       "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agua-potable",
+   "grupo": "si",
+   "nombre": "Agua de la llave",
+   "resumen": "Se puede tomar, según el Ministerio de Salud.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud",
+     "fecha": "2026-12-24",
+     "zona": "Red de agua potable",
+     "texto": "La ministra afirmó que hay certeza de que es totalmente segura.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+       "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+      }
+     ]
+    },
+    {
+     "quien": "Ministerio de Salud",
+     "fecha": "2026-12-21",
+     "zona": "Red pública",
+     "texto": "No es necesario comprar agua embotellada por esta emergencia.",
+     "fuentes": [
+      {
+       "medio": "24horas",
+       "titulo": "Contaminación del río Mapocho: Minsal aclara qué alimentos se pueden consumir",
+       "url": "https://www.24horas.cl/actualidad/nacional/rio-mapocho-minsal-aclara-que-alimentos-pueden-consumir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lechugas-otras",
+   "grupo": "si",
+   "nombre": "Lechugas hidropónicas, de agua de pozo o de origen conocido",
+   "resumen": "Se pueden consumir, según el Ministerio de Salud. Pregunta de dónde vienen.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud (ministra May Chomali)",
+     "fecha": "2026-12-24",
+     "zona": "Región Metropolitana y resto del país",
+     "texto": "Recomendó no dejar de comer lechuga, pero sí asegurarse de que no se haya regado por surcos con agua del Mapocho: preferir las hidropónicas, las regadas con agua de pozo o las de origen certificable. Si no se puede saber el origen, no comprarla. Según la ministra, las regadas con el Mapocho son una proporción mínima de las que se venden en Santiago.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+       "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frutas",
+   "grupo": "si",
+   "nombre": "Frutas",
+   "resumen": "Sin restricciones, según el Ministerio de Salud. No hay mediciones de frutas publicadas.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud",
+     "fecha": "2026-12-21",
+     "zona": "Sin distinción de zona",
+     "texto": "Informó que no hay restricciones especiales para comprar o consumir alimentos, ni indicación de evitarlos por marca, comuna de origen o fecha. Pidió lavar frutas y verduras con abundante agua potable. Es anterior al hallazgo en una lechuga.",
+     "fuentes": [
+      {
+       "medio": "24horas",
+       "titulo": "Contaminación del río Mapocho: Minsal aclara qué alimentos se pueden consumir",
+       "url": "https://www.24horas.cl/actualidad/nacional/rio-mapocho-minsal-aclara-que-alimentos-pueden-consumir"
+      }
+     ]
+    },
+    {
+     "quien": "Achipia (estimación por modelo)",
+     "fecha": "2026-12-22",
+     "zona": "Cultivos regados desde el canal Las Mercedes",
+     "texto": "Estimó muy bajo, en suelos neutros, el riesgo de que los frutales superen el límite europeo de cadmio usado como referencia; en suelos ácidos sería mayor. No midió fruta: es un cálculo.",
+     "fuentes": [
+      {
+       "medio": "Achipia",
+       "titulo": "Minuta técnica de evaluación de riesgo N° 12",
+       "url": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hortalizas",
+   "grupo": "reparos",
+   "nombre": "Otras verduras y hortalizas a la venta",
+   "resumen": "El Gobierno dice que son seguras. El Colegio Médico advierte que faltan mediciones.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud (ministra May Chomali)",
+     "fecha": "2026-12-22",
+     "zona": "Mercados, supermercados, ferias y hogares",
+     "texto": "Afirmó que las hortalizas y verduras que hoy se venden o están en las casas son seguras. Fue antes del hallazgo de cobre en una lechuga; el 24 de diciembre la medida se limitó a las lechugas.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos",
+       "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/"
+      },
+      {
+       "medio": "Minsal",
+       "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+       "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+      }
+     ]
+    },
+    {
+     "quien": "Ministro de Agricultura, Jaime Campos",
+     "fecha": "2026-12-22",
+     "zona": "Región Metropolitana",
+     "texto": "Reconoció que hubo riego con agua del Mapocho entre el 25 de noviembre y el 19 de diciembre, y sostuvo, según Achipia, que los niveles de metales en los cultivos no implicaban riesgo.",
+     "fuentes": [
+      {
+       "medio": "CNN Chile",
+       "titulo": "Ministro Campos confirma riego de cultivos con agua contaminada del río Mapocho, pero descarta riesgos para la salud humana",
+       "url": "https://www.cnnchile.com/pais/ministro-campos-confirma-riego-de-cultivos-con-agua-contaminada-del-rio-mapocho-pero-descarta-riesgos-para-la-salud-humana/"
+      }
+     ]
+    },
+    {
+     "quien": "Seremi de Agricultura RM",
+     "fecha": "2026-12-22",
+     "zona": "Región Metropolitana",
+     "texto": "Calificó de insignificante (probabilidad menor a 1%) el riesgo de consumir hortalizas, según Achipia. Los análisis de suelo y plantas de su programa seguían pendientes.",
+     "fuentes": [
+      {
+       "medio": "Cooperativa",
+       "titulo": "Gobierno: Mediciones indican que el riesgo de consumir hortalizas es insignificante, menor a 1%",
+       "url": "https://www.cooperativa.cl/noticias/pais/consumidores/gobierno-mediciones-indican-que-el-riesgo-de-consumir-hortalizas-es/2026-12-22/202843.html"
+      }
+     ]
+    },
+    {
+     "quien": "Ministro de Minería, Daniel Mas",
+     "fecha": "2026-12-23",
+     "zona": "Puntos de venta",
+     "texto": "Aseguró que las hortalizas que hoy se venden se pueden comer.",
+     "fuentes": [
+      {
+       "medio": "CNN Chile",
+       "titulo": "Ministro Mas asegura que las hortalizas que se comercializan “se pueden comer”",
+       "url": "https://www.cnnchile.com/pais/ministro-mas-hortalizas-seguras-consumo-contaminacion-mapocho/"
+      }
+     ]
+    },
+    {
+     "quien": "Colegio Médico de Santiago (presidenta, Francisca Crispi)",
+     "fecha": "2026-12-23",
+     "zona": "Hortalizas regadas con agua del Mapocho",
+     "texto": "Sostuvo que no hay datos para asegurar que sean seguras, pidió publicar las mediciones y recomendó evitarlas. Mientras tanto, ve más seguras las congeladas o de otras regiones.",
+     "fuentes": [
+      {
+       "medio": "BioBioChile",
+       "titulo": "¿Agua potable es segura, pero no hay certezas sobre hortalizas?",
+       "url": "https://www.biobiochile.cl/biobiotv/programas/expreso-bio-bio/2026/12/23/colmed-y-contaminacion-del-mapocho-agua-potable-es-segura-pero-no-hay-certezas-sobre-hortalizas.shtml"
+      }
+     ]
+    },
+    {
+     "quien": "Colegio Médico (presidenta, Anamaría Arriagada)",
+     "fecha": "2026-12-23",
+     "zona": "Región Metropolitana",
+     "texto": "Señaló que faltan datos para tener seguridad sobre el consumo de hortalizas y sugirió preferir las congeladas mientras no haya resultados concluyentes.",
+     "fuentes": [
+      {
+       "medio": "T13",
+       "titulo": "Las verduras más susceptibles a acumular metales ante la contaminación del Mapocho",
+       "url": "https://www.t13.cl/noticia/nacional/estas-son-las-verduras-mas-susceptibles-acumular-metales-ante-contaminacion-23-12-2026"
+      },
+      {
+       "medio": "CNN Chile",
+       "titulo": "Ministro Mas asegura que las hortalizas que se comercializan “se pueden comer”",
+       "url": "https://www.cnnchile.com/pais/ministro-mas-hortalizas-seguras-consumo-contaminacion-mapocho/"
+      }
+     ]
+    },
+    {
+     "quien": "Achipia",
+     "fecha": "2026-12-22",
+     "zona": "Cuenca del Mapocho",
+     "texto": "Estimó insignificante el riesgo por cadmio. Su minuta advierte que las concentraciones en hortalizas se calcularon con un modelo, no se midieron, y que la conclusión queda por verificar.",
+     "fuentes": [
+      {
+       "medio": "Achipia",
+       "titulo": "Minuta de comunicación de riesgos: agua de riego e inocuidad alimentaria",
+       "url": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-de-Comunicacion-de-Riesgos-Los-Bronces-agua-de-riego-e-inocuidad-alimentaria-.pdf"
+      },
+      {
+       "medio": "Achipia",
+       "titulo": "Minuta técnica de evaluación de riesgo N° 12",
+       "url": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hojas",
+   "grupo": "reparos",
+   "nombre": "Acelga, espinaca, repollo y otras verduras de hoja",
+   "resumen": "No tienen una restricción propia. Especialistas dicen que pueden acumular más metales.",
+   "dichos": [
+    {
+     "quien": "Ministerio de Salud",
+     "fecha": "2026-12-24",
+     "zona": "Cuenca del Mapocho",
+     "texto": "La petición de no vender alcanza solo a las lechugas, no a otros cultivos.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+       "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+      }
+     ]
+    },
+    {
+     "quien": "Francisco Albornoz, académico de Agronomía UC",
+     "fecha": "2026-12-23",
+     "zona": "Cultivos regados con agua contaminada",
+     "texto": "Los cultivos de hoja podrían acumular más ciertos compuestos; el aspecto de la planta no basta para saber si está contaminada.",
+     "fuentes": [
+      {
+       "medio": "T13",
+       "titulo": "Las verduras más susceptibles a acumular metales ante la contaminación del Mapocho",
+       "url": "https://www.t13.cl/noticia/nacional/estas-son-las-verduras-mas-susceptibles-acumular-metales-ante-contaminacion-23-12-2026"
+      }
+     ]
+    },
+    {
+     "quien": "Ricardo Cabeza, académico de la Universidad de Talca",
+     "fecha": "2026-12-17",
+     "zona": "Cultivos regados con agua contaminada",
+     "texto": "Las hortalizas de hoja merecen especial atención porque en las hojas se acumula manganeso; se necesitan análisis directos.",
+     "fuentes": [
+      {
+       "medio": "La Tercera",
+       "titulo": "Manganeso en el río Mapocho: ¿es seguro comer verduras y tomar agua de la llave?",
+       "url": "https://www.latercera.com/tendencias/noticia/manganeso-en-el-rio-mapocho-es-seguro-comer-verduras-y-tomar-agua-de-la-llave/"
+      }
+     ]
+    },
+    {
+     "quien": "Igor Pacheco, académico del INTA (U. de Chile)",
+     "fecha": "2026-12-21",
+     "zona": "Cultivos en desarrollo en la zona",
+     "texto": "La acumulación no está confirmada y esperaba un riesgo moderado o bajo; las hojas en crecimiento serían las más sensibles.",
+     "fuentes": [
+      {
+       "medio": "Meganoticias",
+       "titulo": "¿Es seguro comer frutas y verduras? Esto dicen expertos, ferias y agricultores",
+       "url": "https://www.meganoticias.cl/nacional/539197-es-seguro-comer-frutas-verduras-contaminacion-rio-mapocho-alzas-precios-21-12-2026.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peces",
+   "grupo": "sin",
+   "nombre": "Peces y otros animales del río",
+   "resumen": "No encontramos una indicación sanitaria sobre comerlos.",
+   "dichos": [
+    {
+     "quien": "Sernapesca",
+     "fecha": "2026-12-23",
+     "zona": "Ríos San Francisco y Mapocho",
+     "texto": "Pidió investigar el posible daño a peces nativos. Su informe, según lo publicado, no trata sobre consumo humano.",
+     "fuentes": [
+      {
+       "medio": "T13",
+       "titulo": "Sernapesca advierte posibles daños a especies nativas por derrame en Los Bronces",
+       "url": "https://www.t13.cl/noticia/nacional/derrame-bronces-sernapesca-advierte-posibles-danos-especies-24-12-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "animales",
+   "grupo": "sin",
+   "nombre": "Leche, carne y huevos",
+   "resumen": "No encontramos una indicación de la autoridad sobre su consumo.",
+   "dichos": [
+    {
+     "quien": "Gobierno de Santiago (Gobierno Regional)",
+     "fecha": "2026-12-19",
+     "zona": "Cauces afectados",
+     "texto": "Solo recomendó que el ganado no beba de esas aguas.",
+     "fuentes": [
+      {
+       "medio": "Meganoticias",
+       "titulo": "Recomendaciones del Gobierno de Santiago para la población, los animales y la agricultura",
+       "url": "https://www.meganoticias.cl/nacional/539047-contaminacion-rio-mapocho-recomendaciones-19-12-2026.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elaborados",
+   "grupo": "sin",
+   "nombre": "Vino, conservas y otros productos elaborados",
+   "resumen": "No encontramos indicaciones específicas.",
+   "dichos": []
+  }
+ ]
+}
