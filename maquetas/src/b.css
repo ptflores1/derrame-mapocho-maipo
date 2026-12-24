@@ -1,0 +1,51 @@
+.entrada{padding-block:1rem 1.25rem}
+.estado{font:400 1.0625rem/1.4 var(--serif);max-width:38em;margin-top:.5rem}
+.entrada nav{display:flex;gap:1.25rem;margin-top:.6rem;font-size:.875rem;font-weight:600}
+section[id]{border-top:2px solid var(--texto);padding-block:.9rem 2.5rem}
+h2{font:600 1.5rem/1.2 var(--serif)}
+.dos{display:grid;gap:1.5rem;margin-top:.75rem}
+@media(min-width:52rem){.entrada{padding-block:2.25rem 1.75rem}.estado{font-size:1.25rem}.dos{grid-template-columns:25rem minmax(0,1fr);gap:3rem;align-items:start}}
+
+/* Cauce: la línea la dibuja cada tramo; las ramas salen hacia la derecha. */
+.rio>li{position:relative}
+.rio>li::before{content:"";position:absolute;left:8px;top:0;bottom:0;border-left:6px solid var(--acento)}
+.rio>li.tenue::before{border-left-style:dotted}
+.rio>li:first-child::before{top:1.5rem}
+.rio>li:last-child::before{bottom:auto;height:1.5rem}
+.rio>li>button{display:grid;grid-template-columns:22px minmax(0,1fr) minmax(0,1fr);gap:0 .6rem;width:100%;padding:.75rem .4rem .75rem 0;border-bottom:1px solid var(--linea);position:relative;align-items:start}
+.nudo{width:16px;height:16px;margin:2px 0 0 3px;border-radius:50%;background:#fff;border:3px solid var(--texto);position:relative}
+.mina .nudo{border-radius:0;border-width:0;background:var(--texto);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.rio>li>button small{display:block;font-size:.75rem;color:var(--suave);line-height:1.35}
+.quien b{font-weight:600;display:block;line-height:1.3}
+.dato b{display:block;font:600 1.1875rem/1.2 var(--serif);color:var(--acento)}
+.rio>li>button:hover{background:var(--velo)}
+.rio>li>button[aria-expanded="true"]{background:var(--velo)}
+.rio>li>button[aria-expanded="true"] .nudo{background:var(--acento);border-color:var(--acento)}
+.rio>li.rama>button{padding-left:2.25rem;grid-template-columns:14px minmax(0,1fr) minmax(0,1fr)}
+.rio>li.rama>button::before{content:"";position:absolute;left:14px;width:1.9rem;top:1.35rem;border-top:2px solid var(--texto)}
+.rama .nudo{width:12px;height:12px;border-width:2px;border-radius:0}
+.panel{scroll-margin-top:1rem;padding:.75rem 0 1rem}
+.rio>li>.panel{padding-left:28px}
+.panel>h3{margin-bottom:.5rem}
+.lado{border-left:1px solid var(--linea);padding-left:2rem;min-height:10rem}
+.lado:empty,.lado:has(.aviso){border:0}
+@media(max-width:51.99rem){.lado{display:none}.panel>h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.rio>li>button{scroll-margin-top:.5rem}
+
+.leyenda{display:flex;flex-wrap:wrap;gap:.25rem 1rem;font-size:.75rem;margin-top:.4rem}
+.leyenda li{display:flex;align-items:center;gap:.35rem}
+.leyenda i{width:.9rem;height:.9rem}
+.leyenda .vertido{background:#cfd8de}
+.leyenda .raya,.calendario .raya{background:repeating-linear-gradient(45deg,#cfd8de 0 3px,#fff 3px 7px)}
+.leyenda .punto{width:6px;height:6px;border-radius:50%;background:var(--texto)}
+.leyenda .nnot{height:4px;background:var(--acento)}
+.semana,.calendario{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.semana{font-size:.75rem;color:var(--suave);margin-bottom:3px}
+.calendario button{height:3.4rem;border:1px solid var(--linea);padding:2px 4px;display:flex;flex-direction:column;justify-content:space-between;font-size:.75rem}
+.calendario button b{font-weight:600}
+.calendario .vertido{background:#cfd8de}
+.calendario button[aria-pressed="true"]{border:2px solid var(--texto)}
+.marcas{display:flex;flex-wrap:wrap;gap:2px}.marcas i{width:5px;height:5px;border-radius:50%;background:var(--texto)}
+.nnot{display:block;height:4px;background:var(--acento);flex:none}
+.del-dia>h3{margin-bottom:.25rem}
+.del-dia .fichas .ficha{display:block}
