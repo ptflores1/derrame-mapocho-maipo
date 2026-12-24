@@ -358,5 +358,124 @@
   "quien": "Cálculo de BioBioChile a partir de cuatro memorandos técnicos de Anglo American",
   "medio": "BioBioChile",
   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/desastre-en-lo-barnechea-anglo-american-vertio-241-millones-de-litros-de-solucion-industrial-al-rio.shtml"
+ },
+ "serie": {
+  "punto": "Río Mapocho, estación Los Almendros",
+  "medida": "metal total",
+  "unidad": "mg/L",
+  "limite": 0.2,
+  "norma": "NCh 1333 (riego)",
+  "quien": "Laboratorio contratado por Anglo American (Centro de Ecología Aplicada), informes entregados a la SMA",
+  "medio": "Diario Financiero",
+  "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un",
+  "url_cotejo": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/10/medidor-caido-y-mas-descargas-de-quimicos-los-informes-por-contaminacion-al-agua-de-anglo-american.shtml",
+  "metales": [
+   "Manganeso",
+   "Cobre"
+  ],
+  "muestras": [
+   {
+    "fecha": "2026-11-24",
+    "Manganeso": 0.51,
+    "Cobre": 0.98,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-03",
+    "Manganeso": 18.73,
+    "Cobre": 12.71,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-04",
+    "Manganeso": 35.13,
+    "Cobre": 35.27,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-05",
+    "Manganeso": 38.15,
+    "Cobre": 28.37,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-06",
+    "Manganeso": 35.02,
+    "Cobre": 18.46,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-09",
+    "Manganeso": 6.56,
+    "Cobre": 5.85,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-10",
+    "Manganeso": 3.47,
+    "Cobre": 4.07,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-11",
+    "Manganeso": 5.07,
+    "Cobre": 4.62,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-12",
+    "Manganeso": 5.88,
+    "Cobre": 4.05,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-13",
+    "Manganeso": 4.07,
+    "Cobre": 3.98,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-14",
+    "Manganeso": 10.86,
+    "Cobre": 6.71,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-15",
+    "Manganeso": 3.74,
+    "Cobre": 2.87,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-16",
+    "Manganeso": 3.14,
+    "Cobre": 3.34,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-17",
+    "Manganeso": 2.44,
+    "Cobre": 2.91,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-18",
+    "Manganeso": 1.84,
+    "Cobre": 2.44,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-19",
+    "Manganeso": 94.1,
+    "Cobre": 180.0,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   },
+   {
+    "fecha": "2026-12-20",
+    "Manganeso": 95.25,
+    "Cobre": 166.0,
+    "url": "https://www.df.cl/empresas/medio-ambiente/mas-senala-que-anglo-mostro-disposicion-a-reparar-a-agricultores-en-un"
+   }
+  ]
  }
 }

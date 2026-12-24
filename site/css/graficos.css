@@ -19,6 +19,19 @@ table { border-collapse: collapse; width: 100%; min-width: 30rem; font-variant-n
 th, td { text-align: right; padding: .35rem .5rem; border-bottom: 1px solid var(--linea); }
 th:first-child { text-align: left; padding-left: 0; }
 
+#g-serie { max-width: 44rem; }
+#g-serie h4 { margin-top: 1rem; }
+.serie { display: block; touch-action: pan-y; font-size: .75rem; }
+.serie text { fill: var(--suave); }
+.serie .rotulo { fill: var(--texto); font-weight: 700; }
+.serie .rejilla { stroke: var(--linea); }
+.serie .eje { stroke: #9a9a9a; }
+.serie .limite { stroke: var(--texto); stroke-dasharray: 4 3; }
+.serie .guia { stroke: #9a9a9a; }
+.serie .linea { fill: none; stroke: var(--acento); stroke-width: 2; stroke-linejoin: round; }
+.serie .punto { fill: var(--acento); stroke: var(--fondo); stroke-width: 1.5; }
+.serie .punto.activo { fill: var(--texto); }
+
 .subtitulo { margin-top: 2rem; }
 .valor { font: 600 1.125rem/1.35 var(--serif); margin-block: .15rem; }
 
@@ -39,5 +52,5 @@ th:first-child { text-align: left; padding-left: 0; }
 
 @media (min-width: 46rem) {
   #g-metales .fila { padding-block: 1rem; }
-  .grafico > .clave, .grafico > h3, #g-tabla, .rio, #g-volumen, #g-oficial { margin-left: calc(var(--columna) + var(--calle)); }
+  .grafico > .clave, .grafico > h3, #g-serie, #g-tabla, .rio, #g-volumen, #g-oficial { margin-left: calc(var(--columna) + var(--calle)); }
 }
