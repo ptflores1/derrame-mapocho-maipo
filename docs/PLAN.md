@@ -45,6 +45,8 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 2. Diseño e interfaz | `docs/fase-2-diseno.md` | `site/*.html`, `site/css/`, `site/js/`, `site/fonts/` | hecha |
 | 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | hecha (falta habilitar Pages) |
 | 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | hecha (24-12-2026), sin leer las notas completas |
+| 5. Visualizaciones | `docs/fase-5-graficos.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | pendiente |
+| 6. Línea de tiempo (rama aparte) | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | pendiente |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
 
