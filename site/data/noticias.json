@@ -1,6 +1,34 @@
 {
  "noticias": [
   {
+   "id": "2121695e6305b8bf",
+   "titulo": "Claudio Orrego: “Si falta (usar) una herramienta legal como el estado de Catástrofe, al gobierno no le puede temblar la mano”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/claudio-orrego-si-falta-usar-una-herramienta-legal-como-el-estado-de-catastrofe-al-gobierno-no-le-puede-temblar-la-mano/",
+   "publicado": "2026-12-24T20:00:00Z"
+  },
+  {
+   "id": "5c6e5b52efedd438",
+   "titulo": "¿En qué fijarse al comprar verduras tras emergencia en Los Bronces? Expertos dan claves para proceso seguro",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT3dXRzFEck0yQUl3VmNQU1NFbVlwTUtYbDEyRnRNbHk4TXlaTGc0eUhiZnNuZ1JoaDBscnQxeU1hMnhsc0dIb2RjTGJ5SWx3X0VjZU9ZWEpTSnZlZ1Z0TEtaaUtrdFd0UnlPZlNFcUg0bjk2TUdUQzVoMkwzSVVEYS1GdVFOZlA0YmZfWjg3dmNBS1BrZ080SXU4QzFEZnd6VmJsMks5NlJlZ3g1MXJ1WUV4ZC1DTXVrWWljdjIwSWEwcFBPOWdELU9COGw4TXl5YWY1aVlGWDJLbTV5bHBJ",
+   "publicado": "2026-12-24T19:58:56Z"
+  },
+  {
+   "id": "4fc3639ff6a95932",
+   "titulo": "Tribunal Ambiental ordena nuevas medidas cautelares a Anglo American por contaminación al río Mapocho",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/24/tribunal-ambiental-ordena-nuevas-medidas-cautelares-a-anglo-american-por-contaminacion-al-rio-mapocho/",
+   "publicado": "2026-12-24T19:51:42Z"
+  },
+  {
+   "id": "31c25885a702cddd",
+   "titulo": "Por contaminación del río Mapocho: Municipalidad de Santiago cerró preventivamente el Parque de Los Reyes",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaHRjU25DVnBreDdWaGZVYmhnTHA4WGhadWprV0EydldTZUpFRTh6aXBCQ2duZjJ2Sk1GYk9TdHE4b0c4clNoTFVRZVRpekxRZ1UzcUxxTTU2ZkdVSi1ZTHdQbmF5aFp4X1d2YW11dTYxeXM2dHhTMHJLTkNMazNZVmtyZ0c5SjhXU2gzeXhpWDlQV2J1U3RHc0c5dWpuclI2X2RoTjYzWFlaSWZJUlBxUzRZejd1YktDbC1WRHNBT0NxVC0tNzM2SllOY0JLTXlNRlZTZC1IcWRSWXdNNDg2cXVxUjY",
+   "publicado": "2026-12-24T19:49:24Z"
+  },
+  {
    "id": "b61a1f75e09402f4",
    "titulo": "No solo el Mapocho: hackeo a Anglo American expone episodio de rebalse de más de 400.000 litros de agua contaminada en Colina",
    "medio": "Reportea",
@@ -13,6 +41,13 @@
    "medio": "EFE - Agencia de noticias",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ",
    "publicado": "2026-12-24T19:31:11Z"
+  },
+  {
+   "id": "80b277201ef57b2a",
+   "titulo": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
+   "medio": "Diario Financiero",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGl3LTctYi12WWRRVlh6WTRnYjg4dTFFSEhZOW9JUV8zc2tOek1zd09TY0NZSHdWajdfME5BZ0VyWjhGeUxkQ0c4TWJoMWpFZlN0ZWt4ZDlCbDNLLTl1VDN6djJvcTZHdDJocWV1NzFxYVZKMlN4WEEyaWF5QlRicXVIMTVDS3BJZWZuTnA1X1c4VU1hdDZBR2JvOWRQZlJrUjhHS01GckNuSTFYbzlEdHZYd3A1V0U",
+   "publicado": "2026-12-24T19:31:00Z"
   },
   {
    "id": "2ba32be3af9453fb",
@@ -363,6 +398,13 @@
    "medio": "Futuro Chile",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQamRnTWw3bWdHMFB3Rl9hMndfWUI4am1FckJVYTlwNGtPWWlCZzVzYVNhWC1rZWI2R1ZFM3ZJVWJjQ1VEa0pxTklRMHBUNEZhLXFLMlhQcERxQ0REdnBJQWZOb29rTm8xdUtiZWZzNVRDMVFIeXVOV2k4eVYwa0gwcWdrZEhCRk16VWN5WV9MbGZTYlNtS0xLbU9zbE5ZYXJaT0ZsdHNMQmtxdkVSRjFzc3dMYm9JaE03Nl9iaFVCVXfSAcYBQVVfeXFMUDFTaDgzNl9ESUlLSHRkSFhWRnRhOGNpQzU0ekw1eThlMlBVWGxNak40QkdqWEhSeFdYTWlFWnBhbnlBbnFmZlp5TTlUVUNSQmtnRVRiT0UtN2lnLWdPX0FEWlBOOV9oZWwyeXdyVTA3T0Z2eHU0dTdnZUZicHFSamdRVFN1UldoZjlYNk50YjRONVA5RGdMNHZxNXE3OGtzamhYanZ1ZDVlR0lIekEyeldldlNLVjJscWFfc2xWRk11T05xVC1n",
    "publicado": "2026-12-24T16:21:12Z"
+  },
+  {
+   "id": "95e9789449c2c8c6",
+   "titulo": "Alerta por lechugas posiblemente contaminadas por el Mapocho: Ministra de Salud hizo urgente llamado",
+   "medio": "La Cuarta",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaktVWjBfUXdReS1zZjhJeC0zekdUWDI0dWt3RXdUR0dxMmh2c0FYR1VBX3JITU5JSnhfdlVSMlhIdlE1QXdCT1JiQjB3ekN0MDBHak5zSXZ5Nm45TzFpend2ZUFTbk5BUUZQa1JUUHBPZHNTcWZFWGRtM0NlRDB2eW04VzlEM0UzZ3V1NGJ6ek5PLTR4UEpsd0FuNllkRlpsOHRZWUlFTGpLdjdPX0RPem43azJsUkp5anpzMUxETFdzRm93S2tObFJ5eHZTVGZ3dXdCZENB0gH3AUFVX3lxTFBQOTdQVFNNdzdJS01RTVhDMVpUakJjekdBSW1SYWllOFpuTmhUTVdiUDVOWEstYU0ydFlxY3FLd2lacUNCbF9qZUFXRDR1cDhxNjlSY0U1X25Kc3dhQnZBTDJXQjJ0aFYxQXE3bzlQSmZVMzJQMVVabVZ3Z0Zyb01iQTFwSEY1a2QtQ1N3S3JWZmZCMjhtMTZMS1lRcGRmVjB0M0c5YUE3Tm9QcHFnclJfTFI5MG1ZUjVualJkU01waFZtWTdySFFYUGJubkUwMk9leXpmOVBxbnJwejhNNy1yX0FicDdNQjJQSWZ2RmNZUG9pSWNfT0k",
+   "publicado": "2026-12-24T16:20:17Z"
   },
   {
    "id": "380d68c28604b8a8",
@@ -1126,6 +1168,13 @@
    "medio": "ADN Radio",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcnlfczBpanI1RkVfZWZ4azFBbkNtT1VkM04yRWN4Rk9pTmVoTVV1ZDhVbm9oOW1zM3F0M2JCVUhlZUZrOGpmS0lwQzlvRW5YWjhKVjYwT2xIVXdFeWJqdGNuaXFYX2V2ZDdpVW44QkVCdTRabjUtRm5GYTFFTC10SndYenpfbVNhVzZ4MV8ydTc4eVFUdVBzb2xJaWl6S09Jd0JlMHk3ZmszV196Y1VXNEVHVmNqZDZWOExScng4b2ZSTVBMaVRyV2o3VG9YanNPS0tfcUd4V0duQW5KZEZzTkFYR3pacGJh0gH8AUFVX3lxTE9sXzhFMDRpN2lPUWJZTHhyWFhSR0Nydms3STQ5dXhUV0NjN1NmRFpzNWh0dUJPYW16Tm5STWdEbzRBdUxxWFMtT3g2aUJ1dkcwbllVX19MendTN2lMYm5uNV9SbEstSmFWNWxmYjNWR0pDSlpkaHFyOFNfUjQ1WlpjeTRYQVdpdXkza1l4alo5a0JZaVgxbjNObnRHdXJ1M29tbDMzdUNoRlRtLXlBUC1NYXNrTl9KSDVPZ1BiQWdUTHM2Wm9aZmd3bEZnNnk3cWxFYzREMjhPU3NCdzkxaGVxVmt2d3JJaHNPSVFZSXJvbjRjeS14NDRwdFlhQQ",
    "publicado": "2026-12-23T21:20:20Z"
+  },
+  {
+   "id": "450c52583157f418",
+   "titulo": "Papelón en comisión por Los Bronces: diputada del PDG anuncia “renuncia” de ministra del Medio Ambiente por un posteo falso en Instagram",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNnV3Q3ZLLVhqYWx2VWk0RnQtcEF6N09jSGx4VTJnYWlnOFJwa2ZmcllpX3NWUW04Tm0xN0MwV0NZSTdvYmVzQnVWWTF0MlRjemFOZHNlMFJQY3Y4YzdqOFdkWTRRTVFJY3c2R3NKV09SVENjNllHMVlEaGhISmJ5cEZMY1ZESDQ1YUpLZGxSSlhFOTcxOUlEQndma0owd1JhRDdYRVZLRTNNUmUxZGIycTV4emx1cWJ6cjNQYkhzNV8xaUF0cEhNWXdLUUcxV2JBSVFuMkV6ZFBJYVNYY1FOVFJRb0ZpZU8ycHA5RjY3UERCN3ZxeUNkZWtVMVJpUdIBkgJBVV95cUxQZ3FiWmZQTWowclg3bUtON3VISjJyM0l4cmMzMHR4NXE3dGJZVWNERmNzbE9DVXlRX1E3dDgyTkxIQ0hsVDBTWE9hOWxxRnY5VUhKNVV2U1dDb1pscDlBdnRzTEdCcl9hVGk0bVR5aVE3SWh1VHFVbW9IX2MzU3hsQ0JoaWt2VVNIMkdmN1QtNXN5bGRsTW9uMzUxSGd6VzdFSUVwNFBuN2tTdVlvLWY1WjdyMnNvSFNXZ3BxaktVd1hHTWNKdWxzLVg3SXRNMUViUmJVdjBNM05oMHk5aWJyNFZhMDAzNUFFMWRZQ3FVVmk2Mk44dkF2bHZnWkowTmVUOTBCNVJxUTlmS3JGalpodXZ3",
+   "publicado": "2026-12-23T20:40:46Z"
   },
   {
    "id": "70bd3c24418652da",
