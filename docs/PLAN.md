@@ -46,7 +46,7 @@ Página pública que muestra la cronología del caso y las noticias nuevas, actu
 | 3. Actualización horaria y despliegue | `docs/fase-3-automatizacion.md` | `scripts/`, `tests/`, `.github/`, `site/data/noticias.json`, `.gitignore` | hecha (falta habilitar Pages) |
 | 4. Integración y revisión | `docs/fase-4-revision.md` | cualquiera, más `README.md` | hecha (24-12-2026), sin leer las notas completas |
 | 5. Visualizaciones | `docs/fase-5-graficos.md` | `site/` (sección "En cifras"), `site/data/graficos.json` | pendiente |
-| 6. Línea de tiempo (rama aparte) | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | pendiente |
+| 6. Línea de tiempo (rama aparte) | `docs/fase-6-linea-de-tiempo.md` | `site/`, `site/data/hitos.json` | hecha en la rama `linea-de-tiempo` (24-12-2026), por evaluar |
 
 Las fases 1 a 3 pueden ir en paralelo porque comparten solo el contrato de datos.
 
@@ -70,3 +70,8 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 - Habilitar Pages (ver arriba) y revisar el sitio publicado.
 - Actualizar la cronología con hechos posteriores al 24-12.
 - El filtro aún puede aceptar notas de la comuna o provincia de Maipo sobre agua potable o contaminación.
+
+## Pendientes de la fase 6
+- El dueño debe evaluar `site/linea-de-tiempo.html` antes de pasarla a `main`.
+- Cotejar citas textuales y lo anotado en `docs/hitos-notas.md`.
+- La página es estática: actualizar `site/data/hitos.json` con hechos posteriores al 24-12.

@@ -1,0 +1,691 @@
+{
+ "actualizado": "2026-12-24T20:00:00-03:00",
+ "inicio": "2026-11-25",
+ "periodos": [
+  {
+   "desde": "2026-11-25",
+   "hasta": "2026-11-25",
+   "hito": "v-25",
+   "detalle": "25 nov (día 0): primer rebalse al estero San Francisco.",
+   "intermitente": false
+  },
+  {
+   "desde": "2026-11-27",
+   "hasta": "2026-12-08",
+   "hito": "v-27",
+   "detalle": "27 nov a 8 dic: descarga desde la planta de neutralización, según el Consejo de Defensa del Estado.",
+   "intermitente": false
+  },
+  {
+   "desde": "2026-12-09",
+   "hasta": "2026-12-14",
+   "hito": "e-08",
+   "detalle": "9 a 14 dic: descargas y filtraciones intermitentes, según reportes de la empresa citados por BioBioChile.",
+   "intermitente": true
+  },
+  {
+   "desde": "2026-12-19",
+   "hasta": "2026-12-21",
+   "hito": "v-19",
+   "detalle": "19 a 21 dic: nuevo derrame. La empresa y la SMA discrepan sobre cuándo terminó.",
+   "intermitente": false
+  }
+ ],
+ "antecedentes": [
+  {
+   "id": "a-2024",
+   "fecha": "2024-01-01",
+   "administracion": "Gobierno de Gabriel Boric",
+   "titulo": "La SMA ya tenía un procedimiento contra Los Bronces",
+   "descripcion": "Se inició en 2024 y derivó en un programa de cumplimiento. La Contraloría anunció que lo revisará.",
+   "fuentes": [
+    {
+     "medio": "Meganoticias",
+     "titulo": "Contraloría indaga alerta de mayo de 2025",
+     "url": "https://www.meganoticias.cl/nacional/539201-contraloria-investiga-fiscalizacion-descargas-mina-los-bronces-rio-mapocho-21-12-2026.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "SMA formula cargo gravísimo a Anglo American",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/17/los-bronces-arriesga-clausura-sma-formula-cargo-gravisimo-a-anglo-american-tras-derrame-minero.shtml"
+    }
+   ],
+   "fecha_texto": "2024"
+  },
+  {
+   "id": "a-denuncia",
+   "fecha": "2025-05-20",
+   "administracion": "Gobierno de Gabriel Boric",
+   "titulo": "Denuncia por color inusual en el Mapocho",
+   "descripcion": "La Dirección General de Aguas (DGA) recibe una denuncia por un color “calipso fluorescente” observado en Lo Barnechea entre abril y mayo.",
+   "fuentes": [
+    {
+     "medio": "Meganoticias",
+     "titulo": "“Todavía no obtenemos respuesta”: denunciante que alertó en 2025",
+     "url": "https://www.meganoticias.cl/nacional/539291-denuncia-los-bronces-kast-boric-contraloria-mega-investiga-2025-22-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "a-informe",
+   "fecha": "2025-09-26",
+   "administracion": "Gobierno de Gabriel Boric",
+   "titulo": "Informe de la DGA: metales sobre los umbrales",
+   "descripcion": "Detecta excedencias de manganeso, hierro, arsénico y pH, y señala que el arsénico es un riesgo significativo para la salud. Según el informe, el origen es consistente con una posible influencia de la actividad minera aguas arriba.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Contraloría amplía investigación y apunta a denuncias desde 2025",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/contraloria-amplia-investigacion-por-crisis-de-anglo-american-y-apunta-a-denuncias-desde-2025.shtml"
+    },
+    {
+     "medio": "CIPER",
+     "titulo": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
+     "url": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/"
+    }
+   ]
+  },
+  {
+   "id": "a-derivacion",
+   "fecha": "2025-10-13",
+   "administracion": "Gobierno de Gabriel Boric",
+   "titulo": "La DGA deriva los antecedentes a la SMA",
+   "descripcion": "La DGA rechazó la denuncia porque no observó descargas y envió los antecedentes a la Superintendencia del Medio Ambiente (SMA), según CIPER. Modatima sostiene que no ha recibido respuesta.",
+   "fuentes": [
+    {
+     "medio": "CIPER",
+     "titulo": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
+     "url": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "“Todavía no obtenemos respuesta”: denunciante que alertó en 2025",
+     "url": "https://www.meganoticias.cl/nacional/539291-denuncia-los-bronces-kast-boric-contraloria-mega-investiga-2025-22-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "a-sin-cargos",
+   "fecha": "2026-03-11",
+   "administracion": "Gobiernos de Boric y Kast (desde el 11 de marzo)",
+   "titulo": "El caso de 2025 sigue sin cargos",
+   "descripcion": "La SMA confirmó en diciembre de 2026 que lo investiga de forma reservada, “en una fase final”. Hasta entonces no había formulado cargos, según CIPER. El cambio de gobierno ocurrió con esa investigación pendiente.",
+   "fuentes": [
+    {
+     "medio": "CIPER",
+     "titulo": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
+     "url": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/"
+    }
+   ],
+   "fecha_texto": "De 2025 a diciembre de 2026"
+  },
+  {
+   "id": "a-deshielo",
+   "fecha": "2026-11-09",
+   "administracion": "Gobierno de José Antonio Kast",
+   "titulo": "La empresa avisa a la SMA de un deshielo excepcional",
+   "descripcion": "Dieciséis días antes del primer rebalse, Anglo American informa por carta que en algunos sectores hay la mayor cantidad de nieve en 40 años y describe medidas preventivas. La SMA sostuvo después que la empresa no acreditó algunas de ellas.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo American advirtió a la SMA sobre riesgo de deshielo 16 días antes de primer derrame",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/anglo-american-advirtio-a-la-sma-sobre-riesgo-de-deshielo-16-dias-antes-de-primer-derrame.shtml"
+    }
+   ]
+  }
+ ],
+ "hitos": [
+  {
+   "id": "v-25",
+   "fecha": "2026-11-25",
+   "carril": "vertido",
+   "titulo": "Primer rebalse al estero San Francisco",
+   "descripcion": "Según el Consejo de Defensa del Estado, con datos de la empresa, la falla eléctrica fue a las 02:24 y el rebalse a las 03:40. El primer aviso a Aguas Andinas llegó a las 14:16, más de diez horas después, y ni ella ni la Superintendencia de Servicios Sanitarios fueron informadas antes.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American tardó más de 10 horas en reportar a Aguas Andinas",
+     "url": "https://www.latercera.com/nacional/noticia/lo-pregunte-y-no-me-supieron-decir-anglo-american-tardo-mas-de-10-horas-en-reportar-a-aguas-andinas-primer-rebalse-de-los-bronces/"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo American informa rebalse hacia estero en mina Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/27/anglo-american-informa-rebalse-hacia-estero-en-mina-los-bronces-apunta-a-deshielo-y-el-nino.shtml"
+    }
+   ]
+  },
+  {
+   "id": "e-26",
+   "fecha": "2026-11-26",
+   "carril": "estado",
+   "titulo": "La SMA fiscaliza en terreno",
+   "descripcion": "Primera fiscalización, al día siguiente del rebalse.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo American informa rebalse hacia estero en mina Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/27/anglo-american-informa-rebalse-hacia-estero-en-mina-los-bronces-apunta-a-deshielo-y-el-nino.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ],
+   "medida": "Primera fiscalización de la SMA en terreno"
+  },
+  {
+   "id": "v-27",
+   "fecha": "2026-11-27",
+   "carril": "vertido",
+   "titulo": "Comienza una descarga desde la planta de neutralización",
+   "descripcion": "Desde las 22:00. Según la SMA, la empresa la reportó recién el 29 a las 18:46, fuera de plazo. Según el Consejo de Defensa del Estado, se mantuvo al menos hasta el 8 de diciembre.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "SMA formula cargo gravísimo a Anglo American",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/17/los-bronces-arriesga-clausura-sma-formula-cargo-gravisimo-a-anglo-american-tras-derrame-minero.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  },
+  {
+   "id": "v-01",
+   "fecha": "2026-12-01",
+   "carril": "vertido",
+   "titulo": "Aguas Andinas detiene seis plantas",
+   "descripcion": "La empresa sanitaria paraliza preventivamente seis de las ocho plantas de Aguas Cordillera.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "La cronología del desastre y que Kast abordó 26 días después",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/la-cronologia-del-desastre-ambiental-de-anglo-american-en-el-mapocho-y-que-kast-abordo-26-dias-despues.shtml"
+    }
+   ]
+  },
+  {
+   "id": "e-02",
+   "fecha": "2026-12-02",
+   "carril": "estado",
+   "titulo": "La SMA ordena medidas urgentes",
+   "descripcion": "Exige reducir las descargas, monitorear a diario y cita a declarar a tres ejecutivos.",
+   "fuentes": [
+    {
+     "medio": "Diario Financiero",
+     "titulo": "SMA dicta medidas urgentes a Anglo American",
+     "url": "https://www.df.cl/empresas/medio-ambiente/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces"
+    }
+   ],
+   "medida": "Medidas urgentes de la SMA"
+  },
+  {
+   "id": "e-03",
+   "fecha": "2026-12-03",
+   "carril": "estado",
+   "titulo": "La autoridad sabe que la causa informada estaba incompleta",
+   "descripcion": "Declaran los ejecutivos ante la SMA. Según el académico Carlos Peña, ese día la autoridad supo por la propia empresa que faltaba información; La Tercera sostiene que la SMA ya tenía antecedentes claros del riesgo, 16 días antes de pedir la paralización. El Gobierno sostiene que no los tenía.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    },
+    {
+     "medio": "Emol",
+     "titulo": "A casi un mes del primer derrame: las críticas a la comunicación de las autoridades",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/21/1220546/criticas-reaccion-autoridades-mapocho-contaminado.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Las tensiones y señales contradictorias que complican a La Moneda",
+     "url": "https://www.latercera.com/politica/noticia/los-bronces-las-tensiones-y-senales-contradictorias-que-complican-a-la-moneda-en-el-manejo-de-la-crisis/"
+    }
+   ]
+  },
+  {
+   "id": "e-07",
+   "fecha": "2026-12-07",
+   "carril": "estado",
+   "titulo": "La SMA ordena nuevas medidas",
+   "descripcion": "Pide un programa de vigilancia en tres días hábiles y un plan de manejo y control en cinco.",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "SMA ordena nuevas medidas a Anglo American",
+     "url": "https://www.emol.com/noticias/Economia/2026/12/07/1219365/sma-medidas-anglo-american.html"
+    }
+   ]
+  },
+  {
+   "id": "e-08",
+   "fecha": "2026-12-08",
+   "carril": "estado",
+   "titulo": "La SMA informa “descarga cero”",
+   "descripcion": "El cese fue temporal: después se informaron nuevas descargas y filtraciones.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "La cronología del desastre y que Kast abordó 26 días después",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/la-cronologia-del-desastre-ambiental-de-anglo-american-en-el-mapocho-y-que-kast-abordo-26-dias-despues.shtml"
+    },
+    {
+     "medio": "T13",
+     "titulo": "SMA: “Ya se constató la descarga cero”",
+     "url": "https://www.t13.cl/noticia/nacional/sma-entrega-alentadoras-noticias-sobre-descargas-bronces-ya-se-constato-descarg-8-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "j-09",
+   "fecha": "2026-12-09",
+   "carril": "justicia",
+   "titulo": "La Contraloría abre una investigación",
+   "descripcion": "De oficio, sobre la actuación de los fiscalizadores. El 21 la amplía a más organismos y a la denuncia de 2025. No ha emitido conclusiones.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Contraloría amplía investigación y apunta a denuncias desde 2025",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/contraloria-amplia-investigacion-por-crisis-de-anglo-american-y-apunta-a-denuncias-desde-2025.shtml"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "Contraloría indaga alerta de mayo de 2025",
+     "url": "https://www.meganoticias.cl/nacional/539201-contraloria-investiga-fiscalizacion-descargas-mina-los-bronces-rio-mapocho-21-12-2026.html"
+    }
+   ],
+   "medida": "Contraloría investiga a los fiscalizadores"
+  },
+  {
+   "id": "j-11",
+   "fecha": "2026-12-11",
+   "carril": "justicia",
+   "titulo": "Vecinos y FIMA denuncian ante la SMA",
+   "descripcion": "Habitantes de la cuenca y la Corporación Defensa de la Cuenca del Mapocho piden sanciones.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  },
+  {
+   "id": "e-14",
+   "fecha": "2026-12-14",
+   "carril": "estado",
+   "titulo": "La ministra de Medio Ambiente informa al Senado",
+   "descripcion": "Francisca Toledo señala que el agua potable de Las Condes, Vitacura y Lo Barnechea no presenta afectación.",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "Lo que ocurrió, lo impreciso y lo que sí podría pasar",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/15/1219940/los-bronces-contaminacion-mapocho.html"
+    }
+   ]
+  },
+  {
+   "id": "e-17",
+   "fecha": "2026-12-17",
+   "carril": "estado",
+   "titulo": "La SMA formula tres cargos",
+   "descripcion": "Uno gravísimo, uno grave y uno leve, contra Anglo American Sur.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "SMA formula cargo gravísimo a Anglo American",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/17/los-bronces-arriesga-clausura-sma-formula-cargo-gravisimo-a-anglo-american-tras-derrame-minero.shtml"
+    }
+   ],
+   "medida": "Formulación de cargos de la SMA"
+  },
+  {
+   "id": "j-18",
+   "fecha": "2026-12-18",
+   "carril": "justicia",
+   "titulo": "Fiscalía y PDI hacen peritajes en la faena",
+   "descripcion": "Diligencia de cerca de nueve horas.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Fiscalía y PDI llegan a la mina Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/18/fiscalia-y-pdi-llegan-a-la-mina-los-bronces-para-investigar-contaminacion-al-rio-mapocho.shtml"
+    }
+   ],
+   "medida": "Peritajes de Fiscalía y PDI"
+  },
+  {
+   "id": "v-19",
+   "fecha": "2026-12-19",
+   "carril": "vertido",
+   "titulo": "Nuevo derrame tiñe de verde el Mapocho",
+   "descripcion": "La empresa asegura que cesó la noche del 20; la SMA, que continuaba el 21.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Anglo American confronta a la SMA",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-american-confronta-a-la-sma-insistio-categoricamente-que-detuvo/2026-12-22/142729.html"
+    }
+   ]
+  },
+  {
+   "id": "j-19",
+   "fecha": "2026-12-19",
+   "carril": "justicia",
+   "titulo": "El Tribunal Ambiental autoriza paralizar Los Bronces",
+   "descripcion": "La SMA lo pidió a las 9:49 y a las 10:45 se autorizó, por 10 días; había pedido 30.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Tribunal Ambiental autoriza a la SMA a paralizar Los Bronces por 10 días",
+     "url": "https://www.t13.cl/noticia/nacional/tribunal-ambiental-autoriza-sma-paralizar-bronces-por-10-dias-19-12-2026"
+    }
+   ],
+   "medida": "Paralización de la faena (pedida por la SMA)"
+  },
+  {
+   "id": "e-19",
+   "fecha": "2026-12-19",
+   "carril": "estado",
+   "titulo": "Alerta sanitaria y emergencia agrícola",
+   "descripcion": "El Gobierno las decreta para la Región Metropolitana.",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Alerta sanitaria y paralización de Los Bronces",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alerta-sanitaria-y-paralizacion-de-los-bronces-por-10-dias-tras-nuevo/2026-12-19/125036.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno decreta emergencia agrícola",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-decreta-emergencia-agricola-y-cursa-tercer-sumario-sanitario-a-los-bronces-por-derrames.shtml"
+    }
+   ],
+   "medida": "Alerta sanitaria y emergencia agrícola"
+  },
+  {
+   "id": "e-21",
+   "fecha": "2026-12-21",
+   "carril": "estado",
+   "titulo": "El Presidente Kast se pronuncia y anuncia nueve medidas",
+   "descripcion": "Primera vez que se pronuncia sobre el caso, según BioBioChile y Emol. Encabeza un comité de emergencia y deja al ministro de Minería como coordinador.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "La agenda de Kast en pleno desastre ambiental",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/de-ceremonias-religiosas-a-una-gira-al-norte-la-agenda-de-kast-en-pleno-desastre-ambiental-los-bronces.shtml"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Los 9 anuncios del Presidente Kast",
+     "url": "https://www.t13.cl/noticia/nacional/estos-fueron-9-anuncios-del-presidente-kast-derrame-bronces-21-12-2026"
+    }
+   ],
+   "medida": "Primer pronunciamiento del Presidente y comité de emergencia"
+  },
+  {
+   "id": "j-21",
+   "fecha": "2026-12-21",
+   "carril": "justicia",
+   "titulo": "El Consejo de Defensa del Estado se querella",
+   "descripcion": "Contra el gerente general de Los Bronces y la gerenta de Medio Ambiente, y demanda por daño ambiental contra Anglo American Sur.",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "CDE se querella contra altos ejecutivos de Anglo American",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/22/1220654/cde-querella-ejecutivos-anglo-american.html"
+    }
+   ],
+   "medida": "Querella y demanda del Consejo de Defensa del Estado"
+  },
+  {
+   "id": "e-23",
+   "fecha": "2026-12-23",
+   "carril": "estado",
+   "titulo": "Sernageomin clausura temporalmente la faena",
+   "descripcion": "Cuatro exigencias con plazo al 22 no se habían cumplido, según el ministro de Minería.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Sernageomin ordena clausurar operación de Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/sernageomin-ordena-clausurar-la-operacion-de-los-bronces-hasta-cumplir-disposiciones-de-seguridad.shtml"
+    }
+   ],
+   "medida": "Clausura temporal de Sernageomin"
+  },
+  {
+   "id": "j-24",
+   "fecha": "2026-12-24",
+   "carril": "justicia",
+   "titulo": "El Tribunal Ambiental dicta nuevas cautelares",
+   "descripcion": "De oficio; advierte que el vertimiento del 19 puede volver irreparable el daño.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Tribunal Ambiental decreta nuevas cautelares",
+     "url": "https://www.latercera.com/nacional/noticia/tribunal-ambiental-decreta-nuevas-cautelares-en-los-bronces-y-reconoce-inminencia-de-un-perjuicio-irreparable-en-el-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "e-24",
+   "fecha": "2026-12-24",
+   "carril": "estado",
+   "titulo": "El Gobierno anuncia querella por Ley de Seguridad del Estado",
+   "descripcion": "La informa el ministro de Minería, Daniel Mas. Ese día las autoridades reportan 24 horas sin nuevos vertimientos.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno anuncia querella contra Anglo American",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado.shtml"
+    }
+   ],
+   "medida": "Anuncio de querella por Ley de Seguridad del Estado"
+  }
+ ],
+ "criticas": [
+  {
+   "id": "c-schonhaut",
+   "fecha": "2026-12-19",
+   "quien": "Constanza Schonhaut, diputada",
+   "titulo": "“La lentitud de este Gobierno para actuar” es insostenible",
+   "descripcion": "Anuncia que citará a los ministros a cargo de los organismos fiscalizadores. Ese día la diputada Fabiola Campillai también acusa lentitud.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Nuevo derrame en Los Bronces desata críticas parlamentarias",
+     "url": "https://www.latercera.com/politica/noticia/nuevo-derrame-en-los-bronces-desata-criticas-parlamentarias-y-motiva-sesion-especial-en-comision-de-mineria/"
+    }
+   ]
+  },
+  {
+   "id": "c-orrego1",
+   "fecha": "2026-12-21",
+   "quien": "Claudio Orrego, gobernador metropolitano",
+   "titulo": "“Cuesta creer” que se demorara en convocar un comité nacional de emergencia",
+   "descripcion": "El 24 califica la reacción de tardía y sostiene que el Gobierno creyó el diagnóstico de la empresa hasta el 19.",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "A casi un mes del primer derrame: las críticas a la comunicación de las autoridades",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/21/1220546/criticas-reaccion-autoridades-mapocho-contaminado.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Claudio Orrego: “al gobierno no le puede temblar la mano”",
+     "url": "https://www.latercera.com/politica/noticia/claudio-orrego-si-falta-usar-una-herramienta-legal-como-el-estado-de-catastrofe-al-gobierno-no-le-puede-temblar-la-mano/"
+    }
+   ]
+  },
+  {
+   "id": "c-sanmartin",
+   "fecha": "2026-12-21",
+   "quien": "Catalina San Martín, alcaldesa de Las Condes",
+   "titulo": "“Los ministros debieron haber salido a hablar antes, mucho antes”",
+   "descripcion": "Añade que el trabajo se estaba haciendo.",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "A casi un mes del primer derrame: las críticas a la comunicación de las autoridades",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/21/1220546/criticas-reaccion-autoridades-mapocho-contaminado.html"
+    }
+   ]
+  },
+  {
+   "id": "c-pena",
+   "fecha": "2026-12-21",
+   "quien": "Carlos Peña, académico de la U. Autónoma",
+   "titulo": "El tramo discutible va del 3 al 19 de diciembre",
+   "descripcion": "Sostiene que fueron dieciséis días entre saber que la información estaba incompleta y pedir la paralización, pero que hubo “un problema de coordinación, no de inacción”. Recuerda que la SMA no puede cerrar una mina por sí sola.",
+   "fuentes": [
+    {
+     "medio": "Emol",
+     "titulo": "A casi un mes del primer derrame: las críticas a la comunicación de las autoridades",
+     "url": "https://www.emol.com/noticias/Nacional/2026/12/21/1220546/criticas-reaccion-autoridades-mapocho-contaminado.html"
+    }
+   ]
+  },
+  {
+   "id": "c-vodanovic",
+   "fecha": "2026-12-22",
+   "quien": "Tomás Vodanovic, alcalde de Maipú",
+   "titulo": "“Es evidente que la reacción fue tardía”",
+   "descripcion": "",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "La agenda de Kast en pleno desastre ambiental",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/de-ceremonias-religiosas-a-una-gira-al-norte-la-agenda-de-kast-en-pleno-desastre-ambiental-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "id": "c-camara",
+   "fecha": "2026-12-23",
+   "quien": "Cámara de Diputadas y Diputados",
+   "titulo": "Pide al Presidente la renuncia de la ministra de Medio Ambiente",
+   "descripcion": "Es un acuerdo político, no vinculante sobre responsabilidades.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Cámara aprueba solicitar a Kast la renuncia de ministra Toledo",
+     "url": "https://www.latercera.com/politica/noticia/con-cuatro-votos-oficialistas-camara-aprueba-solicitar-a-kast-que-le-pida-la-renuncia-a-ministra-toledo-por-crisis-ambiental-de-los-bronces/"
+    }
+   ],
+   "fecha_texto": "Diciembre de 2026"
+  },
+  {
+   "id": "c-rodriguez",
+   "fecha": "2026-12-24",
+   "quien": "Cristóbal Rodríguez, vocero de Modatima",
+   "titulo": "“La SMA no puede decir que no sabía”",
+   "descripcion": "Se refiere a los antecedentes previos.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  },
+  {
+   "id": "c-costa",
+   "fecha": "2026-12-24",
+   "quien": "Ezio Costa, director ejecutivo de FIMA",
+   "titulo": "El Estado pudo recurrir a los aparatos de emergencia",
+   "descripcion": "Plantea que se podrían haber intentado obras para evitar o mitigar el daño.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  }
+ ],
+ "respuestas": [
+  {
+   "id": "r-toledo20",
+   "fecha": "2026-12-20",
+   "quien": "Francisca Toledo, ministra de Medio Ambiente",
+   "titulo": "“Un único responsable, que es Anglo American”",
+   "descripcion": "",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Autoridades aumentan presión sobre Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/autoridades-aumentan-presion-sobre-los-bronces-por-contaminacion-del-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "r-arenas",
+   "fecha": "2026-12-21",
+   "quien": "Gonzalo Arenas, ministro vocero",
+   "titulo": "“Aquí no hay ningún atraso de nada”",
+   "descripcion": "Afirma que la institucionalidad ambiental fiscalizó desde el primer día.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno niega haber reaccionado tarde",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/aqui-no-hay-ningun-atraso-gobierno-niega-haber-reaccionado-tarde-en-crisis-ambiental-de-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "id": "r-kast",
+   "fecha": "2026-12-22",
+   "quien": "José Antonio Kast, Presidente",
+   "titulo": "El Gobierno estuvo ocupado “desde el primer día, desde el primer derrame”",
+   "descripcion": "",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Las tensiones y señales contradictorias que complican a La Moneda",
+     "url": "https://www.latercera.com/politica/noticia/los-bronces-las-tensiones-y-senales-contradictorias-que-complican-a-la-moneda-en-el-manejo-de-la-crisis/"
+    }
+   ]
+  },
+  {
+   "id": "r-toledo23",
+   "fecha": "2026-12-23",
+   "quien": "Francisca Toledo, ministra de Medio Ambiente",
+   "titulo": "“Se alega que el gobierno llegó tarde. Eso no es cierto”",
+   "descripcion": "Sostiene que la SMA formuló cargos en 21 días, frente a un promedio que superaba los 500.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Toledo: “Se alega que el gobierno llegó tarde. Eso no es cierto”",
+     "url": "https://www.latercera.com/politica/noticia/toledo-defiende-gestion-ante-crisis-ambiental-de-los-bronces-se-alega-que-el-gobierno-llego-tarde-eso-no-es-cierto/"
+    }
+   ]
+  },
+  {
+   "id": "r-ibarra",
+   "fecha": "2026-12-24",
+   "quien": "Emanuel Ibarra, superintendente del Medio Ambiente",
+   "titulo": "La paralización no se pidió antes porque la faena no se relacionaba con las descargas",
+   "descripcion": "Explica que provenían de otro sector y que la SMA estuvo en terreno desde el primer día.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
+     "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  }
+ ]
+}
