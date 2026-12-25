@@ -1,5 +1,18 @@
 # Notas de verificación
 
+## Actualización del 25-12-2026, fin de la tarde
+Se agregaron: escurrimiento del 23-12 al estero (T13), salida del presidente de Enap (La Tercera), respuesta de la DGA sobre
+el Maipo (BioBio) y apoyo de la U. de Chile y la UC (BioBio). Se corrigió quién anunció que la SMA pedirá renovar la
+paralización: fue el subsecretario José Ignacio Vial (La Tercera, T13), no "el superintendente" como decía el sitio.
+No abrieron (fuera de la red permitida): vlnradio.cl, lanacion.cl, pauta.cl, eldinamo.cl y adnradio.cl.
+Pendiente de revisión:
+- Agricultores de María Pinto y Curacaví sin riego (ADN, VLN): no se pudieron abrir.
+- La Tercera cita al Gobierno Regional: 26 sistemas de agua potable rural (unas 59.400 personas) a 3 km o menos del río o sus
+  canales, sin afectaciones reportadas. No se confirmó la fecha del dato; no se publicó.
+- Vencimiento de la paralización de 10 días (se menciona el 28-12): sigue sin cotejar.
+- Ingreso de la querella por Seguridad del Estado: La Tercera (25-12) la da por ingresada, sin fecha; no se cambió el hecho del 24.
+- Alimentos, gráficos, línea de tiempo y portada: sin cambios.
+
 ## Actualización del 25-12-2026, tarde
 Se agregaron: balance de manganeso en San Enrique (Chilevisión, Cooperativa), anuncio de la SMA de pedir renovar la
 paralización (Cooperativa), 36 agricultores y 18 hectáreas de lechuga (CNN Chile), alerta pedida por Valparaíso y respuesta del

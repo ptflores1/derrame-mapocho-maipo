@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:45:00-03:00",
+ "actualizado": "2026-12-25T17:45:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -781,6 +781,22 @@
    ]
   },
   {
+   "id": "2026-12-23-presidente-enap-renuncia",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Deja la presidencia de Enap el abogado que asumió la defensa del jefe de Anglo American",
+   "descripcion": "El presidente Kast pidió la renuncia a Cristián Muga, presidente del directorio de la petrolera estatal, por considerar incompatible el cargo con representar al director ejecutivo global de la empresa. Muga la presentó de inmediato.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Gobierno se enteró por la prensa: rol de expresidente de Enap en defensa de Duncan Wanblad desata nuevo flanco para Kast",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-se-entero-por-la-prensa-rol-de-expresidente-de-enap-en-defensa-de-duncan-wanblad-desata-nuevo-flanco-para-kast/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23-clausura-sernageomin",
    "fecha": "2026-12-23",
    "hora": null,
@@ -803,6 +819,22 @@
      "medio": "Servicio Nacional de Geología y Minería – SERNAGEOMIN",
      "titulo": "Sernageomin dispone clausura temporal de la función productiva de Los Bronces tras incumplimientos de Anglo American",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUtmejV2RUstZlF1aXRuT2ZZd1lWVk9ZOGFJdUltLUx5VnhMMkRTNkVJT0VhaDNDY0VfRTZrOGt1MENKYndfQ2VuX2VlTkNsQW5RTU1ORjBUYXpkR2pGbHZZaWtmTXhBa0xfTkZfcnNWNVYxbXhBekdQWDZvY1pSTEVyTDA2b0VqbGp1YmZGLUNxdVI4bDRxZ2ZzTDQ0SGNyN3hEa3N5RnJkQjQxcXNtWXlSeDRTenpRTWx1OHdkR0h4ZDZhNXM0WXQyOVplTEJuNjc3WkNSNHZpdi16"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-escurrimiento-estero",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Un escurrimiento menor vuelve a llegar al estero San Francisco",
+   "descripcion": "Durante una fiscalización de la SMA se detectó un escurrimiento desde los diques de contención. La empresa lo estimó en cerca de 1 litro por segundo y dice haberlo contenido ese día. El 24, el Gobierno informó que ya no había descargas al estero.",
+   "tipo": "derrame",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "T13",
+     "titulo": "Anglo American confirma nueva descarga en Los Bronces el miércoles: Gobierno constató “algunos descubrimientos menores”",
+     "url": "https://www.t13.cl/noticia/nacional/anglo-american-identifica-nueva-descarga-bronces-24-12-2026"
     }
    ]
   },
@@ -1076,6 +1108,22 @@
    ]
   },
   {
+   "id": "2026-12-25-universidades-apoyo",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "La Universidad de Chile y la UC ofrecen apoyo científico",
+   "descripcion": "Sus rectores se reunieron con el ministro de Minería y pusieron a disposición laboratorios y especialistas. Las primeras tareas serían levantar datos independientes y proponer medidas de mitigación.",
+   "tipo": "ambiente",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno suma al mundo académico al combate de la emergencia por el derrame de Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-suma-al-mundo-academico-al-combate-de-la-emergencia-por-el-derrame-de-los-bronces.shtml"
+    }
+   ]
+  },
+  {
    "id": "2026-12-25-mop-evalua-dilucion",
    "fecha": "2026-12-25",
    "hora": null,
@@ -1095,8 +1143,8 @@
    "id": "2026-12-25-maipo-respuesta-gobierno",
    "fecha": "2026-12-25",
    "hora": null,
-   "titulo": "Valparaíso pide alerta sanitaria por el Maipo y el Gobierno relativiza los resultados",
-   "descripcion": "El gobernador Rodrigo Mundaca pidió decretarla tras el análisis preliminar de dos universidades. El ministro de Minería, Daniel Mas, sostuvo que, según el MOP, los niveles están en los rangos históricos de la cuenca. El subsecretario de Agricultura, Francesco Venezian, afirmó que los resultados en la desembocadura, pedidos por la Armada, cumplen la norma de riego, y que se sigue analizando el cauce.",
+   "titulo": "Valparaíso pide alerta sanitaria por el Maipo; la DGA y el Gobierno cuestionan el alcance de los resultados",
+   "descripcion": "El gobernador Rodrigo Mundaca pidió decretarla tras el análisis preliminar de dos universidades. La Dirección General de Aguas confirmó cobre y manganeso sobre la norma de riego en las muestras del 20, pero sostuvo que están en rangos registrados antes en la cuenca, que son de una sola jornada, que los dos laboratorios difieren cerca de 700% en cobre y que no permiten atribuirlas al derrame. El subsecretario de Agricultura afirmó que los resultados en la desembocadura, pedidos por la Armada, cumplen la norma de riego.",
    "tipo": "agua",
    "estado": "confirmado",
    "fuentes": [
@@ -1109,6 +1157,11 @@
      "medio": "T13",
      "titulo": "Estudios revelan concentraciones de manganeso de hasta 440% sobre la norma en el río Maipo",
      "url": "https://www.t13.cl/noticia/nacional/estudios-revelan-concentraciones-manganeso-hasta-440-sobre-norma-rio-maipo-25-12-2026"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "DGA por mediciones en río Maipo: están dentro de rango histórico y no prueban relación con Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/25/dga-por-mediciones-en-rio-maipo-estan-dentro-de-rango-historico-y-no-prueban-relacion-con-los-bronces.shtml"
     }
    ]
   },
@@ -1133,7 +1186,7 @@
    "fecha": "2026-12-25",
    "hora": null,
    "titulo": "La SMA anuncia que pedirá renovar la paralización",
-   "descripcion": "El superintendente del Medio Ambiente informó que pedirá al Tribunal Ambiental renovar la paralización total, que el tribunal concedió por 10 días de los 30 solicitados. El ministro de Minería dijo que las medidas exigidas a la empresa suman 16 y que solo cuatro se han entregado.",
+   "descripcion": "El subsecretario del Medio Ambiente, José Ignacio Vial, informó que la SMA pedirá al Tribunal Ambiental renovar la paralización total, que el tribunal concedió por 10 días de los 30 solicitados. Según La Tercera, la solicitud se presentaría el 26. El ministro de Minería dijo que las medidas exigidas a la empresa suman 16 y que solo cuatro se han entregado.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [
@@ -1141,6 +1194,11 @@
      "medio": "Cooperativa",
      "titulo": "Mas: No se va a abrir Los Bronces mientras no se cumpla con lo que hemos impuesto",
      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/mas-no-se-va-a-abrir-los-bronces-mientras-no-se-cumpla-con-lo-que-hemos/2026-12-25/113942.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Gobierno pedirá extender paralización de Los Bronces y Mas advierte: “Anglo va a tener que pagar por lo que hizo”",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-solicitara-extender-paralizacion-de-los-bronces-y-ministro-mas-advierte-anglo-va-a-tener-que-pagar-por-lo-que-hizo/"
     }
    ]
   },
