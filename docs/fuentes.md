@@ -1,5 +1,21 @@
 # Notas de verificación
 
+## Actualización del 25-12-2026, tarde
+Se agregaron: balance de manganeso en San Enrique (Chilevisión, Cooperativa), anuncio de la SMA de pedir renovar la
+paralización (Cooperativa), 36 agricultores y 18 hectáreas de lechuga (CNN Chile), alerta pedida por Valparaíso y respuesta del
+Gobierno sobre el Maipo (La Tercera), cobre del análisis del Maipo (T13), oficios del INDH (BioBio) y evaluación del MOP (La Tercera).
+No abrieron: The Clinic y gob.cl/reportemapocho (403); radioagricultura.cl, canal9.cl y latercera.com sin "www" (fuera de la red
+permitida); la nota de 24 Horas sobre los agricultores dio 404 (dirección probada a mano).
+Pendiente de revisión:
+- Cooperativa dice que el manganeso de 0,693 mg/L es "casi siete veces" la norma; contra el límite de riego (0,2) son unas 3,5.
+  Se publicó el cálculo sobre la de riego.
+- Cooperativa llama José Vial al superintendente del Medio Ambiente; el sitio tenía a Emanuel Ibarra (24-12). No se publicó el nombre.
+- Fecha en que vence la paralización de 10 días (un resumen de búsqueda indica el 28-12): sin cotejar.
+- Meganoticias: unos 100 agricultores y 1.000 hectáreas sin riego. Una sola fuente y circulan otras cifras; no se publicó.
+- Meganoticias: el SAG revisó "152 especies" el 21-12 sin ver afectación; hay reportes de fauna muerta. No se publicó.
+- La Tercera, en un titular relacionado: el ministro Mas confirma que el director ejecutivo de Anglo American salió de Chile. No se abrió.
+- Portada: se revisaron las seis respuestas, sin cambios.
+
 ## Actualización del 25-12-2026, mañana
 Se agregaron: agua potable de San Antonio (La Tercera, 20-12), recursos de Talagante (La Tercera) y del Frente Amplio (BioBio),
 pedido de asistencia a la ONU (BioBio), medidas del Tribunal Ambiental (CNN Chile) y detalle del análisis del Maipo (Meganoticias).

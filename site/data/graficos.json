@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "metales": {
   "norma": "NCh 1333/1987, requisitos para aguas de riego",
   "ph_minimo": 5.5,
@@ -247,6 +247,18 @@
    "texto": "En la misma muestra, el hierro superaba el límite más de tres veces y el cobre más de una vez y media. La nota no informa el día de la toma.",
    "url": "https://www.t13.cl/noticia/nacional/los-metales-encontraron-medicion-agua-del-rio-mapocho-23-12-2026",
    "medio": "T13"
+  },
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.693,
+   "unidad": "mg/L",
+   "fecha": "2026-12-25",
+   "fecha_es": "medida",
+   "punto": "Río Mapocho, captación de San Enrique, 7:00",
+   "quien": "Gobierno",
+   "texto": "Es unas 3,5 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El Gobierno dijo que es 98% menos que el máximo del 19 de diciembre.",
+   "url": "https://www.chilevision.cl/noticias/nacional/gobierno-entrega-nuevo-balance-por-emergencia-en-el-rio-mapocho-tras-derrames-en-los-bronces",
+   "medio": "Chilevisión"
   }
  ],
  "reporte_oficial": {

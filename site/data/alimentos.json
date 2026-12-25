@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-25T05:33:00-03:00",
+ "revisado": "2026-12-25T13:45:00-03:00",
  "general": [
   {
    "quien": "Ministerio de Salud",
@@ -74,6 +74,19 @@
    "nombre": "Lechugas regadas por surcos con agua del Mapocho",
    "resumen": "El Ministerio de Salud pidió a los agricultores no venderlas. Es una medida preventiva.",
    "dichos": [
+    {
+     "quien": "Gobierno (Ministerio de Agricultura)",
+     "fecha": "2026-12-25",
+     "zona": "Cultivos regados con el Mapocho",
+     "texto": "Identificó a 36 agricultores que deberán eliminar 18 hectáreas de lechugas regadas por surcos. Sigue buscando otros casos.",
+     "fuentes": [
+      {
+       "medio": "CNN Chile",
+       "titulo": "Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+       "url": "https://www.cnnchile.com/pais/mapocho-36-agricultores-eliminacion-lechugas-compensacion-anglo-american/"
+      }
+     ]
+    },
     {
      "quien": "Ministerio de Salud (ministra May Chomali)",
      "fecha": "2026-12-24",

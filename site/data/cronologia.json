@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T09:50:00-03:00",
+ "actualizado": "2026-12-25T13:45:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -896,7 +896,7 @@
    "fecha": "2026-12-24",
    "hora": null,
    "titulo": "Análisis preliminares hallan manganeso sobre la norma de riego en el Maipo",
-   "descripcion": "Según resultados preliminares de la PUCV y la Universidad de Playa Ancha sobre muestras del 20-12, el manganeso superó el límite de riego (0,2 mg/L) en los tres puntos del río (0,509 a 1,080 mg/L) y en un pozo de Cuncumén, con agua sin tratar. No es la norma de agua potable, el origen no está establecido y el informe pide nuevas muestras para confirmar.",
+   "descripcion": "Según resultados preliminares de la PUCV y la Universidad de Playa Ancha sobre muestras del 20-12, el manganeso superó el límite de riego (0,2 mg/L) en los tres puntos del río (0,509 a 1,080 mg/L) y en un pozo de Cuncumén, con agua sin tratar. El cobre llegó a 0,541 mg/L según la UPLA y a 0,764 según la PUCV, también sobre el límite de 0,2. No es la norma de agua potable, el origen no está establecido y el informe pide nuevas muestras para confirmar.",
    "tipo": "agua",
    "estado": "en_investigacion",
    "fuentes": [
@@ -909,6 +909,11 @@
      "medio": "Meganoticias",
      "titulo": "Detectan altos niveles de manganeso en el río Maipo: Hasta cinco veces el límite en agua para riego",
      "url": "https://www.meganoticias.cl/nacional/539459-informe-pucv-agua-riego-rio-maipo-manganeso-cobre-aluminio-hierro-valparaiso-25-12-2026.html"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Estudios revelan concentraciones de manganeso de hasta 440% sobre la norma en el río Maipo",
+     "url": "https://www.t13.cl/noticia/nacional/estudios-revelan-concentraciones-manganeso-hasta-440-sobre-norma-rio-maipo-25-12-2026"
     }
    ]
   },
@@ -1051,6 +1056,112 @@
      "medio": "CNN Chile",
      "titulo": "Segundo Tribunal Ambiental dicta nuevas cautelares contra Anglo American y declara admisible demanda del CDE",
      "url": "https://www.cnnchile.com/pais/segundo-tribunal-ambiental-nuevas-cautelares-anglo-american-declara-admisible-demanda-consejo-defensa-del-estado/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-indh-oficios",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "El INDH pide información a ocho organismos",
+   "descripcion": "El Instituto Nacional de Derechos Humanos consultó por las medidas sobre agua potable, salud, riego, alimentos, prevención y fiscalización. A la SISS le preguntó cuánto pueden sostenerse las fuentes alternativas si las plantas que captan del Mapocho siguen detenidas.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "INDH oficia a 8 organismos tras derrame de Los Bronces: piden certezas en agua, alimentos y salud",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/indh-oficia-a-8-organismos-tras-derrame-de-los-bronces-piden-certezas-en-agua-alimentos-y-salud.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-mop-evalua-dilucion",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "El MOP evalúa sumar agua del Maipo al Mapocho",
+   "descripcion": "Investigadores del AMTC (Universidad de Chile) propusieron aumentar de forma controlada el aporte del Maipo por el Canal San Carlos y usar una laguna del Parque La Familia para decantar. El Ministerio de Obras Públicas dice que evalúa alternativas. El gobernador Claudio Orrego advirtió que eso diluye, pero no descontamina.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Río Mapocho: proponen usar aguas del Maipo y laguna del Parque La Familia para mitigar contaminación",
+     "url": "https://www.latercera.com/nacional/noticia/rio-mapocho-proponen-usar-aguas-del-maipo-y-laguna-del-parque-la-familia-para-mitigar-contaminacion/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-maipo-respuesta-gobierno",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "Valparaíso pide alerta sanitaria por el Maipo y el Gobierno relativiza los resultados",
+   "descripcion": "El gobernador Rodrigo Mundaca pidió decretarla tras el análisis preliminar de dos universidades. El ministro de Minería, Daniel Mas, sostuvo que, según el MOP, los niveles están en los rangos históricos de la cuenca. El subsecretario de Agricultura, Francesco Venezian, afirmó que los resultados en la desembocadura, pedidos por la Armada, cumplen la norma de riego, y que se sigue analizando el cauce.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Mundaca pide alerta sanitaria por manganeso en el Maipo y Gobierno asegura que los niveles están dentro del rango",
+     "url": "https://www.latercera.com/nacional/noticia/mundaca-pide-alerta-sanitaria-por-manganeso-en-el-maipo-y-gobierno-asegura-que-los-niveles-estan-dentro-del-rango/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Estudios revelan concentraciones de manganeso de hasta 440% sobre la norma en el río Maipo",
+     "url": "https://www.t13.cl/noticia/nacional/estudios-revelan-concentraciones-manganeso-hasta-440-sobre-norma-rio-maipo-25-12-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-lechugas-36-agricultores",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "36 agricultores deberán eliminar 18 hectáreas de lechugas",
+   "descripcion": "Según el Gobierno, son pequeños productores que regaban por surcos con agua del Mapocho, y busca si hay más. Sus pérdidas se registrarán en una ficha para que Anglo American responda por ellas. La medida no alcanza a otras hortalizas ni a lechugas regadas de otra forma.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "CNN Chile",
+     "titulo": "Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+     "url": "https://www.cnnchile.com/pais/mapocho-36-agricultores-eliminacion-lechugas-compensacion-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-sma-renovacion-paralizacion",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "La SMA anuncia que pedirá renovar la paralización",
+   "descripcion": "El superintendente del Medio Ambiente informó que pedirá al Tribunal Ambiental renovar la paralización total, que el tribunal concedió por 10 días de los 30 solicitados. El ministro de Minería dijo que las medidas exigidas a la empresa suman 16 y que solo cuatro se han entregado.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Mas: No se va a abrir Los Bronces mientras no se cumpla con lo que hemos impuesto",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/mas-no-se-va-a-abrir-los-bronces-mientras-no-se-cumpla-con-lo-que-hemos/2026-12-25/113942.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-balance-manganeso-san-enrique",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "El Gobierno informa 0,693 mg/L de manganeso en San Enrique",
+   "descripcion": "La medición de las 7:00 es 98% menor que el máximo del 19-12 (47,7 mg/L), pero sigue sobre el límite de riego de 0,2 mg/L. Según el Gobierno, las descargas se mantienen contenidas, aunque fiscalizadores iban a revisar remanentes de un dique en contacto con el río.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Chilevisión",
+     "titulo": "Gobierno entrega nuevo balance por emergencia en el río Mapocho tras derrames de Los Bronces",
+     "url": "https://www.chilevision.cl/noticias/nacional/gobierno-entrega-nuevo-balance-por-emergencia-en-el-rio-mapocho-tras-derrames-en-los-bronces"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Mas: No se va a abrir Los Bronces mientras no se cumpla con lo que hemos impuesto",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/mas-no-se-va-a-abrir-los-bronces-mientras-no-se-cumpla-con-lo-que-hemos/2026-12-25/113942.html"
     }
    ]
   }
