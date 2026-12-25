@@ -1,6 +1,46 @@
 {
  "noticias": [
   {
+   "id": "a577f1a9444e6948",
+   "titulo": "Emergencia en Los Bronces: Gobierno prepara nuevas pruebas ante un eventual aumento de los deshielos",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXdEb050ZXducjRua1NyTTJfMVJZODdsOGNPemJCZnN4d2tWUVl3QzNkZFRxOHgtODFlVWlPUnk2RUNCTmRQcmNPSDRPN1JOTWZGNUd6bTZadW5VMERnaXlfZEdteTR6T1JIMDc2dWI5dHhRd056dEd0enlGYUdYMUl4REg2M29Kdko1UWR5b3RxQXlINDFScXhR",
+   "publicado": "2026-12-25T21:10:07Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ecbef86ade96ec66",
+   "titulo": "Ministro Mas anuncia reunión con CEO local de Anglo American y detalla avances en obras de contención",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/ministro-mas-anuncia-reunion-con-ceo-local-de-anglo-american-y-detalla-avances-en-obras-de-contencion/",
+   "publicado": "2026-12-25T21:07:11Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "852d88de09d9151f",
+   "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/25/directora-de-fundacion-terram-por-contaminacion-del-rio-mapocho-habrian-condiciones-para-empezar-a-hablar-de-ecocidio/",
+   "publicado": "2026-12-25T20:52:55Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "5fffb7a6597187af",
+   "titulo": "DGA cuestiona estudios de contaminación en río Maipo y asegura que no acreditan “la existencia de daños efectivos”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/dga-cuestiona-estudios-de-contaminacion-en-rio-maipo-y-asegura-que-no-acreditan-la-existencia-de-danos-efectivos/",
+   "publicado": "2026-12-25T20:48:36Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
    "id": "defc3b0f8e99663c",
    "titulo": "UCV confirma contaminación por Manganeso y Cobre en el Maipo",
    "medio": "infogate",
@@ -48,6 +88,16 @@
    "medio": "Chilevisión",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc3U1X0hLMzUwai02RVU3OU1DVzNvOTJ3QjF1NEZvd0FmUm5yR3EwYzM2QVZUTHRyNUNXdkZ6cC1IUFdvaDFpc3BXUklrOWdyU0NUcUQ1ZENLdksxOTJBZUdNamQ0V2gtdjNqdG4wWkt4U0VMZGRQNlJfUFd1WjBmcjk4dnBuVm1NWTdtdXNadF9DM0htY1RkSXJYTEd4NFJjUFJmQkpOcW44ZVZ1NjJDQVFLQjZnUkxNWXNIX3lwanVTWFNpNDUyUENNRXZRTjg3aHpuOGRQZ1dhaXR3U01z",
    "publicado": "2026-12-25T19:30:13Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "6beb482e8573be96",
+   "titulo": "Calidad del agua, riego y fiscalizaciones: así funciona la nueva plataforma del Gobierno Reporte Mapocho",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONVdnTlpQdXNVVUlkUU81bEl5b3JLVmIwSUx1ajh3WlRLQnRpLXpzUlFJS0ZqMWNZS2tfWlN6WEdEVU0wQXFzaEFrUXdwOG9JQm5vMlVXeDhYWmlIUDZXUXM5R19YVDRycGRmeU9WQUZ0aE9BWWxjNVVDbXplS1h6d3E4WmY0NENDTlJfa2dEOUxfU1k4YVNFNng3eS1wbVBIWS1fdnZIWW5IZEVwbUlQaDNYYUgxY1l6eGg0eE5HVnZGeEU0TFhFcGltM3B4SjNrRkVRNkFFSGo5dlMyLWJkYU9DaFU",
+   "publicado": "2026-12-25T19:30:00Z",
    "categorias": [
     "alimentacion"
    ]
@@ -5260,6 +5310,16 @@
    "publicado": "2026-12-22T12:42:28Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "efab6756f1e7c453",
+   "titulo": "Estado de emergencia: qué dijo un ministro tras la contaminación de una minera en el río Mapocho",
+   "medio": "MDZ Online",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbzhOQnF6aG9JeVYzdEc3UXJvVnRHYmNHZlVXcU5Zb3ljdEdMN0xPR2k2b3p6VGpNWHVvYlJnYmdRUE5vX0hlN0NnS2RxSTNXVEZkZ2JpUFRYQ2JBZXZ3Z0Z0dENOOUFCX2cyZjQ4cU1ZbEo3dDZYTkV4Y2JIQTFlWUd0UWh6Y2xrYUQtNThfaUk2cVJVRmtUMXVQaHBIRXROYjdpc1MteHNrOVlNOUMwRUR3UllKTG03X2V0RVh1Mm1ObzM0OG9OejVxNERnS0hZY2hrZS1RQXRqRUZJNFZKeVZJeTNpZVJxUFhBcg",
+   "publicado": "2026-12-22T10:29:11Z",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
