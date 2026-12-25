@@ -1,5 +1,16 @@
 # Notas de verificación
 
+## Actualización del 25-12-2026, mañana
+Se agregaron: agua potable de San Antonio (La Tercera, 20-12), recursos de Talagante (La Tercera) y del Frente Amplio (BioBio),
+pedido de asistencia a la ONU (BioBio), medidas del Tribunal Ambiental (CNN Chile) y detalle del análisis del Maipo (Meganoticias).
+Las notas enlazadas se abrieron. No abrieron: The Clinic (403), radio.uchile.cl ni lacuarta.com (fuera de la red permitida).
+Gráficos, alimentos y portada sin cambios.
+Pendiente de revisión:
+- Maipo: cobre, aluminio y hierro sobre la norma en algunas muestras, sin valores publicados y con diferencias entre laboratorios.
+  El pozo de Cuncumén dio 0,403 y 1,004 mg/L según el laboratorio. No se publicaron las cifras del pozo.
+- No se encontró resolución sobre las medidas pedidas por Talagante ni sobre la admisibilidad del recurso del Frente Amplio.
+- Plazos del Tribunal Ambiental: tomados de la prensa; la resolución no se abrió.
+
 ## Actualización del 25-12-2026, madrugada
 Se agregó el análisis preliminar de PUCV y UPLA en el río Maipo (BioBio, abierta) y la respuesta de Salud al Colmed (24 Horas, abierta).
 No se abrieron La Tribuna ni Puranoticia (dominios fuera de la red permitida de la sesión); gob.cl/reportemapocho no se consultó.

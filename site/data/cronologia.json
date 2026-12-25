@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T05:33:00-03:00",
+ "actualizado": "2026-12-25T09:50:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -534,6 +534,22 @@
    ]
   },
   {
+   "id": "2026-12-20-agua-potable-san-antonio",
+   "fecha": "2026-12-20",
+   "hora": null,
+   "titulo": "El Gobierno descarta riesgo en el agua potable de San Antonio",
+   "descripcion": "El Gobierno regional sostuvo que el agua que distribuye Esval cumple la norma; la sanitaria informó 0,06 ppm de manganeso, bajo el límite de 0,1. Se reforzó el monitoreo del río Maipo.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: gobierno refuerza monitoreo del río Maipo y descarta riesgos en consumo de agua potable en San Antonio",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-refuerza-monitoreo-del-rio-maipo-y-descarta-riesgos-para-el-consumo-de-agua-potable-en-san-antonio/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-21-anuncios-presidente",
    "fecha": "2026-12-21",
    "hora": null,
@@ -624,6 +640,22 @@
      "medio": "La Nación",
      "titulo": "Municipalidad de Santiago se querelló contra Anglo American por daño al río Mapocho",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0J5V1p3TkViNU9iNy1DaVNlNWl4Nm1KRXUyamJ2ODVjMVE2R0ZPNnVSMFJfbzZ6a3k1Y3VTSTNlRnpVdW1FdjdMVERWQmRkbGJ1MUlsU1lrenpIemYtYW5tWnQ4QXhSQlA4VDFkMUNaZ1FpRjhBSVFjaUFqOVVVaUtVWTZWUWs0c1luRDJoeDFsSXN1c2NVTXNtT0xqc08wSHJuSW1FZEs4Q0xU"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-recurso-talagante",
+   "fecha": "2026-12-21",
+   "hora": null,
+   "titulo": "La Corte de San Miguel admite un recurso de Talagante",
+   "descripcion": "La Municipalidad de Talagante pidió, entre otras medidas urgentes, cerrar las faenas de Los Bronces y suspender las descargas. Admitir el recurso a trámite no resuelve el fondo.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Corte de San Miguel declara admisible recurso contra Anglo American y decidirá eventual cierre de faenas mineras de Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/corte-de-san-miguel-declara-admisible-recurso-contra-anglo-american-y-decidira-eventual-cierre-de-faenas-mineras-de-los-bronces/"
     }
    ]
   },
@@ -864,7 +896,7 @@
    "fecha": "2026-12-24",
    "hora": null,
    "titulo": "Análisis preliminares hallan manganeso sobre la norma de riego en el Maipo",
-   "descripcion": "Según resultados preliminares de la PUCV y la Universidad de Playa Ancha, conocidos por Radio Bío Bío, el manganeso superó el límite de riego (0,2 mg/L) en los cuatro puntos evaluados en la provincia de San Antonio, incluida agua subterránea de un pozo en Cuncumén; en algunos pasó de 1 mg/L. No es la norma de agua potable y el origen de los metales no está establecido.",
+   "descripcion": "Según resultados preliminares de la PUCV y la Universidad de Playa Ancha sobre muestras del 20-12, el manganeso superó el límite de riego (0,2 mg/L) en los tres puntos del río (0,509 a 1,080 mg/L) y en un pozo de Cuncumén, con agua sin tratar. No es la norma de agua potable, el origen no está establecido y el informe pide nuevas muestras para confirmar.",
    "tipo": "agua",
    "estado": "en_investigacion",
    "fuentes": [
@@ -872,6 +904,11 @@
      "medio": "BioBioChile",
      "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/aguas-del-rio-maipo-tendrian-manganeso-sobre-limite-permitido-segun-analisis-preliminar-de-pucv-y-upla.shtml"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "Detectan altos niveles de manganeso en el río Maipo: Hasta cinco veces el límite en agua para riego",
+     "url": "https://www.meganoticias.cl/nacional/539459-informe-pucv-agua-riego-rio-maipo-manganeso-cobre-aluminio-hierro-valparaiso-25-12-2026.html"
     }
    ]
   },
@@ -909,6 +946,38 @@
      "medio": "Cooperativa.cl",
      "titulo": "Crisis ambiental: Minsal pidió no comercializar lechugas regadas por el Mapocho",
      "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/crisis-ambiental-minsal-pidio-no-comercializar-lechugas-regadas-por-el/2026-12-24/141719.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-recurso-frente-amplio",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "El Frente Amplio recurre contra la empresa y cuatro ministerios",
+   "descripcion": "Presentó un recurso de protección ante la Corte de San Miguel contra Anglo American Sur y los ministerios de Salud, Agricultura, Medio Ambiente y Obras Públicas. Alega omisiones y demoras del Estado, y pide información sobre cultivos y animales expuestos.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "FA presenta recurso de protección contra Anglo American y el Gobierno tras desastre de Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/fa-presenta-recurso-de-proteccion-contra-anglo-american-y-el-gobierno-tras-desastre-de-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-asistencia-onu",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "El Gobierno pide asistencia técnica a la ONU",
+   "descripcion": "La ministra del Medio Ambiente, Francisca Toledo, se reunió con el coordinador residente interino de la ONU para pedir apoyo en el monitoreo de agua, suelos y sedimentos y en la recuperación de los ecosistemas.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno de Kast pide asistencia a la ONU para afrontar crisis del Mapocho desatada por Anglo American",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/gobierno-de-kast-pide-asistencia-a-la-onu-para-afrontar-crisis-del-mapocho-desatada-por-anglo-american.shtml"
     }
    ]
   },
@@ -964,7 +1033,7 @@
    "fecha": "2026-12-24",
    "hora": null,
    "titulo": "El Tribunal Ambiental decreta nuevas medidas cautelares",
-   "descripcion": "El Segundo Tribunal Ambiental las dictó de oficio contra Anglo American. Según La Tercera, reconoció la inminencia de un perjuicio irreparable en el río Mapocho.",
+   "descripcion": "El Segundo Tribunal Ambiental declaró admisible la demanda del Consejo de Defensa del Estado y dictó cautelares, de oficio y a petición del CDE. Entre otras: prohíbe descargar desde las piscinas 2 y 3 a cauces naturales, exige avisar toda contingencia en 30 minutos, tener energía de respaldo y entregar en 3 días hábiles un catastro de zonas potencialmente afectadas. Según La Tercera, reconoció la inminencia de un perjuicio irreparable.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [
@@ -977,6 +1046,11 @@
      "medio": "La Tercera",
      "titulo": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
      "url": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Segundo Tribunal Ambiental dicta nuevas cautelares contra Anglo American y declara admisible demanda del CDE",
+     "url": "https://www.cnnchile.com/pais/segundo-tribunal-ambiental-nuevas-cautelares-anglo-american-declara-admisible-demanda-consejo-defensa-del-estado/"
     }
    ]
   }

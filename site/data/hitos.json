@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T23:00:00-03:00",
+ "actualizado": "2026-12-25T09:50:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -476,6 +476,20 @@
    "responde": "2026-12-19"
   },
   {
+   "id": "j-21t",
+   "fecha": "2026-12-21",
+   "carril": "justicia",
+   "titulo": "La Corte de San Miguel admite un recurso de Talagante",
+   "descripcion": "El municipio pide cerrar las faenas y suspender las descargas. Falta el fallo.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Corte de San Miguel declara admisible recurso contra Anglo American",
+     "url": "https://www.latercera.com/nacional/noticia/corte-de-san-miguel-declara-admisible-recurso-contra-anglo-american-y-decidira-eventual-cierre-de-faenas-mineras-de-los-bronces/"
+    }
+   ]
+  },
+  {
    "id": "e-23",
    "fecha": "2026-12-23",
    "carril": "estado",
@@ -496,12 +510,17 @@
    "fecha": "2026-12-24",
    "carril": "justicia",
    "titulo": "El Tribunal Ambiental dicta nuevas cautelares",
-   "descripcion": "De oficio. Reconoce la “inminencia de un perjuicio irreparable” y señala que la estimación de que el daño era reparable es anterior al vertimiento del 19.",
+   "descripcion": "Declara admisible la demanda del CDE y prohíbe descargar desde las piscinas 2 y 3, entre otras medidas. Reconoce la “inminencia de un perjuicio irreparable”.",
    "fuentes": [
     {
      "medio": "La Tercera",
      "titulo": "Tribunal Ambiental decreta nuevas cautelares",
      "url": "https://www.latercera.com/nacional/noticia/tribunal-ambiental-decreta-nuevas-cautelares-en-los-bronces-y-reconoce-inminencia-de-un-perjuicio-irreparable-en-el-rio-mapocho/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Segundo Tribunal Ambiental dicta nuevas cautelares contra Anglo American y declara admisible demanda del CDE",
+     "url": "https://www.cnnchile.com/pais/segundo-tribunal-ambiental-nuevas-cautelares-anglo-american-declara-admisible-demanda-consejo-defensa-del-estado/"
     }
    ]
   },
