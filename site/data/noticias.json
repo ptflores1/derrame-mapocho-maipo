@@ -1,6 +1,96 @@
 {
  "noticias": [
   {
+   "id": "b12285f0c4f0234a",
+   "titulo": "Riesgo de desastre en el Mapocho: Los Bronces amenaza 32 mil hectáreas con metales que no se irán en décadas",
+   "medio": "laconexion.cl",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFFsRU9xbWFxY2I3aWVEdVBSb3dxLUgybkU2dVNMc08yM2x4aU53QlI2cFR2U2hqVi1YTlVJVUxiakFjbC0zMXVFZWVDUm1lajBvbW5fSjRqMHYxVVBqSVhlUFFtS29oN2gzRlJOZWV3MXZhVy1IRFIxbzNDMTlaVzBrM1VqYmhqNG8wLWFhbW9XWi1MUnZ4WllVU1ZTU1hFN05QLWhuSW5EeG1MeGVvdHl1RDZ0NFpyNVBqRHk1Y2NMNVZ3bTZJOTZ3",
+   "publicado": "2026-12-25T12:21:09Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a6004396577c7c1b",
+   "titulo": "SNA solicita al Gobierno precisar restricciones al consumo de hortalizas por contaminación del río Mapocho",
+   "medio": "UCV radio",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTWt2dWVhNkk5YW55RGsxU25iaFpsS19wYlRiekZCUWowZkZmNWJEUlQ5S0pTeWJqTHNnVGRQcHJOaTFIRlhULVNwcDhMdzY3WTY4a0pyMUNnTFl4UUlxLVgyU2dXVFoxSHc1ZjhBYVlTZV9GRGxyQXVvdjQxR1NIbE1PSjh4ZWo0UU1mR0hhS2s1ckVlcGQtc2dIYWJKVHY4Tzl0SWFxTFhwMEI0NE4zdGRuQUNKTV9DaFY0N2JEZFUyWmhkWXRTcHA2dVA",
+   "publicado": "2026-12-25T12:02:35Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "f30bd612fc073ce3",
+   "titulo": "Hackeo a Anglo American revela derrame de 408.000 litros de químicos en río Colina en 2019",
+   "medio": "VLN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV1g5ZGR4N3ktcW9EWWJhNjI0dkVHMnRlaHZDMHU2ZDNaT1VnQk93QlU3Y0lseEIwa2d4WE4xbEJNWFRjWGNyY2dtRG9NUW5jeFRZTDExLXpmUC1yNzQ3WUR6WEpRMkN4eTRfVVBzVTN5dlpHMTVZSHNjSmpEclZTNEg4NGQyay1oaGJXWXI2Nko2WHlEQkRGSkpHdFY3TWJRcWpTLVg3ZUlwYXVSbkk1VXVGTkd5cl9jTmF1eFhIb29ramlJc2U0QkpZcFlfNHFaY2FDcEhycDUyR05Q",
+   "publicado": "2026-12-25T12:00:21Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "be33c9cdf5d84fef",
+   "titulo": "Emergencia ambiental del Mapocho: Tribunal Ambiental refuerza medidas cautelares tras derrames de Anglo American",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/25/emergencia-ambiental-del-mapocho-tribunal-ambiental-refuerza-medidas-cautelares-tras-derrames-de-anglo-american/",
+   "publicado": "2026-12-25T11:45:21Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "f39f6b836e9daf4b",
+   "titulo": "Gobierno anuncia querella por ley de seguridad del estado contra Anglo American por contaminación en el río Mapocho",
+   "medio": "https://tropicalisima.cl/",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVGpLcGZvYXB5SnI0WW50Z2FMOG5udExhN0lLOGN0UTkyOEZsTl9QcXRXN1FGNWZ3aDdxTWRaYjZvUVdrd1ktN0VUYnppVU9STDVOanpXN0cxRmZTS0UxS2Z2Z1ZFYVVxeDdMcm5jS3dnSHNqeU5KQlBncDlQMUdRWGhwQ2t4M3BudGxnV2NHRkl4d2F3OTdwdHA0enV6Nk9Lc3dPaVJUV3RRcjNPZ0E4Z004dDZ0U0w4c0RMTXgyQ1RmMGlKRC1QNml4Q25Hb1daUHhsX2xuelM5aGc2Rm03SDFrTkNZbE0",
+   "publicado": "2026-12-25T11:45:04Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "a9912df1f37845f4",
+   "titulo": "INDH SE REÚNE CON ORGANIZACIONES AMBIENTALES POR DERRAMES DE MINA LOS BRONCES",
+   "medio": "Radio Polar",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGx1Unh3STJkbUlCS2pZeHZvdThWZkJaRUk0VFBRRFVIbkxoNmZ2YU1KUnRhdXJUZ181RWlIZ3I3UVBkMjM4dDNmeHRJTTRQNmZJeXY4Z0V3aGJkMzhyNV9VdnlVTllNY0YyM0NrajBNZnhRNkxFMnROWExuaXNReHhMbHlFUl9iV3hPUk5WVQ",
+   "publicado": "2026-12-25T10:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0afed960bab700f4",
+   "titulo": "Gobierno se querella contra Anglo American por Ley de Seguridad del Estado: qué cambia en el caso Mapocho",
+   "medio": "DUPLOS.CL",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2NBaXJEN3p4VGxRb0xya21kQnFJalk3YTBrWm1XRllFd2gwZTNIYTNNdHA3MURJa0I5OWt5NVRwNGxRMXZOVUNPWkd3V3dEZEo3dlUwUmlZV0JZSWhyVDRad0dhY1V3OTQyd3NQOWo4QWFuNGxjNVVSYXNDVzFBSURJT2ZoMTluWjM1YmlVVWZiUU1ZS1FNdm5ZXy1XcmM5RkpjdV9DcXlIUG5iT2FNVUdEQUFrWkFHOGZxM0IyWnY",
+   "publicado": "2026-12-25T09:50:00Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "aaf0cf4068a1193a",
+   "titulo": "El río Mapocho, un mes bajo contaminación tóxica: la crisis ambiental que golpea a Santiago",
+   "medio": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEs5VHUtVmNTajhpbGhoSE1IdWdnYWh5Q25QZkRwQ3dWUkt2bkVJaElsV1l0REpZZmhwTFBGNWdoSEs4Y1I1UVBfTFhRNUJWR0Y4TC11Zk5aOGVoSEwwMjUwb0VWaHA4bm53UFZ1c1JKVEVscXFaaWNORzBEUWhOTlNmRFc4a2tOaWdyb1RsRU9MMU04QjJMVnVyZlEwTjNpcklXNkVRaTctTy1DMVpCeVgyc1I5YlRDMkhwdC1DTVVXeTZZM2wwYl9n0gHeAUFVX3lxTE5xTzNtaGtqTnYwM2hGZ3lFQW5Lb1pVc0FzbmJGR2N6X0RJLWZIdFVSTWJTU0xvdmRWalh1YkJISUU5NndYbWtZVnZVZzExaldma2VBaDFkc0h1cm1DZ0JhZVphZzM4ZDFtdnFwR0FRYTRsdlJkSHdoRU9Kb2piMzZpMnRFM1ZPeTJRTHNPMzBEWWNMWlVULU9oMFRzWjhjenBsXzFNRmJvTFVTeVlIb0oyUnhTb2lRYm5wWHNZaXByYWNkWUtpOHVoUjA3R1pfSk5UMkM0T1phRlM0WU5fZw",
+   "publicado": "2026-12-25T09:30:00Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "702076c3f25f518a",
+   "titulo": "El derrame tóxico de Anglo American en Chile desnuda el programa extractivo de José Antonio Kast",
+   "medio": "Diario Red",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdTk2UzVhTXpFT2tOVi1MZGhJS3k0RlZFV1hFZnBRWFYxSFR5Q3lXNl9fMFdrOTM4U3Vhc3FzOXpocFprTjAxc0lGakY1d1IzWlkwRG5RazJ1dWpKX3VDSF9zOWZUenpjNjhOWFlYNE5TZmJ1U2FoSTl0d0IyZXhEejJWSjRZalpvdlpBNE5BNVRMdklHTXlRS0tvZDd2ZThXN2tvak5Vc3VJVVZBWm5UYS16aFU4TV9xQVhfMnFjdFVZa0ZySXRhU0hRaUpENmVoYTNMMjVLSEVrc0pmbjNIMlJtVkZUcUItZ25Z0gHwAUFVX3lxTE1tV1pKWXp1YWtyd1BSbFJod05aQXN4RlcyVmxPWUtFSkZmMGtVNG1RQk1ETnRRRkpjN2NMVDIzOGlVQmxSTkVmQkxjc3QwUzVoc0UtcVFtN3pqTTRpSjRVV25rMTlncmR6eEwzZTkwMFFVQV9PbDVQMUoteUJ5WnFobTVldlk0eWx2cVUwRlhxRUx4ZjMzNnJBaU5VOGoyekF4MGw0WmdhNTRUbmN5RGNSaG0zX2VNQm16VTFGU21iN1p4TkZIRlNmLS1xbUptRW1hX3EzS2hxdEt0Y25wUGEwOEJEVE00NmQteTR1XzZadA",
+   "publicado": "2026-12-25T09:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "48da44231be42734",
    "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
    "medio": "El Mostrador",
@@ -8,6 +98,17 @@
    "publicado": "2026-12-25T08:08:57Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "e7f3300f3e0dc374",
+   "titulo": "Key facts: AAL CEO probed; Chile to file complaint; Los Bronces shutdown extended 15 workdays",
+   "medio": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYWI5SXI3SkszdzVYZmYydDU5bjhrbGFtdmt5U1NmdlRfczhXWkd3dXlkQkRDeTJkSW1QNGtpbkVhdFFZZFo4cWFHTUFlb3RWV2VnbU56TDZYM3NwSzJYc2pNeEM0NWx5NVZzRl9SVHlHbXpFSjFnQXdsV2JZNkN2c09XbHVocWxNVFdYcG9va1N6NHZOcU0wX3g1dHhtbHVQNEtBLUpCaHIzYlpIakd2cWpBdW5pME1XV2JYUjRPT0dIUmhPUVpjUWJYVElReTA3dTRxN3BGcTg0UXBENWJjdXcxLVBiMTQ",
+   "publicado": "2026-12-25T08:00:00Z",
+   "categorias": [
+    "legales",
+    "internacionales"
    ]
   },
   {
@@ -38,6 +139,16 @@
    "publicado": "2026-12-25T05:48:59Z",
    "categorias": [
     "internacionales"
+   ]
+  },
+  {
+   "id": "c71cd3774b6760d6",
+   "titulo": "Encuesta responsabiliza en un 70% a gobierno de Kast por contaminación del Río Mapocho. Mandatario se desplomó en encuesta Criteria: bajó al 15%",
+   "medio": "https://tropicalisima.cl/",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVUo0TTNPUmxWc3FRWE1xdmF6RjNWWGZzalhaNEhYeW5MdVVpbjR1RHJtbldNNnVWTDY2QjBiUzVuQ1VIeThGdVltZUo0a1hoYnJnSk5nUFJEaTVQLUdDYjh1Ym1SVU5qX3dWNFprNndCOFlLYU03clJlalhvLUk2LWlOU1RpR3ItY3VsTWpHMFB0MzQ1QmNhOVdCZ0tCcXpCU2JVOHcyYXZuZ3NOZlNEajVBTE9EOGdKbWhZZlJYblhDUURCdFJPbjdLWi0teFNuU3hQcmNyM1dERm8tekE0TndHNkE2dFU5UmFVQkFhSHpWN1Y4UkJ5OFh6bmtGRy1yYzZHTlpCRkw",
+   "publicado": "2026-12-25T05:45:06Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -980,6 +1091,16 @@
    "publicado": "2026-12-24T17:37:05Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "4c380ecb62735ca9",
+   "titulo": "Alerta por derrame de Los Bronces: cuatro peces nativos están en riesgo y uno está en peligro",
+   "medio": "Página 7",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQkEyVjFGdXNRQ2JuZlh2UVNpT2Y1OVlPanRxR29lbXR4T3JIZk5acG9HbThrbUZUZngyY2RkMUItWENsMHpKc0xpN0hiZVJXV0trbkFoSkN2dkFKTGFkSlkyVzJSUjNTZGdudEIzTkE1MTlTekRWVUc0MjBiZUdfNnQ5ZG9UVWJ0Q3Q1UHZxWHl1U2RMS1lQOTZPbmtqZkJFZWEyQ04zSHY0aDI5LUlMaldhdGZUald5VWg1RXRUTEdLc3FuWXfSAcsBQVVfeXFMUFFaS05aLTFKOEUzLS14YmlIUmNENnJGdktBX016UVBwa0p4VENXWjBxQTNQUzNTaHFXdnE2NVRkOEM1dUlQWnlpajAzWTBCSEYwZUNlYnlHZWFjZmV1WU40aUZiWE9sNE02VjUxNVFyZlgweUltcnV3aGV1RUtLWFZ3TzNOeTRGNHRjb0ppY0RJZlo3c3JaYjg4bmMwdW9JVEs2UnpEeHNLZHdZM3NkekpsdEdPYldIYmF0TjcySG03WlQ5cGZFMVdIWEU",
+   "publicado": "2026-12-24T17:36:14Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -3048,6 +3169,16 @@
    ]
   },
   {
+   "id": "54b3a9eab09fb2f7",
+   "titulo": "Se constituye comisión investigadora por contaminación del río Mapocho: Cristián Araya (REP) la presidirá",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0s0c0dhU2NjcTF0VlFFZW5vV19ZVC1MZ1FEU1RZRjJVazR5N19zMzdsOVpGelpJUnV3dmJBOTZWVDZYaHJ4aUdtVkhrTWVyUnBLMGpGMGtwY3hubDVBb1NRalFPOXlvejdLWFFxVEVxcVU0NXVQVDNweklib0hUQzlvZXBqXzFXNlcyN3NfOE1fQkpla0tmNlB3anl3MHYzOTZKaXEtUHJKS09rQjNBOFo5eXhQcXEwRnpSaWIzSHBVbW1VVWs3QkwzcmxsQQ",
+   "publicado": "2026-12-23T20:18:49Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
    "id": "2d9a910e3d870791",
    "titulo": "Chile cierra mina Los Bronces de Anglo American por los vertidos tóxicos al río Mapocho",
    "medio": "El Comercio Perú",
@@ -3066,6 +3197,17 @@
    "publicado": "2026-12-23T20:08:00Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "98ac5410f59bc9ae",
+   "titulo": "Chile cierra mina de Anglo American tras contaminación de río; es hasta que minera británica cumpla medidas de seguridad ambiental",
+   "medio": "El Universal",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVGFiNWdvbS1TRC16SUpoNG9wajNUOVZtOGxiM1lDb2o1WF9PNnJlandFVnBMOUdnZnZtLUwtaGtLZWZwcFR0REFDalEwb2c5UDlxRWptb0NYeEJ3M2dadEpJaUhYSjJlN2FVb1U5OG5GeEtyYzV2bHpSN0wyQWpsT2JLVGVodVZfTE9zb0Rsd0d6NjV3NGY3Vl8wQzJqMlhEZk1HRk8xVG1lZzdqV0tPMURGalhraG9kSlZ4LU1MaGZLRENmYm1NM05PZXV4UG1uRHZDUHQ4b2FONWhzcHdUVERuZFZJNHJndUM2ZTZpWEdQcjRKSWEtc2U3RdIBjwJBVV95cUxQQmVuTWtsSVN4NkQ2a0VrU0RkVGdiUVRJMWs1Rm1rMnhYUlZLdE93NDJtWWNNMUJLN1FpVUpXbEJWWG9aUklrYjUtNDBtM2k5M2hEZGljaDhKd3pBOFlVT3VKZ1h1cVQzaWtkMUhSQmNwVEIxYmdFRHM1LUYySUxiLXp5YmRKMlZmWkp3TG9GRUN1XzZNQ081dFd5OFhpTm9wOW1iMUsxSnFMTWtyMkJ6czRoZVljNVVNeHVPSmFmV29rbzdzZHpRaG13ZmdiX04zNDlHaUZkbGMxejBJLUxNTTM2RG54ZFRHcV9KU1R1akVCaGFjVHJsdUh4aXBqRmFIMjBPeG0ydkVyNjN6cHZr",
+   "publicado": "2026-12-23T19:54:49Z",
+   "sitio": "www.eluniversal.com.mx",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -3203,6 +3345,16 @@
    ]
   },
   {
+   "id": "eee0db155f0a9b56",
+   "titulo": "EXCLUSIVO | Muga representó a Anglo American en pleno derrame del Mapocho y mientras presidía ENAP",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNlk4bzZsWERWdFlRd3VVYWlqbjBfODhyN1NFdmlwNzFoUEJYZlFyeVZkam5SMUtidWxkNmVfVEdKaEYyN05WNl9zVExXZXNzSjFBcWdJR1daQm5LNF81RjlTVmQ1aGdxZEQ3NGR4djdybUY3eXpiZEFsQmpuVW5XVEVvc19WeHZjY0xyYTFwdG9Ba29kS0xmUWhON3ZhY3NucHV1SGRxSVBvVVE3TFpoSlpIUE9YMUxlQWlaTUVIY0xvQlg2cDJSbVllLXU3VERfcUVGWmZ4WkxUR3psRGfSAeMBQVVfeXFMTlJLS1kzal95Qmx0VkpJQ2ZOMzJzckNaWFVHU0l6UDhleHhxay1QMnlQYV9aOG9Vb3ZGOWFNV05ZbUNjMGx4WXF0QS1qV0d2cWNYZmI4YlhwYWhVZDR4UC1ubUNfZDl0UkxTeUhNYUJVVEc2UnRPWGszT0ticnAtZHpQdEZqUC1qN3oyZVFpaFRWMC1HTF9BVFBrZVY0d2RhdXNQQ2JpY0ZSbnZBRWlSZ1dJUmh1d3FHSUhUT3N2QXU0X3pTX3ZtNUFSUlVzSkEyb0pVaDRzMHk3cEFhYlFtVTZEWHM",
+   "publicado": "2026-12-23T17:09:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "78cffc89c1661ec0",
    "titulo": "Contaminación del Mapocho: cinco criterios para comprender el riesgo ambiental",
    "medio": "Diario Constitucional",
@@ -3223,6 +3375,16 @@
    ]
   },
   {
+   "id": "cf7b1a562ff663b1",
+   "titulo": "Las verduras más susceptibles a acumular metales ante la contaminación del Mapocho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnlWTE1BbWVudnJ2RUgyTHZQN1otU1EzTTZGbkI2LUt0ZFN3eFNnSWx2LXJfVktPYkhRUTdBUmRFQUFSOW4zNzY0ZXVVNTUzRUFWNlpzLTkxV3hBV3hCUUtLNnFVenhTd25tYW8tdjZGNkV1c2xFcDRwcE0xc1hvV1RvRWNHMm42djhLY0o5Z3NpUXAzZGRyZ19FY1RKTVF0SmZxM1o5MkFCTnEwZEZVOXJ0TG5BTHFMWEI1WW0zbw",
+   "publicado": "2026-12-23T16:37:40Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
    "id": "9581a363320b9a05",
    "titulo": "“Es una coincidencia poco habitual”: ¿Es atribuible la muerte de animales a la contaminación del Mapocho?",
    "medio": "La Tercera",
@@ -3240,6 +3402,16 @@
    "publicado": "2026-12-23T16:20:28Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "096e07ba9676c3f5",
+   "titulo": "Amuch presenta denuncia ante la Fiscalía Oriente por contaminación del río Mapocho",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdU9UcmQ0bl91Rk1KOGFRV203RVVsUHZBUHZJbU4yOFlDYVFWdDZRa1M5Vk00Yzg3cDJLOHRkOTd4SGxDcnVlY0FwT2JLOWVpMTVFSzdwT3FWNWJOODh2elphZ2l2ODhtNGRqN1hhaDR0SVdVRU9FV0M5RkU3a3B1MVNabXRtODg3d3kzbmdaYUYyR1Y3Q1lxYk1FbEY0T0pRa0dXQWItMnBER0xFOFdvWVFvaW1yY3B0UlRWZGhXVnM0YThk0gHmAUFVX3lxTFBFUkRTUHU5NjVQbDNNQ3dUdE1BUGFFcWxwMXJnLVIyYTEwNkVTWW5ZYWtwdFZLYVBmcEthWHBCR04zV1lWcW1wOEo0bmNVSkpOVS1jdmZBb2hsSTlHWW9mV2FGT1lBa0pLWDUtNjdGbThINTFPWERUTjlOSFgyZGdhai1OWGw0cUF3UlVkNG9JLUNnYXJrQzltX0F2YVV1a3R0MWh2bGdFeFQxZWxwcFhSZGZJZUJpZnMtUjl1bGk5Y01nOElHaWNjLVNOR1RFTE92T0dmaG5lLUxTLTQ4NUFTeXJGa3VB",
+   "publicado": "2026-12-23T15:43:13Z",
+   "categorias": [
+    "legales"
    ]
   },
   {
@@ -3278,6 +3450,16 @@
    "medio": "Tele13 Radio",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjhkeWpOcmR4RjR1NTF0SDFXQXJLQWtGX3lPbjF2LXFfdEFfUGF3Y0k3QnZBM2h3ZWlJRk9IQWNZWEJHOGhDdzlwU0RWb3FwbzdPbkVJQVBsV1hqR25XbzBfNUkydVQ4dHBvMlN1OE9lR28zMzF1NG1uVTlXaEhTREI2WHZXMVpoRXc1OXdFRzB2S0F2cnFxanVOV1dTRUI0NDNDcGNyaWE",
    "publicado": "2026-12-23T15:23:11Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b67197fb97f3ba9a",
+   "titulo": "“Crisis por derrame tóxico en el río Mapocho”: Así informó la prensa extranjera la crisis por derrame de manganeso",
+   "medio": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT3kyUW9oYW9HQVVNdk5WUW16X3NOZTUwcXl1XzNVd0dGak94aUpYbUpkcHU0ZVVTc2FxX0NHSFdEdEwtZExLdVJyX1BoUUF3MW9SUHFmQmdUU0lwck4ycjhwaXR5NXZZTnRBb2pPYVhtaEd6OUJoMjJMUzJPSU13TnZfWVJiZ2VfR0RveXVGc1BiV0RsMktaczh2NjdQY3FMdTJGT0JFSkdlamExWmZzX09YZW80bzhOc1g2M1RlblU5UF91bEFiVWhsMkRSQkphdEtVNV84SVZRczA4ZER2WGNB",
+   "publicado": "2026-12-23T15:18:07Z",
    "categorias": [
     "otras"
    ]
@@ -3617,6 +3799,16 @@
    ]
   },
   {
+   "id": "b76f7bde39d32736",
+   "titulo": "Chile: Protests Spread Across Santiago Over Mapocho River Contamination 3",
+   "medio": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1NRSFBNNHpIeUw4TmV6XzFvbWxRQzUtSHBkLVNCRjRGV3BXTElabXRGdzVnd214VU9CdE9xSHlSSnJoUExFU043QzduZ0R0bnRFZWQzQkRBWFpHR1RaTlA2WGlQamZVYVpUVURXVDZmcmR0Ty1tRF9JOVFzTm5TYkFJZkxHcFF4LXhuTVhxekpUV3U4b0xEbVpGVjhNZ3RzOUZNUWxyMk9uZ2VRZmgxUDZvc3YzVU5uNTl3eEpicjRmZFduVzduakpXRy1ndw",
+   "publicado": "2026-12-23T04:58:33Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
    "id": "acd6a9453ddeab69",
    "titulo": "Informe desde Santiago: Fiscalía cita a Anglo American por contaminación en el Río Mapocho",
    "medio": "France 24",
@@ -3633,6 +3825,26 @@
    "medio": "Tech Times",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUp2SFNLTGNmZWpITFNVYU9TSHBaTHliV1N4cWtIalRiekplRExOMWtkYjZkSXFzSEVNQms0dFdMaTEzTGQwQVZPbkN6dFZVYlFVWDJZMmhlYlN2NExoMmJKbVRIMkJIZlZRcWdjU2xuNXlUV1lJb3NjUjltSjk5cWRNM09OQmJQOHVYdmRBOHdram55UFdNWU9tZURxMU9HR2xJQ0xmRFdfSTdUOUlvcUZzRkVOMmZOM1ZjQVRMazRmdjFiNFRHeVFSNEc0M25JVVp2NXB0dGR0X2xiUVFoclNR",
    "publicado": "2026-12-23T02:31:58Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "83653404536b9f90",
+   "titulo": "Contaminación en río Mapocho: ¿Qué hortalizas podrían acumular más metales y cómo identificar posibles daños?",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNzBmSVFJWC1fRzZ4UnF2R19hZ3J0OVBIdlZlT0c4d09Xa29LdG56amU0N3RCN1RDNmF0VkN1TGdQenVFWWVjZFE3M3RtWVhVcUZkSXpWbW4xREhyOWhOaGtidXFGcjJvM1ZBUC15aWZmMW1tM1p1aWRWZy05YXM1NW9VM1Vpa19TampGZG5IT190czNUTnhoQzh5aWkxSFFFZXZpYWJ5QS1vTndlUkRNYjNTaHR6Vlo2dF9HR25ZS240dFhYVlpkN01zTzZIVkg4UGZ6Z3pqenpoUQ",
+   "publicado": "2026-12-23T00:48:08Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "93cab3e2a2434770",
+   "titulo": "Chile: Residents Bang Pots Across Santiago to Protest Mapocho River Pollution 3",
+   "medio": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTzd6NkdxTFQtbnBiMjJvQm9POWUzU19nY0tFM2FtTVFTc2VKNmNVZENJa2x5OUdUOHpGcnFwZ2hDUXlLTnFnMWxKRW9aNjlzWUtWc3lxYVp3SmJ1RmctenFjRURUdVhvVUJEaHRsLU1JVDA3eVFzWGNMSGFuRWZyWjFpZVlNV0NxWXR3TGhCQ2pWcmg3VUptbl9TeVdsRTg0ZXYyU0ZQTVZFVHphdFJmTDZ3WkNFMk5KNy1FNHRseU1zZXgxWjBNeDNQTlJkdHc",
+   "publicado": "2026-12-23T00:30:31Z",
    "categorias": [
     "internacionales"
    ]
@@ -4181,6 +4393,16 @@
    ]
   },
   {
+   "id": "be5d99681f4b89e9",
+   "titulo": "El \"dream team\" legal de Anglo American para enfrentar la crisis por derrame tóxico en el Mapocho",
+   "medio": "EnEstrado.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWGZrRDdpNW9kVUo4ZkU5bDctOU9La3lTeGRrUWo5cENLaE9mXzFoeXJFVnU3RlROTkx4Um1WLWszTFRCbkxBSkQycVhsbnlYTW5Ba3FTY0plamVzanFVZUNPZDF4cXdsa2hiVmJyVUsyMzI3MXhXM1FxdUFhbjJ0XzJVX0hBTG1wMVVDdGNtV2NkV0JyRUlQYkhTcHppOEZibjE2aUQtbTRpdFJuUmI5VW5JbjFLYWpDM1E",
+   "publicado": "2026-12-22T12:42:28Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "581319cb2e78d079",
    "titulo": "Enfoque Internacional - Los derrames mineros tóxicos en el río Mapocho golpean a los agricultores",
    "medio": "RFI",
@@ -4253,11 +4475,31 @@
    ]
   },
   {
+   "id": "8d77c5d8f38b140f",
+   "titulo": "Contaminación del Mapocho: SISS afirma que calidad del agua potable en Las Condes, Vitacura y Lo Barnechea está dentro de los rangos normales",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWUpyLVpNNWRFODlybndwdWhtenNBenZidXA3eFZIUml4a0NMN25lZjlTa3M1Mzl3T1EzclJ3MGw1a09pbDZLM0V2amIwV0JiSmNpTzU0OW5ZRno4Z0ZoSlg5NWdmbDFZYzN0OGNxT1dyUk1EanRVdzVGZURwSUdkNkV2LWpqc2o3cDRzVUtMdVUxcElaUlJxMmxIdExXbXhxNEFLMFJnQVVFNGNFcWo4THktQWVtQUNlTjdDZzBGVmU0TlktbHFtZzRXTVAxRU9kSllldG4zcG5zNzZaYnNXUExjX3NhUGdtSGg3N0QtTlpLSHNpenFwU0dwcHFfbTR1TEZ3X2dobUc4S3Y3VXV1NtIBsgJBVV95cUxQUFZPTERvQ1lmcUpBRFRLSzRCQW9UT1pJQ1I3S08zSFdmWjVKLWtUVzA0NTNsbFZ5eWtvMFZMMHZfVTN0c0s0bEJjaVZoeFdmSjFSRjBYaHdQRDVQTElJM0tCWldENVZ1OE1kVjBhU1V1T3JIb1I0ckdtOXo1QXJCME5vOXZHbVg3cGRMREozQXJVWVlwNktoalZMeURERkgxcTlXenhRakFxQW9RV0VLbDJwMkwySHpTYkNlTXJYWm1KNmZmZFE1V2lfd1dzYW9CMlJPdFV4UmNkcC1FLWF6UTBTcWlaVG1aMm5ocFMwRE5NTkEzLUZKeHFfLVpJNURfazA4aV9BNzMzY2R3bUh0b1ZCZUNiVnhNaGktczVjbm1fai1ZY1ZBR2ZlWndjbG83eEE",
+   "publicado": "2026-12-22T01:52:27Z",
+   "categorias": [
+    "salud"
+   ]
+  },
+  {
    "id": "efd81486a5bd0d1c",
    "titulo": "Ministro Mas no descarta cortes de agua por derrame de Los Bronces",
    "medio": "TVN",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQW42R2pHSzE0c213VHR5QTZ1M25Gd0JUQTFkVWNlcUd2MEF5RmZiUi1wc2R0amdmUHM4N2ZROUJUbzJvazRHWGVfd0lMQUZiRjhzaXdITzQ0YlhwZGwyWHZoQUtxU0RpcUUxd2lyS1MtSTdfZ1BYMnB0TXlQZnl4LWRwYW1lZVNEbmV3Nm5zTUNCUUN1SFZaWDdfQzd1Y2k1N2pMT3Nkc3EwbWpyUDQ2Q1JIQzVxU2pxa1YyZ1BMM0J3SDlK0gHKAUFVX3lxTE5jYVFHYmhGcTNVVmFuWUI4S0lNSm9BTmRIQzNZa2tyeFlaUFhyS25xUm1RdlgzMWxoU1UwdjZfSG1EZnF2SzN3WGNJeWdMcWlkQ0FSOXBXRkRUbEVjRnBieWdJWDIzR3JoNDNIZWNPQkJGajNCblhQbnJtWWFiV3drQzIxaXUzRFNkNVJKR3gxSmZhZEtsQjhxVXdYREY3X2h4V21lVmNkcFl2dnk2Y1hTeHV6WXBwYU5zRjhYeW84QS1FcTlZMmhlOUE",
    "publicado": "2026-12-22T01:33:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "5430c99c2f27d553",
+   "titulo": "Contaminación del Mapocho: Contraloría indaga alerta de mayo de 2025 por agua 'calipso fluorescente' cerca de Los Bronces",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQVE5RlgzdDBGQWZoWGRSdmVVaWktTENqLWdSM0x5cmEwR1lRN2otQm5QUkRMUnlCVGhzcmJ5NVQ1ZXg1ekZDOXdLOHdNTXZkWFg2MkJjSElBMEVvRmVTRVpWRFpMN0JObXJLWXVPVEh5X3pLSGkzZkNwalJxTUVGN2xXWnkwYjlFVVhYaWFXeFJLX2RYTFhLOEdNRnFzSXIycGtaTG4wMi0xSm1zWDBvTkM5VGVZWjFTdzZhcFd5NWV0cUtWblNObUFBQkxTZkXSAdQBQVVfeXFMTnNONVNrWkFqd3VURi01MkN3MEJQVFFPanZWSGhpQzM3cTBiTUJBNkZJMjNXSVhvS2FYZXc2TmhpTk1NM0s1NWFrc3poa3hGRVp5ODFKekJuSV9TQVhiUVNFMW8zZDFVbnlnc0hzRU8xZEljMWRFUmVIRmhId2h5MFhkWC11Y2pGOEM0WDBubGM1LUFUUEk2YUx2MGFrRFUwVGdwYVpkRkY4empiNUhUQ3p4RF92RG5ZdDRtdk9mVTJfX21VZWhXU3FlNk95WGs0b0FKNkc",
+   "publicado": "2026-12-22T01:17:00Z",
    "categorias": [
     "otras"
    ]
@@ -4270,6 +4512,16 @@
    "publicado": "2026-12-22T00:54:00Z",
    "categorias": [
     "internacionales"
+   ]
+  },
+  {
+   "id": "f02051acf8966533",
+   "titulo": "Autoridades de Los Bronces advirtieron a la SMA el 3 de diciembre de futuro peak de descargas y que desde agosto sabían de la crisis por deshielos",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOamRzdUpPYk4waEFYWWdOX2V0ZjNhaGFhckYxYVlxdjYtT0M3R2paWG5ZMU94RThNTEtFWlJwdzJTQ3VtUGhDTUtGcjRSQk1oRnB5T0s1SEZ6U1QyOW5LV0JzQUJVY0VPOWpIZEl5N2YwbWt3NldWdklBS1AwVGlnYW92c1llZ05IamlCTzFVc0w0Tmk3ZW1CaFZGOFR1dWY4RWM5RE80VHZldEdnWjh1b1hIVVlYWFFQOXFCQkFFb0o5Q3NkYmpaTmpfdXVPS0JQQ05GQk5uM1N2MWpCOG13Mm1zSXE1SnA5Q2t2Qm1xOFBRTHhobW1JNjdPNTNWaFQ2aVpHN0hqekxFWExpN2RYaVMyUkdMOFRsT2c",
+   "publicado": "2026-12-22T00:49:07Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -4617,6 +4869,16 @@
    ]
   },
   {
+   "id": "5924fd897f9ee208",
+   "titulo": "Anglo American en la mira: Fiscalía conforma equipo especializado para indagar contaminación del río Mapocho",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmdPV0JUN2s5UUtWQ3pmVUxoVUJraTZhTEU1NWxfMXJaOWNwdkVGenRoZHg4dllxT0lULVo3bDBVM25ZcGFkUm52VFJBam1fVElQYURUQ2NOLUk1N3RONWRpSXlMYk81dGVYaXluQ2tJNlFFLXBKcmR0VklnWDJCYWlPZHJxZDVxN1BvaER6aERtaEdzWGpRNlRJZ0FlSUc2bUF1RGdSdnE4c3RYaU9kaHJYb3YyNmNUUXNqVUtDcmxBcDc1c0NObWswTl9NVDBUZDhMX2ZDRFpvdGppMTFOMm9DcWtWZ9IBhwJBVV95cUxPMEg0ZXo4S3k0LTF4amh6YXN0MTlwaHI3QjN1Uzg3UzkzcThKT2xLTnhtOGlCQWVoZFgtcW15MVhsODFMcG5uR1J4MHJsX2JMQWFYR0VqTHZVOGVFeThUbmt5LU82V0xuOEw0U0dnWTE4cG12UHZibmM2WUtQYW5FSF9tWEFSdFBzaGc5N0oybk1TdUxxNTlBdUNkWWl6ZXB3QXQ0VjZheEx0R29Lc3hpYWF6WXNnVURZVEVzRU9WTUJWUDliTk4zLTFGQ2hrbWhnblpuWTRITWFnMHQwVkJwdDNyQ1ZDYzFDcUYyWmJYVDk4VHBuYjFrN1NfYmNWaHktSWlRb2lEbw",
+   "publicado": "2026-12-21T16:30:00Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "d2a6e0aca55502a7",
    "titulo": "Chile's Kast seeks legal action over Mapocho pollution and demands answers from Anglo American chiefs",
    "medio": "www.razonysaber.com",
@@ -4634,6 +4896,16 @@
    "publicado": "2026-12-21T16:07:35Z",
    "categorias": [
     "cientificas"
+   ]
+  },
+  {
+   "id": "9882044c9ade0b68",
+   "titulo": "Chile busca contener la emergencia tras los históricos derrames contaminantes en el río Mapocho",
+   "medio": "EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLW1ONXFjWmcyQUZqdC0tRlhfVXR1RHJNTmk5Z1V1Uk5SZXhabnJPZC1abGpkSkQ1VmdNWTFld1ZvQWh6UUM1VlplYlVMRkgyYTZzRzBaV1BhVWxKdXBKZk9HV3ZhSjdtcXZ3bzBoSEhyb25DUFMya0JOeF92SGFiSFRCZHZFS0JfcXlGYVpn",
+   "publicado": "2026-12-21T15:46:34Z",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -4710,6 +4982,17 @@
    ]
   },
   {
+   "id": "52b4d146ad9ec2ff",
+   "titulo": "La ofensiva de la oposición tras derrames de mina Los Bronces: denuncias penales y creación de una comisión investigadora",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUE9OQnM0bkp2UUZheXRDb2txNkFRZ1NuNmhKOUtTYjZGYkFkcUVEYTZxa0xhZF8xR2dna2VyaWRvNHFNYU9pT0MyU3dreWFHZGJlT2dyYWYwalpLdXI4RHZxamQtWlVKcVhsY25LV3FtMUpIWDVucnVmbkRDdGtnUERrVmZTa251R0JISVNUQlA4aXd4MHBJYkZHdlNvVWFZcWRfUXhwaHVHQnRnYW5icmJtRTduVnIxT2RhQ2JHZ1h6cEU3aWNLSHBCZWpqdE0xeEF1ZTFFeV9nX0RDV1HSAf8BQVVfeXFMTzVzVVpLQzUzLTNqSFQ0U05CS0EzSWhzcWdzSV9zSE5MQ1pqWVZfc0NKajBIaDJObHRDSjRoc2lySG1INUVGakRVZ1dSNFpZUjdoQzB1Z21seFZoem9zOEpQc1huQVlKNVJvbUVvS3hrV2J6b09tZzlIVHdXYmxRWVh4RERpVXJuV0djdHh4VVBEXzNweWppUVVYR0oxdnU5TEwyUzRma0ZwcTkzVWlDRE55VEZFNl9vRE9NZldxamR5MWF3clZkNTk1UU8wYkptZXp5dFdjV3JnYW9XT1NpWUo2VWxTTjNNOXB3Vmd2ei1uRG9FOC1jRkI2LVlPWGk0",
+   "publicado": "2026-12-21T14:14:19Z",
+   "categorias": [
+    "legales",
+    "cientificas"
+   ]
+  },
+  {
    "id": "6de2563a042d4b5d",
    "titulo": "Cronología de un desastre: te explicamos los derrames de Anglo American en el río Mapocho",
    "medio": "OhMyGeek!",
@@ -4755,6 +5038,16 @@
    "medio": "elciudadano.com",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXExRzBaZTJfZGlwSUs3dUFtOUtCODh3QXVPcERVWU1uZDhVLTVpc3JXVGp6UHRMemtIR0hqUVY3cnNpMFlNbmpKWFFnR093cGZ4a1RzeFl5MnJBNWFycDF5Wk1pSWVweFItOFFFcnk3eEN0TWdDaFhBSGhPb2hZRkJmVFdyd00ydFpRcW5OLTUtVEJnMFI5aHg5c3VwV1U3X3hSUFBuTDdvVlRrUVJJSFFya2FmRFc4aEEyR2JSenZ6eFo2cnJGU0k4YXpOMWpYQjB3dg",
    "publicado": "2026-12-21T12:31:17Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e8d3874124511846",
+   "titulo": "Los Bronces detiene descargas al río San Francisco",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnh6VlEwX2puQ0k0c0lQaDhSUEh4SkdWeWZYcjBFZHVHdnB4YnZPWWwzZzVwYzdralM1Sk82SWpQRDM0VktlZVd5NVlfYkFEd1FYTmJDNU1VMFNCVUd5Q2pBcDNYZTAxclctQ0tKWlJWcW8zTzYxVGhmZ21GcTZTR2taNkZXVmp2YjZjeHNEQy14dzZzSHc",
+   "publicado": "2026-12-21T12:01:34Z",
    "categorias": [
     "otras"
    ]
@@ -5034,6 +5327,16 @@
    ]
   },
   {
+   "id": "09af962feb51fff5",
+   "titulo": "Anglo American admite que no logra contener descarga contaminante al Mapocho: \"Es un evento grave\"",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRy1Zd3ZBZVBiZS1KZkxPanIzdktmUVVLVzZOci1JMG5adUpEdXcwS2pNOEdMXzR2MDk2NGl1YzRzenlOZDczQW1JUzVUSEZMVjRKZGlHTEtKWlhjV050RTZUREpKdS1lWHdtU3NBRUwyaFMwcUluYW9KZFB4WkN2dnJOUnNpalg0Mmw4eDd6OXdpaG1KS08yS1ZWV2RGMTVoZmhod1ozd2dhRjM3LW9ZTm9aQXJnZWppSGh1X0IzUy0wNnNFZFFRSDZCbW1oWDdWSXNYQWluN1dya0paVEIzUm1pZGNvbE9lNE5Ddk5zRnYtRnMwSnc",
+   "publicado": "2026-12-19T22:05:27Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "d6f79945c2442696",
    "titulo": "Chile suspends Anglo American's Los Bronces copper mine for 10 days after pollution spills into river",
    "medio": "DW.com",
@@ -5143,6 +5446,16 @@
    "publicado": "2026-12-17T08:45:33Z",
    "categorias": [
     "cientificas"
+   ]
+  },
+  {
+   "id": "dc74549e1d6aaf73",
+   "titulo": "Del Mapocho al mar: la preocupación por el posible alcance de la contaminación minera",
+   "medio": "El Martutino",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJqeXhfVXB5RUZ1MXkzNHlURGx5RWRNazFRQzE5SHE1blo3S19HWWhvNFpOd0lCQ0JSMUtCR3JwdlRmWUY4MHRpRnZxbGlpTzZ2N3pnVzBDWFlvWVg4a0ZUdWlRSEhUYjNpV2JfOVUxNV9Ta2FhLTlqS3dXZVgxREJJd1ZoQ0RSblYxZXotM0JNNF9XaUpRd0hXWkZfWEgtUWRDaFZGZGNFS2Jmbk55TERFOE1xc3JpM1FkMEQ5YVV3YU9qazZfTGZpZmJOUQ",
+   "publicado": "2026-12-17T08:00:00Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
