@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-24T19:00:00-03:00",
+ "revisado": "2026-12-25T01:30:00-03:00",
  "general": [
   {
    "quien": "Ministerio de Salud",
@@ -24,6 +24,19 @@
      "medio": "Minsal",
      "titulo": "Ministra Chomali reitera que el agua potable de la RM es segura para el consumo, al igual que los alimentos",
      "url": "https://www.minsal.cl/ministra-chomali-reitera-que-el-agua-potable-de-la-rm-es-segura-para-el-consumo-al-igual-que-los-alimentos-pese-a-la-emergencia-ambiental-en-el-mapocho/"
+    }
+   ]
+  },
+  {
+   "quien": "Francisca Crispi, presidenta del Colegio Médico de Santiago",
+   "fecha": "2026-12-24",
+   "zona": "Hortalizas; grupos de riesgo",
+   "texto": "Sostuvo que faltan datos publicados para confirmar que las hortalizas son inocuas. Recomendó a lactantes, embarazadas, personas mayores y enfermos crónicos evitar las de origen dudoso y preferir las de otras regiones, importadas o congeladas.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Presidenta del Colmed Santiago cuestiona falta de datos sobre inocuidad de hortalizas",
+     "url": "https://www.latercera.com/nacional/noticia/presidenta-del-colmed-santiago-cuestiona-falta-de-datos-sobre-inocuidad-de-hortalizas-y-solicitan-mesa-tecnica-para-abordar-crisis-del-mapocho/"
     }
    ]
   },

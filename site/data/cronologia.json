@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-24T23:00:00-03:00",
+ "actualizado": "2026-12-25T01:30:00-03:00",
  "eventos": [
+  {
+   "id": "2019-01-01-rebalse-rio-colina",
+   "fecha": "2019-01-01",
+   "hora": null,
+   "titulo": "Antecedente: documentos filtrados exponen un derrame al río Colina en 2019",
+   "descripcion": "Según documentos internos de Anglo American divulgados tras un hackeo e informados por Reportea el 24-12-2026, una falla de bombeo en el sistema entre el tranque Las Tórtolas y Los Bronces dejó escapar unos 408.000 litros de agua con carga química a una quebrada y luego al río Colina.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Documentos internos revelan desconocido derrame de Anglo American en el río Colina en 2019",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/documentos-internos-revelan-desconocido-derrame-de-anglo-american-en-el/2026-12-24/212900.html"
+    }
+   ]
+  },
   {
    "id": "2025-05-20-alerta-color-mapocho",
    "fecha": "2025-05-20",
@@ -675,6 +691,38 @@
    ]
   },
   {
+   "id": "2026-12-23-renuncian-consejo-sostenibilidad",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Renuncian los seis expertos externos de un consejo asesor de Anglo American",
+   "descripcion": "En una carta, los integrantes externos del Consejo de Sostenibilidad y Cuenta Pública señalaron que no se daban las condiciones para atender las solicitudes de información que necesitan para cumplir su función. La renuncia se conoció el 24.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Renuncian los seis expertos del Consejo de Sostenibilidad de Anglo American por caso Los Bronces",
+     "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/24/renuncian-los-seis-expertos-del-consejo-de-sostenibilidad-de-anglo-american-por-caso-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-equipo-asesor-ambiental",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "El Ministerio del Medio Ambiente reúne a un equipo asesor",
+   "descripcion": "Exautoridades, parlamentarios, académicos y organizaciones evaluarán los impactos de mediano y largo plazo y propondrán cómo recuperar el río, en un trabajo de al menos dos meses.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministerio del Medio Ambiente reúne a expertos para evaluar impactos de las descargas de Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/ministerio-del-medio-ambiente-reune-a-expertos-para-evaluar-impactos-de-las-descargas-de-los-bronces-en-el-rio-mapocho/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23-ceo-declara",
    "fecha": "2026-12-23",
    "hora": null,
@@ -760,6 +808,70 @@
      "medio": "Meganoticias",
      "titulo": "Sin el aporte del Mapocho: los escenarios de posible racionamiento de agua que podría afectar a 40 mil personas del sector oriente",
      "url": "https://meganoticias.cl/nacional/539360-escenarios-eventual-racionamiento-agua-40-mil-personas-sector-oriente-mapocho-23-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-exigencias-sernageomin",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "El Gobierno dice que Los Bronces seguirá cerrada hasta cumplir todas las exigencias",
+   "descripcion": "Según el ministro de Minería, Daniel Mas, las medidas pedidas por Sernageomin ya son 16, con cuatro vencidas, y la lista puede crecer. También informó que Aguas Andinas subió su oferta a 4,25 metros cúbicos por segundo, lo que reduce mucho, sin eliminar, la probabilidad de restricciones de agua.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Gobierno aumenta exigencias de seguridad a Los Bronces y ratifica clausura hasta que cumpla todas",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-aumenta-exigencias-de-seguridad-a-los-bronces-y-ratifica/2026-12-24/181158.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-sistema-vulnerable",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "Anglo American advierte que su manejo de aguas sigue vulnerable",
+   "descripcion": "La empresa informó que el deshielo continúa, que el sistema aún presenta condiciones de vulnerabilidad y que no reanudará la actividad minera hasta poner fin al riesgo de nuevas descargas.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American por estado de Los Bronces: sistema de aguas sigue vulnerable",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-por-estado-de-los-bronces-sistema-de-aguas-sigue-vulnerable-y-tranque-perez-caldera-no-presenta-riesgos/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-estuario-maipo-sin-senales",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "Investigadores de la UC no ven aún señales de contaminación en el estuario del Maipo",
+   "descripcion": "Según la Estación Costera de Investigaciones Marinas de la UC, los datos preliminares de pH y color parecían normales. Faltaban los resultados de metales en agua y sedimentos.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Estación de Investigaciones Marinas UC: “Aún no hay señales de contaminación en el estuario del río Maipo”",
+     "url": "https://www.latercera.com/nacional/noticia/estacion-de-investigaciones-marinas-uc-aun-no-hay-senales-de-contaminacion-en-el-estuario-del-rio-maipo/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-presion-estado-catastrofe",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "Piden al Gobierno declarar estado de catástrofe",
+   "descripcion": "El gobernador Claudio Orrego, el alcalde de Huechuraba y otros dirigentes del oficialismo y la oposición plantearon la medida para que el Estado tenga más facultades sobre la emergencia. Hasta esa jornada no se había decretado.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Sube presión para que La Moneda decrete Estado de Catástrofe por emergencia en Los Bronces",
+     "url": "https://www.latercera.com/politica/noticia/sube-presion-para-que-la-moneda-decrete-estado-de-catastrofe-por-emergencia-en-los-bronces/"
     }
    ]
   },

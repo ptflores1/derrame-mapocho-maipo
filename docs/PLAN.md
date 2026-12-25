@@ -117,3 +117,6 @@ Pendiente fase 1: las páginas no se pudieron abrir (red del entorno); la fase 4
 - El máximo de la serie es cobre, 900 veces el límite de riego (180 mg/L el 19-12), no manganeso (476, el 20-12): la portada
   muestra ambos. Los dos vienen del gráfico de Diario Financiero, sin cotejo con el expediente de la SMA (ver fase 8).
 - `app.js`, `graficos.js` y `graficos.css` se reemplazaron por `portada.js` y `portada.css`.
+
+## Actualización de contenidos (25-12)
+- Cronología y alimentos revisados hasta la noche del 24-12; línea de tiempo y gráficos sin cambios (ver `docs/fuentes.md`).

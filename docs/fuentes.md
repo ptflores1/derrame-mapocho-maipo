@@ -1,5 +1,11 @@
 # Notas de verificación
 
+## Actualización del 25-12-2026
+Se agregaron siete hechos del 23 y 24-12 y un antecedente de 2019, y la recomendación del Colmed en alimentos.
+Las notas enlazadas se abrieron. El antecedente del río Colina se basa en documentos internos filtrados tras un hackeo,
+según Reportea citado por Cooperativa; no se abrió la nota de Reportea ni se encontró respuesta de la empresa.
+gob.cl/reportemapocho respondió 403: no se actualizaron cifras de concentraciones.
+
 ## Fase 7 (24-12-2026)
 Buena parte de las notas ya abrió y la cronología se cotejó contra ellas. Se corrigió: el número de comunas en las acciones
 legales (19 hasta ese momento, no 52), la retirada de equipos "voluntaria" en los peritajes (no se encontró) y las fuentes
