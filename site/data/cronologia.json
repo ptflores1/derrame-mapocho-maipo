@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:30:00-03:00",
+ "actualizado": "2026-12-25T05:33:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -856,6 +856,22 @@
      "medio": "La Tercera",
      "titulo": "Estación de Investigaciones Marinas UC: “Aún no hay señales de contaminación en el estuario del río Maipo”",
      "url": "https://www.latercera.com/nacional/noticia/estacion-de-investigaciones-marinas-uc-aun-no-hay-senales-de-contaminacion-en-el-estuario-del-rio-maipo/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-manganeso-maipo-preliminar",
+   "fecha": "2026-12-24",
+   "hora": null,
+   "titulo": "Análisis preliminares hallan manganeso sobre la norma de riego en el Maipo",
+   "descripcion": "Según resultados preliminares de la PUCV y la Universidad de Playa Ancha, conocidos por Radio Bío Bío, el manganeso superó el límite de riego (0,2 mg/L) en los cuatro puntos evaluados en la provincia de San Antonio, incluida agua subterránea de un pozo en Cuncumén; en algunos pasó de 1 mg/L. No es la norma de agua potable y el origen de los metales no está establecido.",
+   "tipo": "agua",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Aguas del río Maipo tendrían manganeso sobre límite permitido según análisis preliminar de PUCV y UPLA",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/aguas-del-rio-maipo-tendrian-manganeso-sobre-limite-permitido-segun-analisis-preliminar-de-pucv-y-upla.shtml"
     }
    ]
   },

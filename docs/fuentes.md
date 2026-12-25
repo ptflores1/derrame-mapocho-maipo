@@ -1,5 +1,14 @@
 # Notas de verificación
 
+## Actualización del 25-12-2026, madrugada
+Se agregó el análisis preliminar de PUCV y UPLA en el río Maipo (BioBio, abierta) y la respuesta de Salud al Colmed (24 Horas, abierta).
+No se abrieron La Tribuna ni Puranoticia (dominios fuera de la red permitida de la sesión); gob.cl/reportemapocho no se consultó.
+Pendiente de revisión:
+- Maipo: falta el informe de las universidades (fecha de la toma y valores por punto) y medición oficial. Puranoticia titula que
+  muestras de la Armada descartan daño al agua potable de la Región de Valparaíso; no se abrió.
+- Recurso de protección del Frente Amplio contra la empresa y cuatro ministerios (solo titular de Radio U. de Chile).
+- teleSUR, en resumen de búsqueda, habla de manganeso 94 veces sobre el límite: sin cotejar.
+
 ## Actualización del 25-12-2026
 Se agregaron siete hechos del 23 y 24-12 y un antecedente de 2019, y la recomendación del Colmed en alimentos.
 Las notas enlazadas se abrieron. El antecedente del río Colina se basa en documentos internos filtrados tras un hackeo,

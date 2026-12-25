@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-25T01:30:00-03:00",
+ "revisado": "2026-12-25T05:33:00-03:00",
  "general": [
   {
    "quien": "Ministerio de Salud",
@@ -37,6 +37,19 @@
      "medio": "La Tercera",
      "titulo": "Presidenta del Colmed Santiago cuestiona falta de datos sobre inocuidad de hortalizas",
      "url": "https://www.latercera.com/nacional/noticia/presidenta-del-colmed-santiago-cuestiona-falta-de-datos-sobre-inocuidad-de-hortalizas-y-solicitan-mesa-tecnica-para-abordar-crisis-del-mapocho/"
+    }
+   ]
+  },
+  {
+   "quien": "Alejandra Pizarro, subsecretaria de Salud",
+   "fecha": "2026-12-24",
+   "zona": "Hortalizas; respuesta al Colegio Médico",
+   "texto": "Respondió que las decisiones se toman con la mejor evidencia disponible y que el ministerio está dispuesto a recibir la que tenga el gremio. Advirtió que los metales pesados no se detectan por el olor ni la apariencia.",
+   "fuentes": [
+    {
+     "medio": "24 Horas",
+     "titulo": "Minsal pide evidencia al Colegio Médico por recomendar consumir verduras congeladas",
+     "url": "https://www.24horas.cl/actualidad/nacional/minsal-pide-evidencia-al-colegio-medico-por-recomendar-consumir-verduras-congeladas"
     }
    ]
   },
