@@ -1,6 +1,46 @@
 {
  "noticias": [
   {
+   "id": "75e44290d179e4d3",
+   "titulo": "⁠¿Hasta cuándo? La pregunta que el agro aún no puede responder sobre la contaminación del Mapocho",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/sustentabilidad/noticia/hasta-cuando-la-pregunta-que-el-agro-aun-no-puede-responder-sobre-la-contaminacion-del-mapocho/",
+   "publicado": "2026-12-26T10:00:00Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "bdfaecaff8b32f32",
+   "titulo": "Gobierno asegura que no hay derrames nuevos en el río Mapocho y que pedirá extender paralización de Los Bronces",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/gobierno-asegura-que-no-hay-derrames-nuevos-en-el-rio-mapocho-y-que-pedira-extender-paralizacion-de-los-bronces/",
+   "publicado": "2026-12-26T09:00:01Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6de74bf0933c9dde",
+   "titulo": "La carrera en la oposición por intentar capitalizar la crisis ambiental por Los Bronces",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/la-carrera-en-la-oposicion-por-intentar-capitalizar-la-crisis-ambiental-por-los-bronces/",
+   "publicado": "2026-12-26T09:00:01Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b4722d3ba9de302a",
+   "titulo": "Lo Barnechea, Las Condes y Vitacura se querellan contra Anglo American : acusan a la minera de “presentación maliciosa de información incompleta”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/lo-barnechea-las-condes-y-vitacura-se-querellan-contra-anglo-american-acusan-a-la-minera-de-presentacion-maliciosa-de-informacion-incompleta/",
+   "publicado": "2026-12-26T09:00:00Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "5d90f37c9548f38e",
    "titulo": "CARDENAL CHOMALI PIDE \"MÁXIMA DILIGENCIA\" A ANGLO AMERICAN POR CONTAMINACIÓN DEL RÍO MAPOCHO",
    "medio": "Radio Polar",
@@ -16,6 +56,16 @@
    "medio": "Canal 9 Bío Bío Televisión",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNamV1N1RhdmVUbDlHQnpPclBIVDQzMS1vVUd4SEdwZGVvNEk4SVJtVW40a25zTFlUaVlQWC0tNHJDRTVVQ1BYRWcxNTU3N3dNZUpZcDBFUmFEWkc4aERWSGVpZ2dpTkxuUnNGa1JrMm10UVVMUFIyQnF1cmhzU2FoVm05R2cwTWRERm94NVdncjFaQVpCRVdKN0hiM0hLN1hFelpWQXRzWWo4V3B5VFVrdDJxS2FSanR1QjJqNS1YamxVTm1HSTdCNUZQWDRVYXpP",
    "publicado": "2026-12-26T07:22:23Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "8f5e21be4028b8b8",
+   "titulo": "“El Gobierno ha hecho el trabajo desde el primer día”: Máximo Pavez enfrenta críticas por derrame en Los Bronces y mantiene su postura",
+   "medio": "Radio Concierto Chile - Sólo grandes canciones",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQME9SVHdNYmR0Njl1M0U0Mkx6SUpJeGVEWUxKdG5xZEdhemFPenRNdVlxMWNSa0pGQ29acmlGU0Rfd0MxVUwwMkZVaW1TWDVkU2REaEJhRWVqNDdFSklHUWQ3d0xKZFN3TmFlRXFKT1Q0TjlaS0Nya21KRDNXRUM3ZnJ4Q3BsSldDZ1RNd0RoS29fUy16c1ZoNTlxR3ZyQ2E1SUQyZHo1TnBWcFFWc1hIVjZ5WXdyaElHTy1Yb2pvNVRLbVlMQUJwSUV0MDladUlXY3JKRjVnMnBOSElZMmQ0QjktVjA5LWQyeV9McTg3dXlVaGV5NllrbNIB_gFBVV95cUxQUWJPT0RtLVRvaXVhSzBjZUNGWHFvQ0FHOUFRbXVIOHp0WUFYaGRRYmpxUGF0NkZ2WTFzcWxrX21UUjdhVHpBM1JacU1NVmtjV3J6QTFHdUZXM0luZi1hMjB1NFlXUmd6NlMtOGJHck1jNGxfWFNHTUNyVnBULW9oaTUxVTExZHlxdFYtc3dmZ0x4TWJ3b0dDMnBYWThpek1xOW04aEF1dGk5NUJWNEtmMEdhRXJMSUQtWDNRaFVSSVgxcFlaaWptV1E4WUtZUEtURXRIaXJWcjR0ZkUwZ2xpdFNfTXZ3UVdhMjZvdHpOV05pVUh3bXRsVk1mcnlvdw",
+   "publicado": "2026-12-26T06:24:15Z",
    "categorias": [
     "otras"
    ]
