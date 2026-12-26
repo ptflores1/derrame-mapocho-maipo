@@ -1,5 +1,17 @@
 # Notas de verificación
 
+## Actualización del 25-12-2026, noche
+Se agregaron: sitio oficial Reporte Mapocho (24 Horas; gob.cl/reportemapocho no se abrió), avance de 8 de 17 obras y citación
+del ministro Mas a la empresa (BioBio, La Tercera), y el ingreso de la querella por Seguridad del Estado (La Tercera).
+No abrieron: www.angloamerican.com, www.pauta.cl, www.reporteminero.cl, www.redimin.cl y es.euronews.com (fuera de la red permitida).
+Pendiente de revisión:
+- Querella del Gobierno: La Tercera nombra a dos ejecutivos como querellados y detalla acusaciones (aviso tardío, desvío del
+  2-12, rotura no informada). Una sola fuente y son acusaciones contra personas; no se publicaron. Tribunal y día de ingreso: sin dato.
+- Riego: Cooperativa habla de unas 32.000 hectáreas y 5.000 productores sin riego, con pérdidas estimadas de US$ 80 a 350 millones
+  según consultoras; circulan cifras muy distintas (ver más abajo). No se publicó.
+- Solicitud de la SMA para renovar la paralización (prevista para el 26) y reunión del ministro con la empresa: aún no ocurren.
+- Gráficos, alimentos, línea de tiempo y portada: sin cambios.
+
 ## Actualización del 25-12-2026, fin de la tarde
 Se agregaron: escurrimiento del 23-12 al estero (T13), salida del presidente de Enap (La Tercera), respuesta de la DGA sobre
 el Maipo (BioBio) y apoyo de la U. de Chile y la UC (BioBio). Se corrigió quién anunció que la SMA pedirá renovar la

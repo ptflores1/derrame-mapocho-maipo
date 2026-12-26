@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:45:00-03:00",
+ "actualizado": "2026-12-25T21:34:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1023,7 +1023,7 @@
    "fecha": "2026-12-24",
    "hora": null,
    "titulo": "El Gobierno anuncia querella por Ley de Seguridad del Estado",
-   "descripcion": "El ministro de Minería informó la acción penal contra la empresa. Las autoridades señalaron que no hubo nuevos vertimientos en 24 horas y que las bocatomas se abrirán gradualmente.",
+   "descripcion": "El ministro de Minería informó la acción penal contra la empresa. Las autoridades señalaron que no hubo nuevos vertimientos en 24 horas y que las bocatomas se abrirán gradualmente. Según La Tercera, el escrito ya fue ingresado y atribuye el envenenamiento de aguas destinadas al uso público; son acusaciones que deberá resolver la justicia.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [
@@ -1041,6 +1041,11 @@
      "medio": "BioBioChile",
      "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado",
      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/gobierno-anuncia-querella-contra-anglo-american-por-ley-de-seguridad-del-estado.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Gobierno ingresa querella por LSE contra Anglo American y acusa a la minera de envenenar las aguas del río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-ingresa-querella-por-lse-contra-anglo-american-y-acusa-a-la-minera-de-envenenar-las-aguas-del-rio-mapocho/"
     }
    ]
   },
@@ -1162,6 +1167,43 @@
      "medio": "BioBioChile",
      "titulo": "DGA por mediciones en río Maipo: están dentro de rango histórico y no prueban relación con Los Bronces",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/25/dga-por-mediciones-en-rio-maipo-estan-dentro-de-rango-historico-y-no-prueban-relacion-con-los-bronces.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-reporte-mapocho",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "El Gobierno abre el sitio «Reporte Mapocho»",
+   "descripcion": "Reúne el estado diario del suministro de agua, las descargas, el río y las bocatomas de riego, los resultados de laboratorio de la DGA, el informe de agua potable de Salud, documentos de la SMA y recomendaciones. Está en gob.cl/reportemapocho.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "24 Horas",
+     "titulo": "Emergencia en Los Bronces: Gobierno habilita \"Reporte Mapocho\", plataforma con información en tiempo real del río",
+     "url": "https://www.24horas.cl/actualidad/nacional/reporte-mapocho-plataforma-tiempo-real-"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-ministro-cita-obras",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "El ministro de Minería informa 8 de 17 obras terminadas y cita a la empresa",
+   "descripcion": "Daniel Mas citó para el 26 a la jefa de Anglo American en Chile y su equipo. Según el ministro, los vertimientos hacia el tranque Pérez Caldera están interrumpidos desde el 22, y las condiciones para resistir deshielos mayores son mejores, aunque falta probarlo.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "\"La culpa la tiene Anglo American\": Mas cita a CEO local de minera por contaminación del río Mapocho",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/la-culpa-la-tiene-anglo-american-mas-cita-a-ceo-local-de-minera-por-contaminacion-del-rio-mapocho.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministro Mas anuncia reunión con CEO local de Anglo American y detalla avances en obras de contención",
+     "url": "https://www.latercera.com/nacional/noticia/ministro-mas-anuncia-reunion-con-ceo-local-de-anglo-american-y-detalla-avances-en-obras-de-contencion/"
     }
    ]
   },
