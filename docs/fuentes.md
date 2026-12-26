@@ -121,3 +121,16 @@ Conviene que la fase 4, o una persona, abra los enlaces y confirme cifras, fecha
 
 ## Lenguaje
 Son soluciones ácidas de proceso (PLS) y aguas neutralizadas con metales, no "relaves".
+
+## Actualización del 26-12-2026 (01:40 de Chile)
+Agregado: la orden de reabrir todas las bocatomas de riego del Mapocho (noche del 25-12), que se mantiene la restricción a
+las lechugas, y su reflejo en alimentos, gráficos y portada. Abiertas: Cooperativa, BioBioChile, La Tercera y 24 Horas.
+
+Pendiente de revisión:
+- Resultado de lechugas que el Minsal esperaba para la noche del 25 o la mañana del 26: no se encontró.
+- Hora exacta de la reapertura y si todos los canales ya tienen agua: no se informó.
+- Si sigue vigente la suspensión de riego de hortalizas a ras de suelo informada por Salud el 22-12: las notas no lo dicen.
+- Zona de catástrofe (apoyo del alcalde de Providencia) y fondo de compensación (bancada UDI): propuestas, no publicadas.
+- Respuesta de la Seremi de Salud de Valparaíso sobre el agua de riego del Maipo: muestras pendientes.
+
+No se pudo abrir: gob.cl/reportemapocho (HTTP 403).

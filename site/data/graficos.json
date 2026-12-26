@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "metales": {
   "norma": "NCh 1333/1987, requisitos para aguas de riego",
   "ph_minimo": 5.5,
@@ -314,8 +314,9 @@
    "nombre": "Río Mapocho aguas abajo",
    "lugar": "Padre Hurtado, Peñaflor, Talagante; canales hacia Curacaví y María Pinto",
    "afectado": true,
-   "texto": "Se cerraron 19 bocatomas de riego y Talagante clausuró campings. El 24 de diciembre comenzó la reapertura gradual, con el canal Mallarauco.",
+   "texto": "Se cerraron 19 bocatomas de riego y Talagante clausuró campings. El 24 de diciembre se autorizó el canal Mallarauco y el 25 el Gobierno ordenó reabrir todas.",
    "fuentes": [
+    {"medio": "Cooperativa", "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego", "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html"},
     {
      "medio": "La Tercera",
      "titulo": "Alcaldes de la RM advierten impacto ambiental y económico",

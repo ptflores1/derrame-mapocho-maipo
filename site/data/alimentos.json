@@ -1,16 +1,26 @@
 {
- "revisado": "2026-12-25T13:45:00-03:00",
+ "revisado": "2026-12-26T01:40:00-03:00",
  "general": [
   {
    "quien": "Ministerio de Salud",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "zona": "Bocatomas de riego del Mapocho",
-   "texto": "Autorizó reabrir la del canal Mallarauco, tras cuatro días bajo la norma. Las otras 18 de 19 siguen cerradas.",
+   "texto": "Informó que el agua medida en las bocatomas es segura para el riego e instruyó abrirlas todas (eran 19 las cerradas desde el 19 de diciembre; la de Mallarauco se autorizó el 24). Sigue sin permitirse vender lechugas regadas por surcos o canales con agua del Mapocho. El Gobierno advirtió que la apertura se revisaría ante nuevos derrames.",
    "fuentes": [
     {
-     "medio": "Minsal",
-     "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
-     "url": "https://www.minsal.cl/minsal-prohibe-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-como-medida-preventiva-y-autoriza-la-apertura-de-la-bocatoma-mallarauco/"
+     "medio": "Cooperativa",
+     "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/tenemos-la-certeza-de-que-esta-agua-es-segura-para-el-riego-gobierno-anuncia-apertura-de-19-bocatomas-del-rio-mapocho/"
     }
    ]
   },
@@ -74,6 +84,24 @@
    "nombre": "Lechugas regadas por surcos con agua del Mapocho",
    "resumen": "El Ministerio de Salud pidió a los agricultores no venderlas. Es una medida preventiva.",
    "dichos": [
+    {
+     "quien": "Ministerio de Salud (ministra May Chomali)",
+     "fecha": "2026-12-25",
+     "zona": "Cuenca del Mapocho",
+     "texto": "Al reabrir las bocatomas, mantuvo por el momento la restricción de venta. La decisión sobre ella dependía de resultados de laboratorio aún pendientes.",
+     "fuentes": [
+      {
+       "medio": "BioBioChile",
+       "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
+       "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
+      },
+      {
+       "medio": "La Tercera",
+       "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
+       "url": "https://www.latercera.com/nacional/noticia/tenemos-la-certeza-de-que-esta-agua-es-segura-para-el-riego-gobierno-anuncia-apertura-de-19-bocatomas-del-rio-mapocho/"
+      }
+     ]
+    },
     {
      "quien": "Gobierno (Ministerio de Agricultura)",
      "fecha": "2026-12-25",

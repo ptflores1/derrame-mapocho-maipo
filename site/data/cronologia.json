@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T21:34:00-03:00",
+ "actualizado": "2026-12-26T01:40:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1262,6 +1262,32 @@
      "medio": "Cooperativa",
      "titulo": "Mas: No se va a abrir Los Bronces mientras no se cumpla con lo que hemos impuesto",
      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/mas-no-se-va-a-abrir-los-bronces-mientras-no-se-cumpla-con-lo-que-hemos/2026-12-25/113942.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-bocatomas-reabiertas",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "El Gobierno ordena reabrir todas las bocatomas de riego del Mapocho",
+   "descripcion": "Por la noche, la ministra de Salud, May Chomali, dijo que el agua que se mide en las bocatomas es segura para el riego y que se instruyó abrirlas; eran 19 las cerradas desde el 19 de diciembre. Se sigue prohibiendo vender lechugas regadas por surcos o canales con agua del Mapocho, a la espera de más resultados. El ministro de Minería advirtió que la medida se revisaría si hubiera nuevos derrames.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno anuncia reapertura de bocatomas tras crisis del Mapocho, pero mantiene restricción a lechugas",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/mas-y-responsabilidad-de-anglo-american-vamos-a-exigirle-reparacion-hasta-las-ultimas-consecuencias.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/tenemos-la-certeza-de-que-esta-agua-es-segura-para-el-riego-gobierno-anuncia-apertura-de-19-bocatomas-del-rio-mapocho/"
     }
    ]
   }
