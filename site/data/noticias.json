@@ -1,6 +1,88 @@
 {
  "noticias": [
   {
+   "id": "bc0efad58e8725ea",
+   "titulo": "Gobierno presenta querella contra Anglo American por Los Bronces",
+   "medio": "Diario El Centro",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNm1BQjhaSlY2YXdfVjhJVEdwYXE5QkY0TVpFNGNCV1NJWmVNeWJKbUlDaHU4VlNWdF92MkFYeTJTbU9iVkVoUnJtR3RvMlcyNWgtdUg3eHkyNTFjZkFhclF2TEhrVTh0WW40SFlKaDgzQzVBWWs1eU9CVFhTVGRjekZWQjdpdHJoZnRXVGpaS1ZuT1MyVjJNZmhvN25nVlpMRjNZYTJTeXBFZw",
+   "publicado": "2026-12-26T04:14:12Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "491529bb483e08d6",
+   "titulo": "Los Bronces: una emergencia ambiental que no termina en el río",
+   "medio": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ0MtOWdHOVI1QzBmcjVlWW9mR21ycHJCWndZeDh5cTUtNkZGRWlRUXljVUw4WVcyeHdhY2Vtazc2T0VSRjhFUlhmaURTREhvT2NGdnBCdktoYjBOemlVRXEwbGc0bHJEWUhWZUFMOWhoeHoxRHRsc2hsYlhHWG4zRHJJTmdaVnd5V0t1elZRdjlQaU9LdW15ZVBtMDlTWlJIZEVMRXhmM0ZOSGZPNDlhelhsNUlhY0hraEgwNEVaYkU1djYt",
+   "publicado": "2026-12-26T04:06:50Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "8e4043e3f68565b1",
+   "titulo": "Contaminación del Mapocho: alertan por metales pesados y resistencia bacteriana a antibióticos",
+   "medio": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd3VUVGVMWl81THNqWjRoZndMQ2dGVzNKRmFHZWxFOFhrMWpPMWdpY1RxRlhXOWJSWTNXeEhSSFI1elo0bW52M1huS1NmSkFYUEo5Uk4zVFZGaFQ1X2FqdlJKb3BfMG9JSzJ5OHc5WXRDWUFZVDhGNVp6bFJKNGVwVjR6bjJfOEhEQ0ZPNl9uQ1RBcmdaR3V2ZWJHWXJ3XzJGWG9Pa2VRRnRmdFo3bWRGMTZMODdNOWxqVE0tempBUEFkM2E1aG1RYktmOEdYLWJMWGRucjRLNWd0eEZJWVZVRHJHQkhCTEZ5enJrLTBBaw",
+   "publicado": "2026-12-26T04:02:15Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "fd1d340e8dd7b2bb",
+   "titulo": "Chile orders provisional closure of Los Bronces after river pollution",
+   "medio": "www.dukagjini.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2ZEREdaVWFaQ1BtTGt0c0Vwb015QVJQTUFCSjRJZlpVazZqMG9LTWJoRlBHTGp0Rm5EbXR5S0RaTDRwdzlnbkF0elFVdnRvbWxaZ05YcUx1b0luc3JKYUlQekl2cklhSWUxZE55VmFyUFE0UTFQd0pEaW1rY3c1U0dnaF9EYUdSaE9JM1JkTno3NDFMZmc",
+   "publicado": "2026-12-26T03:34:11Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "5e865fb06b6cabdb",
+   "titulo": "Mundaca rebate a ministro Mas por contaminación del río Maipo y acusa \"impericia\" del Gobierno",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOd0N2T0pVSFZkRjR1QmFTdm8yRkRnb0FqWV96eWo2WUxlX1ZQa1Q4cFBPWUprOVRKWXowUHlnQzNqZU5PU2tVdWN5Yk52aHVVX3JnQUdhVW9nV1lOZ0E2cWFFN2hrQ1BFdkpnUWk2LXZGRVdhMVFwcUp0alEyZXZncHlWM2FmMjdmU1RqQ09BNmJTM0ZzSExNeTdpZks2bWozZEdzbVJCYUM5MjhRVFlKQ2paYkJ2cjVTSG9sV1F5dzdqakZwSkxtcEVRdmFlZ0dJWld4eGxrY2Z2eFNOLV9tdWFFY1dnX3R2WXdFTk9GSC1lUW50eGdkc0V5MUpod0llcEpvU0pn",
+   "publicado": "2026-12-26T02:53:06Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "99a557694f859dd1",
+   "titulo": "Chile se querella contra minera Anglo American por derrame tóxico en dos ríos",
+   "medio": "El Economista",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaEVCM0czRWlEcmV5NVZnOWpoRE5ldzRKQkNIa1RRQXJXNTM0MWFIczU4Zi1yaTZqREhrZGtvWXRmd1JqcGtjTk1UVkpWY1Z4YVRZWkVoLUgxMlA5N1E2bGhSeUdtbXZqaUVBQ0NHU0VDd1ZJWVNsSDd0RWxuVnZjZk40eTFJTTlGTDB2RGNhLUx0TGQ3YTF1NFlMeFp3MHUyV19rT0NqWEFmdzZjZHdNVENBSUNrVm0xYnN0QnVCeUJoREhFTmpKc9IBzgFBVV95cUxOYVJMWVR6UG5PQV9Ock5FVXVUS3NYN21uZGpqb2kxLU1SMzlvMDJhZ1dNZXJHQWljS3gwV0dnd2RxanVnQk1rUVU5MDRQMTNCbWJYaDNfaTZ6Z013aVNkN1ZRSDdfU1duczVWUy1jRjlZZmpiX0U0dk9RandzNFdPbjVQVHJaRTVYQ2R2S1FoYWtyeU5kSHRuX2F4Y1dzZ0tGcE91MF9feUVlYlI3WGV5emVTTF9pbFZvRW5ScUJFaGc0OTF2cDlyY0FQNl9sQQ",
+   "publicado": "2026-12-26T02:45:48Z",
+   "sitio": "www.eleconomista.com.mx",
+   "categorias": [
+    "legales",
+    "internacionales"
+   ]
+  },
+  {
+   "id": "5ed51c51035f2392",
+   "titulo": "La contaminación del río Mapocho enciende la indignación en Chile",
+   "medio": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEJMeEtKTHBEeWdvQ0pXMk5UTVVKbUVnX1BXX25nakVKU2NlWUJXbHRMUFNJd3diZmpiUVU0eUh4T3M1ZFh0UFZGUDh2TUM2LUZoNWNrY0dSRy05Sm5IZnJLajVXcHIzMnp4U3BXS3RleHdBNk5IcFlRUU1nVnExSVpEUXo4dVNUVjFhTkNVbUZRMUJSVUpUN24zc0RDMUlnb3VaTjB5bk1xUdIBvgFBVV95cUxQdEFkc1FxOXdPQ1dKZGVqb0ZucVlJVXpjcXJVemZxakVodFBNcnVXazRXTVV4QXRNZXl5bDRfdHA4WHNQT1E3NnQ3N2MyV3hiM3BNcnFXbVgwc1FtbGJVZXg2aEFQZmFaT0xwVlNCT1hLeTg2b3UwTlc3V2FEQk9WM1RKcW5YalJ0SzNoSl9zNVV2bTVLanhrSTBxa1VGcUtGZmlBanBKdWJ3Y21TR3lBYnFKSk5HR0p3RVN5c1Z3",
+   "publicado": "2026-12-26T02:30:00Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "2e78ed1f62dbef6d",
+   "titulo": "Constituyen comisión investigadora por contaminación de minera Los Bronces",
+   "medio": "Diario El Heraldo · Linares Chile",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnJ3RnlOTW9Iei1XNXEzZmJnZ3hYZWZjLWRaWGhNaTVMRlRHUDZqeHpzOFoxTHhQSllOTmVmYnJMdnkzbnAwdExVRFdQdVEwOEJuclJnalVxV0h6LXZycnNiUjlfX3ZLZ3lNbjY0WEVic2UxeDFhc25RMkk4NjJ4WVRteEhlN1UyNTNsRlBoeFpIMzltX25KTEQxZ0JQZDNsdUUtTEpnWHFfX3dYMjRvbm9nNA",
+   "publicado": "2026-12-26T02:29:42Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
    "id": "26e1d0706abd25c0",
    "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego",
    "medio": "Cooperativa.cl",
@@ -37,6 +119,16 @@
    "medio": "Teletrece",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWRIdXBWNUVXZllWQXZCMnpKS3dmMUJ5SHdJUDloRXkxVWJZR1h1ZVNETUNhMElpQS1DNFFPbUNZVGd3VGdzR2hNblZwanJYaF9zekYtLXd6elhKbnRYMEdUc1U0QklJVWVqTC1BLXE3cGFmdTJkZUtNS1U2c2FBdUVuX1hzaVpWd1pUU2ltOTA3TDU3LWFWaUpHelk0YkJTYXZOZ3RZSER4aHJXeXFIY0JQWldhOTVleDV0dUpOdlRXQU1w",
    "publicado": "2026-12-26T00:41:16Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "59ecde091013183c",
+   "titulo": "SAG llamó a reportar fauna silvestre afectada por contaminación en el río Mapocho",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sag-llamo-a-reportar-fauna-silvestre-afectada-por-contaminacion-en-el/2026-12-25/213303.html",
+   "publicado": "2026-12-26T00:33:03Z",
    "categorias": [
     "otras"
    ]
@@ -1164,6 +1256,16 @@
    "publicado": "2026-12-25T12:55:50Z",
    "categorias": [
     "alimentacion"
+   ]
+  },
+  {
+   "id": "f515ea00beac47aa",
+   "titulo": "¡Que paguen Anglo American y los responsables! Ni la contaminación ni la represión frenan nuestra rabia",
+   "medio": "laizquierdadiario.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYV9qNmFUQ3JKbW5DTlJFMjU2QUhPQXNYRUQ0TW1kZVFRTmNBVnd4Vlhwbm1mdmNWdnNXZC14TVFDVnNmWFlfZjdxV3VCV1ZkSnIxY1Y5YnZmSFFFQTBKNnZiMzJvYWo1d2tYamNQRmVvcFpjb3N3cTU4dFhwaE13U2Z3czVtQlU5WnMwbFg5TnhHRlEzYV8xMS16dFVkdDNVVXpxdmJaRHN2aWo2YzNPclBCeEd2aHFYN2VRckRETDVrSV9BbVc40gHPAUFVX3lxTE9uVG9Ua3lGb0ZNTDhqeWRCRjBRd044NFBpRDBQX2Rac3lmdmVnQUUtNVRmb2FONE5FT0RIN1VZRWlqS0x2VTdYNFl6TEptRWhzak5yU1RxcjlCU1ZsMURmbGVFbTJFMjFxRFZBWUZveC1aUVNaTmdsdnhuQXE2dC1IMTZNcFNnT2R2WU1qamVlRzV0UjBfdE9KZ1B2UHMxY2lyVFVqRzMxUGxVUHM4R2lsOWMxOVdUc3pVSjc2TlFSeFZuejIwaVhtUVlfNXkwOA",
+   "publicado": "2026-12-25T12:55:17Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
