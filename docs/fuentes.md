@@ -1,5 +1,13 @@
 # Notas de verificación
 
+## Actualización del 26-12-2026 (05:45 de Chile)
+Agregado a la cronología: comisión investigadora de la Cámara (CNN Chile y BioBio, abiertas; la fecha 23-12 sale de "este
+miércoles" y de un resumen de búsqueda) y llamado del SAG a reportar fauna afectada (Cooperativa, abierta).
+Pendiente de revisión:
+- Reunión del ministro Mas con la empresa y solicitud de la SMA para renovar la paralización (previstas para el 26): aún no ocurrían.
+- La comisión investigadora no está en la línea de tiempo (`hitos.json`).
+- Alimentos, gráficos, línea de tiempo y portada: sin cambios. No se encontraron resultados nuevos de lechugas.
+
 ## Actualización del 25-12-2026, noche
 Se agregaron: sitio oficial Reporte Mapocho (24 Horas; gob.cl/reportemapocho no se abrió), avance de 8 de 17 obras y citación
 del ministro Mas a la empresa (BioBio, La Tercera), y el ingreso de la querella por Seguridad del Estado (La Tercera).
