@@ -1,6 +1,47 @@
 {
  "noticias": [
   {
+   "id": "26e1d0706abd25c0",
+   "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html",
+   "publicado": "2026-12-26T01:58:59Z",
+   "categorias": [
+    "salud",
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "d791285701668cdd",
+   "titulo": "Autoridades realizan Vocería de Emergencia por situación en Los Bronces",
+   "medio": "Diario Estrategia",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXVva2c5dGkxNFZhcmJNcFA3TUpIakw5SUxBOHlRODdqeUZlUHdORGxxNTNVQ1VYTnRuLWlfbWVlVjNvSF9aQXU5R2lialUxUmcwUnRfUjBkWF8xdnVZNk1qS1N1VUQtQ0JZQXlXY1ZOSUNHU2xpOHlwMzJGdGNLWWE4Z2JVQXVoVHc0TGhSakdnMGlSTEZxdDlDZ29jTDhSUEZYTHZicjFKSGE5X1E",
+   "publicado": "2026-12-26T01:33:43Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2bbe6f9e84a2604e",
+   "titulo": "Gobierno ordena abrir todas las bocatomas tras crisis de Los Bronces: “El agua es absolutamente segura para el riego”",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTEJxRTg1MllMbTdTSzhvUU9KX1dZcUlUMElBYmFLTHJWQmpnb2FvOWtQZzFBa2ZaV2ZqcjVUU2VabXJfaVBuUHBsQjJtTEprbFdWVVVJM3FjbTZrd0NkSEpNUkhaVEhOT2dpLVJHdkxqTlZfSFl1ZjNUREZrbU1qa3RZWFlLVS1sNk5fbFF5dGtEejFLYlNjX3M5ZkZra2Y0NHF5WlhDSEJYbVJlUksyeVNBYzVyS0k1c2hYcjdCOVpvdktqd1pUdzNnTkl0VkZYckFVOUJHS0djdy1iSUE",
+   "publicado": "2026-12-26T01:18:55Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "eb327db8b421f0dd",
+   "titulo": "Gobierno defiende gestión tras emergencia en Los Bronces",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWRIdXBWNUVXZllWQXZCMnpKS3dmMUJ5SHdJUDloRXkxVWJZR1h1ZVNETUNhMElpQS1DNFFPbUNZVGd3VGdzR2hNblZwanJYaF9zekYtLXd6elhKbnRYMEdUc1U0QklJVWVqTC1BLXE3cGFmdTJkZUtNS1U2c2FBdUVuX1hzaVpWd1pUU2ltOTA3TDU3LWFWaUpHelk0YkJTYXZOZ3RZSER4aHJXeXFIY0JQWldhOTVleDV0dUpOdlRXQU1w",
+   "publicado": "2026-12-26T00:41:16Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "b3a5ed54c60e1cd4",
    "titulo": "Contaminación en el río Mapocho: expertos de la U. de Chile advierten sobre graves consecuencias para los animales",
    "medio": "MargaMargaTV",
@@ -11,6 +52,16 @@
    ]
   },
   {
+   "id": "2b61152ec94cc6ef",
+   "titulo": "Emergencia en Los Bronces: Gobierno confirma apertura de las bocatomas del río Mapocho",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamZSQWprX0VQVm4tOXFxRUhmSExYcmNZY0ZRSmNCS01FdHA3S1AySFBVelNnLWJBelNqT1FBaUExaVJET2VkenBWMlV3WlNjVkpuNFFtTEQtdDZ2bGI0ZEYwSTY3TFBWWk0wZUZyUVVTNWJYcW5GejZEUG5DLVZmaWNyakNJS1hsbkxNdnlNUWpuWEFQN2FoSldTdTQ3b240dFV5ZU5aY1VKOGNzbnlRaGUtUVJJWFZkX1pLSjZR0gHSAUFVX3lxTE1KcHRpM3h1bVREUVNVVV8zZHFXZmxFT0p1RTBwSTZNMHYzOU5TOGJ6LTdmSnZKakxQSW5uWHp4cE1aUFhXenJvZ0pCNkdCZzB5NUpqN3hId2Y5amdCUUVZeVBtVHMwejFyTmtYaDFPZjhvV0lja2tmRG5uSlB5YVhaa2FfRHhpUEs2dUpyUjhteTdYNTR2QzUzOUpOSzhoQnl3MVBDT0dkYXNhNnZFNkVmSmFwM05oQjRoT2g0UHNGWlJLeDVtNEo3UmZIa2xMcE1tUQ",
+   "publicado": "2026-12-26T00:32:02Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "f8a8d780aa814ca5",
    "titulo": "Los Bronces: Tribunal ordena determinar hasta dónde llegaron los contaminantes fuera del río Mapocho",
    "medio": "Revista Digital Minera REDIMIN",
@@ -18,6 +69,16 @@
    "publicado": "2026-12-26T00:30:39Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "9406d52d7914c901",
+   "titulo": "Los Bronces: mesa técnica anuncia reapertura de bocatomas tras confirmar que el agua es segura para riego",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVlLb01lMDMta2xpSUxvV1hYTGptOFV5QlY1MlBZcXY5Q3NQTkZITWVQaXdURFg5V29odFlUUXE0aFdLSUtmX1ZFOUl5UklIRENCSU8zTk1qWC15TEd4WlE2VlBVR0pSeGVsQi1OVDlQdjBwSFlOdTl4dnMyR0pNb1VhY2VLUHpRNE0yZW5VR0VTdkVjNHU0ZXFMM2pZMDE0a1RiMDNFdDhJdGdJZ1d3Ykp30gG3AUFVX3lxTFBTamtCbW1kalU3cEZnNmhQaG5Lb2QyVER0eC1UNFR6R1B6aDB4WG5jcERQUF95RHNvbV9SRGdsal81cV9KZ3JGdXNKX0l2MzY0Tko5eGRIcFdFdlpNeUpvcW1RVFFPRGZrQmJsZFNTa0EySGxVam5yS2NDNHktS1lmNlF3N2k1NkRYM2VtU3NjRTl0MGhHaXFrNjNxYk1tblJFVmNNVXpVbnh3SE1zQTZkUWRQV0xoQQ",
+   "publicado": "2026-12-26T00:06:00Z",
+   "categorias": [
+    "alimentacion"
    ]
   },
   {
@@ -5617,6 +5678,16 @@
    "publicado": "2026-12-22T12:42:28Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "6a4891f45911851c",
+   "titulo": "Chile: Residents Bang Pots Across Santiago to Protest Mapocho River Pollution",
+   "medio": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaTZ3VzdNYUJCSG96RDJsX19peXVJakZwSGpBSnRYeXJkeWk2ZmdBUzNJV1ZEeWJrelAxMEZaR1NxbnJDS21pNmhjaXRTa0ZZc290ZW5DS3NzZmxrUGFxcE1mNHBOd2dpR3BtU1hCaTlYU3NOZlJZMml0RG5DOFB2OVhWdGF2ZFVEQTJrMHV1TEJ6WXlUUmd2VE0tRUdoV3c1dnVYYTVGN3lDa09GdUZDMFNHRFZoTWVaNmx5a19uVkoyaUdiQkRhVGJONFo",
+   "publicado": "2026-12-22T12:23:10Z",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
