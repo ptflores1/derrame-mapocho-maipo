@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:40:00-03:00",
+ "actualizado": "2026-12-26T13:45:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -555,6 +555,65 @@
    ],
    "medida": "Orden de reabrir las bocatomas de riego del Mapocho",
    "responde": "2026-12-19"
+  },
+  {
+   "id": "j-26",
+   "fecha": "2026-12-26",
+   "carril": "justicia",
+   "titulo": "El gobernador de Valparaíso denuncia por el río Maipo",
+   "descripcion": "Rodrigo Mundaca pide a la Fiscalía investigar una eventual afectación grave al medio ambiente. El origen y alcance no están establecidos.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Mundaca presenta denuncia por presunto delito ambiental en el río Maipo y cuestiona al Gobierno por manejo de la crisis",
+     "url": "https://www.latercera.com/nacional/noticia/mundaca-presenta-denuncia-por-presunto-delito-ambiental-en-el-rio-maipo-y-cuestiona-al-gobierno-por-manejo-de-la-crisis/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Afectación grave al medio ambiente: Mundaca presentó denuncia por contaminación en el río Maipo",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/afectacion-grave-al-medio-ambiente-mundaca-presento-denuncia-por/2026-12-26/123829.html"
+    }
+   ]
+  },
+  {
+   "id": "j-26s",
+   "fecha": "2026-12-26",
+   "carril": "justicia",
+   "titulo": "La SMA pide renovar la paralización",
+   "descripcion": "Solicita hasta 30 días al Segundo Tribunal Ambiental, que aún no resuelve. La medida vigente llega al 28.",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "SMA solicitó renovar paralización de Los Bronces por hasta 30 días",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-solicito-renovar-paralizacion-de-los-bronces-por-hasta-30-dias/2026-12-26/093832.html"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
+     "url": "https://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las"
+    }
+   ],
+   "medida": "Solicitud de la SMA para renovar la paralización",
+   "responde": "2026-12-19"
+  },
+  {
+   "id": "e-26d",
+   "fecha": "2026-12-26",
+   "carril": "estado",
+   "titulo": "Salud levanta la restricción a las lechugas, salvo en un predio",
+   "descripcion": "Se mantiene solo donde se halló una muestra contaminada, a la espera de una contramuestra.",
+   "fuentes": [
+    {
+     "medio": "Minsal",
+     "titulo": "Ministerio de Salud restringe venta de lechugas solo del predio donde se detectó muestra contaminada",
+     "url": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción en un predio",
+     "url": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/"
+    }
+   ]
   }
  ],
  "criticas": [

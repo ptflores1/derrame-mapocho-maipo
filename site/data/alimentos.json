@@ -1,11 +1,29 @@
 {
- "revisado": "2026-12-26T09:40:00-03:00",
+ "revisado": "2026-12-26T13:45:00-03:00",
  "general": [
+  {
+   "quien": "Ministerio de Salud",
+   "fecha": "2026-12-26",
+   "zona": "Lechugas regadas con agua del Mapocho",
+   "texto": "Levantó la restricción de venta, salvo en el predio donde halló una muestra contaminada, a la espera de una contramuestra. Anunció vigilancia conjunta con Agricultura durante varios meses.",
+   "fuentes": [
+    {
+     "medio": "Minsal",
+     "titulo": "Ministerio de Salud restringe venta de lechugas solo del predio donde se detectó muestra contaminada",
+     "url": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción en un predio",
+     "url": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/"
+    }
+   ]
+  },
   {
    "quien": "Ministerio de Salud",
    "fecha": "2026-12-25",
    "zona": "Bocatomas de riego del Mapocho",
-   "texto": "Informó que el agua medida en las bocatomas es segura para el riego e instruyó abrirlas todas (eran 19 las cerradas desde el 19 de diciembre; la de Mallarauco se autorizó el 24). Sigue sin permitirse vender lechugas regadas por surcos o canales con agua del Mapocho. El Gobierno advirtió que la apertura se revisaría ante nuevos derrames.",
+   "texto": "Informó que el agua medida en las bocatomas es segura para el riego e instruyó abrirlas todas (eran 19 las cerradas desde el 19 de diciembre; la de Mallarauco se autorizó el 24). En ese momento mantuvo la prohibición de vender lechugas regadas por surcos o canales con agua del Mapocho. El Gobierno advirtió que la apertura se revisaría ante nuevos derrames.",
    "fuentes": [
     {
      "medio": "Cooperativa",
@@ -80,10 +98,28 @@
  "productos": [
   {
    "id": "lechugas-surco",
-   "grupo": "no",
+   "grupo": "reparos",
    "nombre": "Lechugas regadas por surcos con agua del Mapocho",
-   "resumen": "El Ministerio de Salud pidió a los agricultores no venderlas. Es una medida preventiva.",
+   "resumen": "El 26 de diciembre Salud levantó la restricción de venta, salvo en el predio donde halló una muestra contaminada. El Colegio Médico había advertido que faltan datos sobre hortalizas.",
    "dichos": [
+    {
+     "quien": "Ministerio de Salud (ministra May Chomali)",
+     "fecha": "2026-12-26",
+     "zona": "Cuenca del Mapocho",
+     "texto": "Suspendió la restricción de venta aplicando el principio preventivo y la mantuvo solo para el predio de la muestra contaminada. Citó la estimación de Achipia: riesgo inferior al 1% de efectos adversos, incluso con alta exposición.",
+     "fuentes": [
+      {
+       "medio": "Minsal",
+       "titulo": "Ministerio de Salud restringe venta de lechugas solo del predio donde se detectó muestra contaminada",
+       "url": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/"
+      },
+      {
+       "medio": "La Tercera",
+       "titulo": "Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción en un predio",
+       "url": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/"
+      }
+     ]
+    },
     {
      "quien": "Ministerio de Salud (ministra May Chomali)",
      "fecha": "2026-12-25",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:40:00-03:00",
+ "actualizado": "2026-12-26T13:45:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1357,6 +1357,101 @@
      "medio": "La Tercera",
      "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
      "url": "https://www.latercera.com/nacional/noticia/tenemos-la-certeza-de-que-esta-agua-es-segura-para-el-riego-gobierno-anuncia-apertura-de-19-bocatomas-del-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-tranque-perez-caldera",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "Anglo American afirma que el tranque Pérez Caldera es estable",
+   "descripcion": "La empresa informó que el tranque, donde se acumula líquido, mantiene su estabilidad física y cumple los criterios de seguridad, según evaluaciones de la consultora Arcadis. Dijo que retirará el líquido a la brevedad, sin precisar fecha.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American asegura que tranque Pérez Caldera de Los Bronces mantiene su estabilidad pese a acumulación de líquido",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-asegura-que-tranque-perez-caldera-de-los-bronces-mantiene-su-estabilidad-pese-a-acumulacion-de-liquido/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-denuncia-maipo",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "El gobernador de Valparaíso denuncia ante la Fiscalía por el río Maipo",
+   "descripcion": "Rodrigo Mundaca pidió investigar una eventual afectación grave al medio ambiente, a partir del informe preliminar sobre metales en el Maipo, y cuestionó la reapertura de las bocatomas. El Gobierno sostiene que las mediciones están en rangos históricos de la cuenca.",
+   "tipo": "justicia",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Mundaca presenta denuncia por presunto delito ambiental en el río Maipo y cuestiona al Gobierno por manejo de la crisis",
+     "url": "https://www.latercera.com/nacional/noticia/mundaca-presenta-denuncia-por-presunto-delito-ambiental-en-el-rio-maipo-y-cuestiona-al-gobierno-por-manejo-de-la-crisis/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Afectación grave al medio ambiente: Mundaca presentó denuncia por contaminación en el río Maipo",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/afectacion-grave-al-medio-ambiente-mundaca-presento-denuncia-por/2026-12-26/123829.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-manganeso-san-enrique",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "El Gobierno informa 0,601 mg/L de manganeso en San Enrique",
+   "descripcion": "El ministro de Minería dio esa cifra para la bocatoma San Enrique, frente a 0,693 el día anterior. Sigue sobre el límite de riego de 0,2 mg/L. Dijo que no hay reportes de nuevas descargas y que quedan pequeñas filtraciones en las piscinas de contención.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Contaminación del Mapocho: gobierno destaca baja de manganeso, libera venta de lechugas y condiciona operación de Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/contaminacion-del-mapocho-gobierno-destaca-baja-de-manganeso-libera-venta-de-lechugas-y-condiciona-operacion-de-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-sma-pide-renovar",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "La SMA pide renovar la paralización por hasta 30 días",
+   "descripcion": "La solicitud se presentó ante el Segundo Tribunal Ambiental porque, según el superintendente, la empresa no ha dado las garantías suficientes. La medida vigente se extiende hasta el lunes 28 y el tribunal aún no resuelve.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "SMA solicitó renovar paralización de Los Bronces por hasta 30 días",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-solicito-renovar-paralizacion-de-los-bronces-por-hasta-30-dias/2026-12-26/093832.html"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "SMA pide extender paralización de Los Bronces mientras Gobierno reabre las 19 bocatomas del río Mapocho",
+     "url": "https://www.df.cl/empresas/mineria/sma-pide-extender-paralizacion-de-los-bronces-mientras-gobierno-reabre-las"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-lechugas-levantan",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "Salud levanta la restricción a las lechugas, salvo en un predio",
+   "descripcion": "La venta de lechugas regadas por surcos con agua del Mapocho solo sigue restringida en el predio donde se halló una muestra contaminada, a la espera de una contramuestra. Salud y Agricultura mantendrán vigilancia durante varios meses.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Minsal",
+     "titulo": "Ministerio de Salud restringe venta de lechugas solo del predio donde se detectó muestra contaminada",
+     "url": "https://www.minsal.cl/ministerio-de-salud-restringe-venta-de-lechugas-solo-del-predio-donde-se-detecto-muestra-contaminada/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción en un predio",
+     "url": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/"
     }
    ]
   }

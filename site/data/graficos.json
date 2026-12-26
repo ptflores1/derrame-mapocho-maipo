@@ -259,6 +259,18 @@
    "texto": "Es unas 3,5 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El Gobierno dijo que es 98% menos que el máximo del 19 de diciembre.",
    "url": "https://www.chilevision.cl/noticias/nacional/gobierno-entrega-nuevo-balance-por-emergencia-en-el-rio-mapocho-tras-derrames-en-los-bronces",
    "medio": "Chilevisión"
+  },
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.601,
+   "unidad": "mg/L",
+   "fecha": "2026-12-26",
+   "fecha_es": "medida",
+   "punto": "Río Mapocho, captación de San Enrique",
+   "quien": "Gobierno",
+   "texto": "Es unas 3 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,693.",
+   "url": "https://www.latercera.com/nacional/noticia/contaminacion-del-mapocho-gobierno-destaca-baja-de-manganeso-libera-venta-de-lechugas-y-condiciona-operacion-de-los-bronces/",
+   "medio": "La Tercera"
   }
  ],
  "reporte_oficial": {
@@ -316,7 +328,11 @@
    "afectado": true,
    "texto": "Se cerraron 19 bocatomas de riego y Talagante clausuró campings. El 24 de diciembre se autorizó el canal Mallarauco y el 25 el Gobierno ordenó reabrir todas.",
    "fuentes": [
-    {"medio": "Cooperativa", "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego", "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html"},
+    {
+     "medio": "Cooperativa",
+     "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html"
+    },
     {
      "medio": "La Tercera",
      "titulo": "Alcaldes de la RM advierten impacto ambiental y económico",
@@ -338,12 +354,12 @@
    "nombre": "Río Maipo",
    "lugar": "Recibe al Mapocho y sigue hacia la Región de Valparaíso",
    "afectado": false,
-   "texto": "Al 21 de diciembre, las mediciones de manganeso se mantenían en rangos normales, según Esval y las autoridades regionales. Expertos advertían que los metales podrían acumularse.",
+   "texto": "Análisis preliminares de muestras del 20 de diciembre hallaron manganeso y cobre sobre la norma de riego. El Gobierno sostiene que están en rangos históricos de la cuenca, y el origen no está establecido.",
    "fuentes": [
     {
-     "medio": "BioBioChile",
-     "titulo": "Preocupación en Valparaíso por vertimientos en Los Bronces",
-     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/21/preocupacion-en-valparaiso-por-vertimientos-en-los-bronces-alertan-posible-dano-a-ecosistemas-marinos.shtml"
+     "medio": "La Tercera",
+     "titulo": "Mundaca presenta denuncia por presunto delito ambiental en el río Maipo y cuestiona al Gobierno por manejo de la crisis",
+     "url": "https://www.latercera.com/nacional/noticia/mundaca-presenta-denuncia-por-presunto-delito-ambiental-en-el-rio-maipo-y-cuestiona-al-gobierno-por-manejo-de-la-crisis/"
     }
    ]
   },

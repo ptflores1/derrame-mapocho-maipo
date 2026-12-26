@@ -161,3 +161,24 @@ Pendiente de revisión:
 
 No se pudo abrir: gob.cl/reportemapocho (HTTP 403), la réplica de Mundaca en BioBioChile (HTTP 404), y duplos.cl,
 www.greenpeace.org y www.tvn.cl (fuera de la red permitida de la sesión).
+
+## Actualización del 26-12-2026 (13:45 de Chile)
+Agregado: levantamiento de la restricción a las lechugas salvo un predio (Minsal), solicitud de la SMA para renovar la
+paralización, manganeso de 0,601 mg/L en San Enrique, denuncia del gobernador de Valparaíso por el Maipo y declaración de
+Anglo American sobre el tranque Pérez Caldera. Actualizados alimentos, línea de tiempo, gráficos (incluido el texto del
+tramo Maipo) y portada. Las notas usadas se abrieron.
+
+Pendiente de revisión:
+- Vencimiento de la paralización: Cooperativa y Diario Financiero dicen lunes 28 (se publicó); una nota de La Tercera dice
+  sábado 26.
+- Ocupación del tranque Pérez Caldera: DF informa 87%; la empresa, 620 mil m³ (64% de 980 mil); La Tercera, en otra nota,
+  97% que bajó a 67%. No se publicaron porcentajes.
+- Efecto del levantamiento sobre las 18 hectáreas de lechugas que debían eliminarse, y si sigue la suspensión de riego de
+  hortalizas a ras de suelo del 22-12: las notas no lo dicen.
+- Texto de la querella de Las Condes, Vitacura y Lo Barnechea (La Tercera, 26-12): contiene acusaciones contra ejecutivos
+  y no fija con claridad la fecha de ingreso ("este miércoles"); no se agregó.
+- Reunión del 26-12 del ministro Mas con Anglo American en Chile (compensaciones): sin resultado publicado.
+- Resolución del Tribunal Ambiental sobre la renovación: pendiente.
+
+No se pudo abrir: notas de BioBioChile (lechugas) y T13 (SMA), ambas HTTP 404; radio.uchile.cl (fuera de la red
+permitida de la sesión).
