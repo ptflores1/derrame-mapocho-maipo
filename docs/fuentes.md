@@ -1,5 +1,17 @@
 # Notas de verificación
 
+## Actualización del 26-12-2026 (17:40 de Chile)
+Agregado a la cronología: visita del ministro Mas a la mina, primeras pruebas de succión en el tranque Pérez Caldera y
+advertencia de que no se pueden descartar nuevas descargas (Meganoticias, abierta). Sin cambios en alimentos, línea de
+tiempo, gráficos ni portada.
+
+Pendiente de revisión:
+- Reunión de Mas con la jefa local de Anglo American, anunciada para las 17:00 del 26-12: sin resultado al corte.
+- La cifra de 30 horas de holgura de la planta de cátodos y el vertimiento menor desde piscinas: una sola fuente
+  (dichos del ministro).
+
+No se pudo abrir: www.elmostrador.cl (fuera de la red permitida de la sesión).
+
 ## Actualización del 26-12-2026 (05:45 de Chile)
 Agregado a la cronología: comisión investigadora de la Cámara (CNN Chile y BioBio, abiertas; la fecha 23-12 sale de "este
 miércoles" y de un resumen de búsqueda) y llamado del SAG a reportar fauna afectada (Cooperativa, abierta).

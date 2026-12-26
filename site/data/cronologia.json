@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:45:00-03:00",
+ "actualizado": "2026-12-26T17:40:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1373,6 +1373,22 @@
      "medio": "La Tercera",
      "titulo": "Anglo American asegura que tranque Pérez Caldera de Los Bronces mantiene su estabilidad pese a acumulación de líquido",
      "url": "https://www.latercera.com/nacional/noticia/anglo-american-asegura-que-tranque-perez-caldera-de-los-bronces-mantiene-su-estabilidad-pese-a-acumulacion-de-liquido/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-pruebas-tranque",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "El ministro de Minería no descarta nuevas descargas",
+   "descripcion": "Tras visitar la mina, Daniel Mas informó las primeras pruebas de succión en el tranque Pérez Caldera y dijo que la planta de cátodos pasó de 10 a 30 horas de holgura ante fallas, lo que consideró insuficiente. Advirtió que, con volúmenes muy grandes de deshielo, el riesgo de nuevas descargas persiste.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Meganoticias",
+     "titulo": "Ministro de Minería y avances en trabajos de emergencia en Los Bronces: \"No podemos cerrar la probabilidad de nuevas descargas\"",
+     "url": "https://www.meganoticias.cl/nacional/539528-ministro-mineria-daniel-mas-no-podemos-cerrar-la-probabilidad-de-nuevas-descargas-los-bronces-rio-mapocho-26-12-2026.html"
     }
    ]
   },
