@@ -1,6 +1,16 @@
 {
  "noticias": [
   {
+   "id": "e4d6bdb4ed5ccbec",
+   "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/26/expresidente-boric-propone-a-kast-paquete-de-medidas-frente-a-la-crisis-ambiental-del-rio-mapocho/",
+   "publicado": "2026-12-26T20:42:29Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "ebc1b802a99f0ebc",
    "titulo": "El abogado del municipio de Santiago que defendió a Anglo American y ahora lidera querella: niega conflicto de interés",
    "medio": "El Dínamo",
