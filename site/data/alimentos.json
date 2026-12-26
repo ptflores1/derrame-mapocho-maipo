@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-26T01:40:00-03:00",
+ "revisado": "2026-12-26T09:40:00-03:00",
  "general": [
   {
    "quien": "Ministerio de Salud",
@@ -485,6 +485,19 @@
        "medio": "Meganoticias",
        "titulo": "Recomendaciones del Gobierno de Santiago para la población, los animales y la agricultura",
        "url": "https://www.meganoticias.cl/nacional/539047-contaminacion-rio-mapocho-recomendaciones-19-12-2026.html"
+      }
+     ]
+    },
+    {
+     "quien": "Académicos de la Facultad de Ciencias Veterinarias de la Universidad de Chile",
+     "fecha": "2026-12-25",
+     "zona": "Mapocho, estero San Francisco y canales que se alimentan de ellos",
+     "texto": "Recomendaron que los animales no beban de esas aguas y tener cuidado con el forraje de zonas afectadas. Señalaron que el paso de metales a productos de origen animal todavía requiere evaluaciones.",
+     "fuentes": [
+      {
+       "medio": "BioBioChile",
+       "titulo": "Crisis del río Mapocho: advierten riesgo de mortandad masiva de peces y malformaciones en aves",
+       "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/crisis-del-rio-mapocho-advierten-riesgo-de-mortandad-masiva-de-peces-y-malformaciones-en-aves.shtml"
       }
      ]
     }

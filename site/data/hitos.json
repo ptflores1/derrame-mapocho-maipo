@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T09:50:00-03:00",
+ "actualizado": "2026-12-26T09:40:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -538,6 +538,22 @@
     }
    ],
    "medida": "Anuncio de querella por Ley de Seguridad del Estado",
+   "responde": "2026-12-19"
+  },
+  {
+   "id": "e-25",
+   "fecha": "2026-12-25",
+   "carril": "estado",
+   "titulo": "Se ordena reabrir las bocatomas de riego",
+   "descripcion": "La ministra de Salud informó que el agua medida en las bocatomas es segura para el riego. Se mantuvo la prohibición de vender lechugas regadas por surcos con agua del Mapocho.",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Salud instruyó abrir todas las bocatomas tras confirmar que el agua es segura para el riego",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/salud-instruyo-abrir-todas-las-bocatomas-tras-confirmar-que-el-agua-es/2026-12-25/225859.html"
+    }
+   ],
+   "medida": "Orden de reabrir las bocatomas de riego del Mapocho",
    "responde": "2026-12-19"
   }
  ],

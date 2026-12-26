@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T05:45:00-03:00",
+ "actualizado": "2026-12-26T09:40:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -723,6 +723,22 @@
    ]
   },
   {
+   "id": "2026-12-23-querella-greenpeace",
+   "fecha": "2026-12-23",
+   "hora": null,
+   "titulo": "Greenpeace presenta una querella",
+   "descripcion": "La Tercera informó que la organización se querelló contra la empresa, con lo que se sumó a las acciones de particulares y del Consejo de Defensa del Estado. Las responsabilidades están por determinarse.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Los delitos y multas que arriesgan los ejecutivos y Anglo American por el daño ambiental al río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/los-delitos-y-multas-que-arriesgan-los-ejecutivos-y-anglo-american-por-el-dano-ambiental-al-rio-mapocho/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23-renuncian-consejo-sostenibilidad",
    "fecha": "2026-12-23",
    "hora": null,
@@ -1114,6 +1130,22 @@
      "medio": "CNN Chile",
      "titulo": "Segundo Tribunal Ambiental dicta nuevas cautelares contra Anglo American y declara admisible demanda del CDE",
      "url": "https://www.cnnchile.com/pais/segundo-tribunal-ambiental-nuevas-cautelares-anglo-american-declara-admisible-demanda-consejo-defensa-del-estado/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-veterinarios-riesgo-animales",
+   "fecha": "2026-12-25",
+   "hora": null,
+   "titulo": "Veterinarios de la U. de Chile piden que los animales no beban del río",
+   "descripcion": "Académicos de la Facultad de Ciencias Veterinarias advirtieron posibles daños a peces, aves, ganado y mascotas. Recomiendan que no beban del Mapocho, del estero San Francisco ni de canales alimentados por ellos, y tener cuidado con el forraje de zonas afectadas. Son riesgos planteados por especialistas, no daños ya comprobados.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Crisis del río Mapocho: advierten riesgo de mortandad masiva de peces y malformaciones en aves",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/25/crisis-del-rio-mapocho-advierten-riesgo-de-mortandad-masiva-de-peces-y-malformaciones-en-aves.shtml"
     }
    ]
   },

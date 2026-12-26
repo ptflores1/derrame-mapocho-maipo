@@ -142,3 +142,22 @@ Pendiente de revisión:
 - Respuesta de la Seremi de Salud de Valparaíso sobre el agua de riego del Maipo: muestras pendientes.
 
 No se pudo abrir: gob.cl/reportemapocho (HTTP 403).
+
+## Actualización del 26-12-2026 (09:40 de Chile)
+Agregado: querella de Greenpeace (23-12, según La Tercera), advertencia de veterinarios de la U. de Chile sobre animales
+(cronología y alimentos) y el hito de la reapertura de bocatomas (25-12). Las notas usadas se abrieron.
+Gráficos y portada sin cambios.
+
+Pendiente de revisión:
+- Fecha de la querella de Las Condes, Vitacura y Lo Barnechea: La Tercera (21-12) la daba por presentada; otra nota de La
+  Tercera (26-12) dice "este miércoles", que sería el 23. La cronología la mantiene en el hecho del 21-12.
+- Reunión del ministro Mas con la jefa local de Anglo American (26-12) y solicitud de la SMA para renovar la paralización:
+  al cierre no había resultados.
+- Superficie afectada: la SNA habla de unas 32 mil hectáreas potenciales y unos 5 mil agricultores (La Tercera, 26-12);
+  otras cifras del Gobierno van de 1.000 a 30.000 hectáreas. No se publicó.
+- Diez muestras de hortalizas bajo la referencia europea de cadmio (La Tercera, 26-12): sin fecha ni fuente primaria.
+- Peces muertos en El Monte (BioBioChile, 23-12): la causa no está confirmada.
+- Críticas del cardenal Chomali y réplica del gobernador Mundaca (25-12): no se agregaron.
+
+No se pudo abrir: gob.cl/reportemapocho (HTTP 403), la réplica de Mundaca en BioBioChile (HTTP 404), y duplos.cl,
+www.greenpeace.org y www.tvn.cl (fuera de la red permitida de la sesión).
