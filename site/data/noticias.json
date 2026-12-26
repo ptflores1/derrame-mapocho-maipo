@@ -1,6 +1,97 @@
 {
  "noticias": [
   {
+   "id": "5c42e191bcd5fff1",
+   "titulo": "SMA solicita extender por 30 días la paralización de Los Bronces: “La empresa no ha dado las garantías suficientes”",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUEctV21aR08wX0V6YTlWa0dWaHVvTy1PWWF3VEFVM0lxLVNaRDI4a2NZZVBaOUxBbFoyeDBpVUI0ZEpLbi01QmliS0NLOFJzckNaLUNfZ2pONGdfazJUd0tJc1hDb1BkYnBCb0JweUVvWm41b3VjUlFCVTJYaEFNWjBuSXlXWUwwb285UEpyeGFoRnBPaTJKdlhIbno1OGtGTXc4ejZJN2g2QnA2VUs0MmppOWMwYkpLa0xodG9OZUhRM0xYRm9ac3I4bDRGVFVjeFRoSk9IUVJfcUk1VmJiNkpheHVOd0FpMFN5MtIBjgJBVV95cUxNT2hEem85M3Ywdk14c1VSOUhTcHYzMEJHSGxyUlFvM0hzb1dBSjdjQm5FVDY2NkY3d0NZRUUzZEV1VGhqTVZWSlBXTXRaVk1rUWRWTEF1QXZTdWc0VzFILVpqVUpyV2ZVX1FvSVhvVEtvR1dKRU1zSE9SZFVzLTc0TzhHN0FnZWpCR2hGTmpYQWFLdENDWlQxbmJQSmpURFFjZThFcWJnV1VhSnRLYTRzS3ZSczJ0eG8zVXYyNFlYSDFWa0I1YlprN1NsSjBRYndwRGt3cmlfbTF1MFhDMENrZkMyQ0hxRjdxYWc0RVZMY2JSRThsb1JTemJvZlRJY3FJN2xac3ZZeEw2b3NzN2c",
+   "publicado": "2026-12-26T12:30:16Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2e03fd7450178b99",
+   "titulo": "SMA solicita renovar paralización de faena en Los Bronces: “La empresa no ha dado las garantías suficientes\"",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWVBuUnNBZmV6RnlkaTRYc1I0dE5vNGo0a25jOU1RZS1xc0FZdmVuWGRoS3IzUWljTVVFaHVnRXhFYk0yLU1RWGJ3dFpGZEtVd2xvdW9MVXBBUV9xQkR2UktDYkhpcGxuUXNSUGtYejlJYnZzVlFaX2tZX19FdWhlWlRkemE3WVdjNHhaaE42SEVzajdWa1RTOVhNOGdHRVg3WlQ0UVlHVFkzUEF0NXBuTXN6MWs0dXN0TVZwenUtTVhIczRU",
+   "publicado": "2026-12-26T12:29:18Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "7b9a44b56212a073",
+   "titulo": "El Mapocho contaminado: ¿seguimos hablando de permisología?",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYW9Pay1EV0dWeHgtalRESnBLa2RCLXhQb1F3cktTcVFEenZIb29xME1uTDdUMk5GMDB5ZkZobHVoc3dmSHd3bVpqdzdPdF9EVktLUmw3eExWSG9GWU00eUlwS3ZmNTVmNlQtMzl5Y3p5UXl2dURtNmpvMXE4MkN3UlU5RDZ4am5PUk10N0tyVjQzMHgtN2p4QzNtQmM",
+   "publicado": "2026-12-26T12:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2886e3b56249c39c",
+   "titulo": "Crisis por la contaminación del río Mapocho centra semana en Chile",
+   "medio": "Crónica Digital",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJoNlJHaUhzV1FMaFNBUnJJcDV2bjdkb1ZPR3RmQWx4Wk9KU2RueWZOMWZXR25YX3V0TTRMbG5yMWwteUNyRS1qeTZWRTJ6N1JoVWtpc1MzZVBQYlRqc3Jlazk0bF9tcE1GMlpWekhCLXVOMGQxVVREcjFzMXhSQVRRdmZ1WFJGZm9SMWo5aDdldU9EcVo3ZA",
+   "publicado": "2026-12-26T12:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "4149ee91d8c560c7",
+   "titulo": "Los Bronces: Gobierno anuncia reapertura de bocatomas del río Mapocho",
+   "medio": "Linares en Línea",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObC16NzVsTmJkdEx3ei1DQVRxTEp1cFcwN0NHVkpUaU02OUowR1lsX2RLTkVUT1RwSjlxY2czeGM3TjM4U3pvQWIwYlR6aUN2M0hBMWFobFV2TUdWb29lcEZYTnNSRnA2WTFYZmVDUGpPeVIzUVExZEJiTUlpS2NfWm1ZNWVjTHJLdU8tdU1vRzdyd1lTd1BxZHkwd3lkRU9qRnp2WHNwRzBaRkhDbUZqc2RZbUt1dmhOQ1hJT2V0UlJtTko2TzZVZEFvUTdVeHkzelN1UDRMZzFRaTZwcTg3S2NPRldYZ0d1a3JkMHZtMWdCbzNo",
+   "publicado": "2026-12-26T11:50:59Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "92df272f3d010bd3",
+   "titulo": "Los ojos del Mapocho: el ingeniero que aprendió a leer el río para su padre ciego y hoy lo ve contaminado por Anglo American",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/26/los-ojos-del-mapocho-el-ingeniero-que-aprendio-a-leer-el-rio-para-su-padre-ciego-y-hoy-lo-ve-contaminado-por-anglo-american/",
+   "publicado": "2026-12-26T11:09:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "8074d50879727302",
+   "titulo": "Las voces estremecidas de quienes han hecho del Mapocho parte de sus vidas: “Este derrame es un hecho más del horror y del maltrato constante que ha sufrido”",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/26/las-voces-estremecidas-de-quienes-han-hecho-del-mapocho-parte-de-sus-vidas-este-derrame-es-un-hecho-mas-del-horror-y-del-maltrato-constante-que-ha-sufrido/",
+   "publicado": "2026-12-26T11:03:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a153f9175fba59cd",
+   "titulo": "Fuerte enojo de la industria minera con Anglo American por la contaminación del río Mapocho",
+   "medio": "Sitio Andino",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTExKWnN5Xy1QOXZ1bVc4UE5ERU05RVJmUENPQlo0ZEZUY2pIUlZiRFVFdU42UWlqNEtNMHBHX3dHSEo0R0pzUmYxOWVkTmtiX2V6MTlGWTJwMXRBa1g3NTM0SmRaTWQ2NkpEeWtGUnRyWnowVVNuNG1Xbl9xWERyMUF4a1c2cG9KbW5LbjRMczVJWTQ3TmdScnNYRmFaWlAyUUxCTjdFV3A2TU5QUVFETk9XUVlIbnIydWhvZjh0WldlTTRSSXVN0gHMAUFVX3lxTE9uamdSRWJQcTBfQWxfWnNtNFZQSThLQzZUZlNIbXBQU0dIQkhnOGRPMnBPNXhZbTRoVlhmMDN1dm1hSjhkbUFzY0J5NHRsa1ZfY0pkaWdjMXM0MGthb0NoRVlCbTlKOWR6NlF2RG1iaTFoeldaVW5GdXZwdEdLV3ZxQ2tqZVFVSTdRekZGeHA1SnhVZlAyMUJ1UkhaTDZtSXJLdHk3V1dBSzRiYTN6d3UwYnp4MEJHNG1uZk1yUUZVOTZqNGdzQTB1bFFWVw",
+   "publicado": "2026-12-26T11:01:00Z",
+   "sitio": "www.sitioandino.com.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "70fcbbb9ee973f62",
+   "titulo": "Greenpeace se suma a acciones legales y presenta querella contra Anglo American",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWpyZkE3SHhYMVpZdVFOTkFRV0FBdGtfZGVOdUVhWFp6azJMY1VFNTVPV2JLRy1sRW1yeXlNWUcxaVZNOWd4Z1dFbEFMX2JEbmhUbC1KdkpnaVFxQ2JSYmZzQWxabHZsOUkyTVpoVFFsRHpkWU54WUNsSndiZmxiM2dJTEllcVctX2E5QkNFQjl2ZnhDY2VRUndrOTd1Tkdwc1lkUVJhWlFXd1owYWQxeXI3WTJXcXREVjAydndiVnU0bEpmOHNF0gHMAUFVX3lxTE0zNXFQZTVUQ1U3bTdUMWUxU3BxM05jb1J1X3A5VURvbEp4WFAwX2lZUzlqQTUweVktcnEtQ3MyM1ZmYzVUSVhFTGh5LXZWUlNRNDI1RGQ3T1JSTHY1Y2xMNW4wTm9DWXR1Y3RvUkkwbXp2bkRyb2NjVE53OTRiSTcxZGtWdm5ZbGNkeWpHYm45eHhvWXoxbzJNZWlSZ0JFUFpWdVNYTHplTlBESFRlRWFNWjd5R0lraVBqMUEzM3FCSkNRY2Y2OWpfM2VRVg",
+   "publicado": "2026-12-26T10:56:00Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "75e44290d179e4d3",
    "titulo": "⁠¿Hasta cuándo? La pregunta que el agro aún no puede responder sobre la contaminación del Mapocho",
    "medio": "La Tercera",
@@ -8,6 +99,26 @@
    "publicado": "2026-12-26T10:00:00Z",
    "categorias": [
     "alimentacion"
+   ]
+  },
+  {
+   "id": "d3fb35f92f4499bf",
+   "titulo": "Gobierno ordena reabrir todas las bocatomas del Río Mapocho tras emergencia por contaminación de Los Bronces",
+   "medio": "Radio Paulina",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZk41VW1IcHhCTGs2REVKQmtKbF9QZ1NXdE5QRVljTnJsejZZNy1Uc1hNa0liVFBvYXlKSXRGa3RsTWc2M3NOZHY3QnFodXhSWjNfTTBhSFA5VEdvTHBka2FSVFlzODBvamd0aDNWa2FwOTJhRVNVcTBPSUZWOE9RdlE4ZTJRSkxYMjhvSWFn",
+   "publicado": "2026-12-26T09:30:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "3db2c5d72e8eead7",
+   "titulo": "\"Yo veo un Gobierno empoderado en esta crisis\": Jaime Coloma (UDI) por derrames de Los Bronces",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdV9hN2Rfc0hFWGlNY3VnR3JXTzN3eGhhR3ZsNVlTZWRHOThkTzZ6aDlUUUR5QU9fa3U0alhrSW9TN25xX0ZsTVdnaWt3Uy1xN2dDVmVMelp5WTBJTmNlUWZ6bjVIS1dHbWVpOG1HbnNNNVZEUlJORXg2SjdxSGpwNl9yTTctVjNpZVBBdGNTbmduUlFXelNFMTBrMVhkeG5nY0JzRVdlczh0dUs4bUV4dThPejh3bGpRcHZYY3ZrTG9aZGgwOHhOeG4xcExVNUtRSUkzTGZKMXpRNjZuRjFyaUlrM2d2WHRULUdfcHdJdVFpblQ5ZEROc0QtTkNZSmRyVU9QTXlHU2gzckU",
+   "publicado": "2026-12-26T09:22:43Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -38,6 +149,16 @@
    "publicado": "2026-12-26T09:00:00Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "5f694e095e15aad5",
+   "titulo": "Chile. Solicita ayuda a la ONU para enfrentar crisis de contaminación causada por minera Anglo American",
+   "medio": "Resumen Latinoamericano -",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObmEyT18zSHljY2ZneTVsbWRDSjV5NUxwS09sblQ3SVZieDhHdVByajJPcU5BVmxPZXFHZUxpU2pyWlgySEM4UV9FclMtVGk1a3drUk8zXzlOWENNamkyWTk5cWk0RVBldUxJeWRodmMxU184V2JYUEw0S3dXcXdRMzlPdWZYRWdmMkNTUFpTczJ2bDU1Rzh1SVFhc0VGV3VINnRwWmNrZmZnajVFdUpSRmdmR3RHOUpBX1JkZURQa2FJM0lIR1FIdjc1S0lCM0NmVk05SGRHSWtKclJ3STVuVVBoQUIwYVFK",
+   "publicado": "2026-12-26T08:53:08Z",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -279,6 +400,16 @@
    "medio": "Teletrece",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTJHZWdJYmQydGdmUkhCWFEyWU5xU1JBRVFrRHZCX1U0Y0lrZEwwdWp2eXF5UVlydERRZDhITi1nYk9xZ3VFLU8ta3JZQnJEWEVmZExBNXY2UGRJY3dLMGxfRmFHdS02aDFueDNYaTFKQ2FJQXRyVmd4RHdwZVYzRjJyTERSbEZZMmNFbEhaTEJnRXZRLVFGY1A3UFc5VDBBRy15Y2tnemtpZGFWbGRfUzE1Y0pKU21RaFdYNTRhY2NUckd5ek9tbUNaVWxXX3lr",
    "publicado": "2026-12-25T23:58:58Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6808a82bc6d853e8",
+   "titulo": "Ver viralizado VIDEO. Analista español en ciencias del comportamiento desmenuzó tenso silencio de 7 autoridades por contaminación del río Mapocho",
+   "medio": "https://tropicalisima.cl/",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3hjeXNsTU9tSlQ3T1lxRWdKckpNNXRTRzhhUmdJUVpqRzhNenZfMmRYcUtCX0tIQXRZTjRSYmdNM2pNcEE1Y2pjbGFtNTJLRV9mZlVqaGdCaDV2eXpmY1lWdDRBT0g5Z091dEd6S3lrMlR5eEk1bGxfaDZGTW5VSV9KNVZ3ajkwc2x2VUgxRmxaU0UzWWJRZUpuZWlzc19tMEptb3ZTdHNLSEpDdEtvYjJDcWpET3pITFJESVlrMHBfVWJxRHdVVVlkMkwwaXV2dXJJc2JyQWZHYTM4NURCUHNSbFVCcVpfX1lORGJ3MmpENEdqdkpuc2JMWUlxMDk4YTVRMlRtZUdvRG1zLWc",
+   "publicado": "2026-12-25T23:45:04Z",
    "categorias": [
     "otras"
    ]
