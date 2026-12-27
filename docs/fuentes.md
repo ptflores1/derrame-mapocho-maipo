@@ -1,5 +1,18 @@
 # Notas de verificación
 
+## Actualización del 26-12-2026 (21:40 de Chile)
+Agregado: renovación de la paralización hasta el 15-01 (La Tercera y Chilevisión), escrito de Anglo American del 22-12
+contra las cautelares del CDE (CNN Chile, que cita a La Tercera), clarificador y bombeo en la mina (La Tercera) y
+propuestas de Boric con la respuesta del Gobierno (La Tercera y Meganoticias). Actualizados línea de tiempo y portada.
+Las notas usadas se abrieron. Alimentos y gráficos sin cambios.
+
+Pendiente de revisión:
+- Reunión del ministro Mas con la jefa local de Anglo American sobre compensaciones (26-12): sin resultado publicado.
+- El Dínamo (26-12) sobre un abogado de la querella de Santiago que antes defendió a la empresa: toca a una persona y no se publicó.
+- Cifras de ventas de feriantes y de superficie agrícola afectada: sin confirmar.
+
+No se pudo abrir: www.elmostrador.cl, radio.uchile.cl y www.pauta.cl (fuera de la red permitida de la sesión).
+
 ## Actualización del 26-12-2026 (17:40 de Chile)
 Agregado a la cronología: visita del ministro Mas a la mina, primeras pruebas de succión en el tranque Pérez Caldera y
 advertencia de que no se pueden descartar nuevas descargas (Meganoticias, abierta). Sin cambios en alimentos, línea de

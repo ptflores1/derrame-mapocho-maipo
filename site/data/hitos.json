@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:45:00-03:00",
+ "actualizado": "2026-12-26T21:40:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -580,7 +580,7 @@
    "fecha": "2026-12-26",
    "carril": "justicia",
    "titulo": "La SMA pide renovar la paralización",
-   "descripcion": "Solicita hasta 30 días al Segundo Tribunal Ambiental, que aún no resuelve. La medida vigente llega al 28.",
+   "descripcion": "Solicita hasta 30 días al Segundo Tribunal Ambiental. La medida vigente vencía el 28.",
    "fuentes": [
     {
      "medio": "Cooperativa",
@@ -614,6 +614,27 @@
      "url": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/"
     }
    ]
+  },
+  {
+   "id": "j-26p",
+   "fecha": "2026-12-26",
+   "carril": "justicia",
+   "titulo": "La paralización se extiende hasta el 15 de enero",
+   "descripcion": "El Segundo Tribunal Ambiental autoriza a la SMA a renovarla, por menos tiempo que los 30 días pedidos.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Extienden hasta el 15 de enero la paralización de la faena Los Bronces tras contaminación en Río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/extienden-hasta-el-15-de-enero-la-paralizacion-de-la-faena-los-bronces-tras-contaminacion-en-rio-mapocho/"
+    },
+    {
+     "medio": "Chilevisión",
+     "titulo": "Tras solicitud de la SMA: Segundo Tribunal Ambiental renueva paralización de Los Bronces hasta el 15 de enero",
+     "url": "https://www.chilevision.cl/noticias/nacional/tras-solicitud-de-la-sma-segundo-tribunal-ambiental-renueva-paralizacion-de-los-bronces-hasta-el-15-de-enero/"
+    }
+   ],
+   "medida": "Renovación de la paralización de Los Bronces hasta el 15 de enero",
+   "responde": "2026-12-19"
   }
  ],
  "criticas": [
