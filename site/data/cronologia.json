@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T21:40:00-03:00",
+ "actualizado": "2026-12-27T01:45:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1521,6 +1521,48 @@
      "medio": "Meganoticias",
      "titulo": "Creación de fondo de mitigación y compensación: Boric se contacta con Kast y entrega propuesta para enfrentar crisis del Mapocho",
      "url": "https://www.meganoticias.cl/nacional/539531-gabriel-boric-contacta-presidente-jose-antonio-kast-propuesta-enfrentar-crisis-ambiental-rio-mapocho-26-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-reparos-reapertura",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "Protesta frente a La Moneda por la reapertura de las bocatomas",
+   "descripcion": "La coordinadora No Más Zonas de Sacrificio convocó la manifestación, que Cooperativa describió como pacífica. La alcaldesa de El Monte, Zandra Maulén, pidió por su parte que el Estado monitoree a diario las hortalizas y criticó que la información del Gobierno es contradictoria.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Crisis del Mapocho: Reapertura de bocatomas motivó protesta afuera de La Moneda",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/crisis-del-mapocho-reapertura-de-bocatomas-motivo-protesta-afuera-de-la/2026-12-26/222120.html"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "El Monte exigió monitoreo diario a hortalizas tras reapertura de bocatomas",
+     "url": "https://www.cooperativa.cl/noticias/pais/salud/alimentos/el-monte-exigio-monitoreo-diario-a-hortalizas-tras-reapertura-de-bocatomas/2026-12-26/192425.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-equipo-compensaciones",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "Anglo American y el Gobierno acuerdan un equipo para definir compensaciones",
+   "descripcion": "Se acordó en una reunión entre el ministro de Minería y la presidenta ejecutiva interina de la empresa en Chile, Tzveta Tchorbadjieva. Según la empresa, las compensaciones se determinarán con independencia de las responsabilidades legales. Aún no se informan montos, plazos ni criterios.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Crisis del Mapocho: Anglo American y Gobierno acuerdan trabajar en compensaciones para afectados",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/crisis-del-mapocho-anglo-american-y-gobierno-acuerdan-trabajar-en-compensaciones-para-afectados.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "El Monte exigió monitoreo diario a hortalizas tras reapertura de bocatomas",
+     "url": "https://www.cooperativa.cl/noticias/pais/salud/alimentos/el-monte-exigio-monitoreo-diario-a-hortalizas-tras-reapertura-de-bocatomas/2026-12-26/192425.html"
     }
    ]
   },

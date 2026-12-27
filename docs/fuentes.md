@@ -207,3 +207,19 @@ Pendiente de revisión:
 
 No se pudo abrir: notas de BioBioChile (lechugas) y T13 (SMA), ambas HTTP 404; radio.uchile.cl (fuera de la red
 permitida de la sesión).
+
+## Actualización del 27-12-2026 (01:45 de Chile)
+Agregado, todo del 26-12 y con las notas abiertas: acuerdo de Anglo American y el Ministerio de Minería para formar un
+equipo de compensaciones (BioBioChile), protesta frente a La Moneda y pedido de monitoreo diario de la alcaldesa de
+El Monte (Cooperativa; también como crítica en la línea de tiempo). Alimentos, gráficos y portada sin cambios. No se
+encontraron mediciones ni avisos sanitarios posteriores al corte anterior.
+
+Pendiente de revisión:
+- Cuestionamiento al abogado del municipio de Santiago por haber representado antes a Anglo American (él niega conflicto
+  de interés): toca a una persona; no se publicó.
+- Querella de Las Condes, Vitacura y Lo Barnechea: La Tercera y BioBioChile (26-12) dan el 4º Juzgado de Garantía; la
+  fecha de ingreso sigue sin quedar clara. No se cambió la cronología.
+- Posible efecto de una sanción sobre el acuerdo Anglo American–Codelco (CIPER, 26-12): es una proyección.
+- Caída de ventas en ferias (Teletrece, 26-12): dichos de feriantes, nota no abierta.
+
+No se pudo abrir: la nota de Radio Agricultura sobre compensaciones (fuera de la red permitida de la sesión).

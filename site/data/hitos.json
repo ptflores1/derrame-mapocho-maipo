@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T21:40:00-03:00",
+ "actualizado": "2026-12-27T01:45:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -752,6 +752,20 @@
      "medio": "La Tercera",
      "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
      "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  },
+  {
+   "id": "c-zonas",
+   "fecha": "2026-12-26",
+   "quien": "Coordinadora No Más Zonas de Sacrificio",
+   "titulo": "“Nos siguen contaminando y las autoridades lo permiten”",
+   "descripcion": "Protesta frente a La Moneda contra la reapertura de las bocatomas de riego. El Gobierno sostiene que el agua medida en ellas es segura para regar.",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Crisis del Mapocho: Reapertura de bocatomas motivó protesta afuera de La Moneda",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/crisis-del-mapocho-reapertura-de-bocatomas-motivo-protesta-afuera-de-la/2026-12-26/222120.html"
     }
    ]
   }
