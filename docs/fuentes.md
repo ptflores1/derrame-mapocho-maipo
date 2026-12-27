@@ -223,3 +223,18 @@ Pendiente de revisión:
 - Caída de ventas en ferias (Teletrece, 26-12): dichos de feriantes, nota no abierta.
 
 No se pudo abrir: la nota de Radio Agricultura sobre compensaciones (fuera de la red permitida de la sesión).
+
+## Actualización del 27-12-2026 (09:40 de Chile)
+Agregado: resultados preliminares de la Seremi de Salud de Valparaíso sobre el Maipo (26-12), con sus recomendaciones y el
+plan de vigilancia de alimentos (cronología, alimentos, línea de tiempo, tramo Maipo y portada). Notas abiertas: 24horas y
+BioBioChile.
+
+Pendiente de revisión:
+- Las notas no dan la fecha de las muestras de la Seremi ni sus valores.
+- Manganeso de 0,470 mg/L en San Enrique el 27-12 (umbral de captación 0,6): solo visto en un resumen de búsqueda de
+  gob.cl/reportemapocho, que no abrió. No se publicó.
+- Marchas convocadas para el 27-12 desde Plaza Baquedano: aún no había resultados.
+- Encuesta Pulso Ciudadano sobre el cierre de Los Bronces (duplos.cl): no abierta; no se publicó.
+
+No se pudo abrir: gob.cl/reportemapocho (HTTP 403); canal9.cl, elproa.cl e insularfm.cl (fuera de la red permitida de la
+sesión).

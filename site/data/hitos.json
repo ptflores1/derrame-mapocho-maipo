@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T01:45:00-03:00",
+ "actualizado": "2026-12-27T09:40:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -635,6 +635,25 @@
    ],
    "medida": "Renovación de la paralización de Los Bronces hasta el 15 de enero",
    "responde": "2026-12-19"
+  },
+  {
+   "id": "e-26m",
+   "fecha": "2026-12-26",
+   "carril": "estado",
+   "titulo": "Salud anuncia vigilancia de alimentos por el río Maipo",
+   "descripcion": "La Seremi de Valparaíso informa manganeso sobre la norma de riego en resultados preliminares, sin poder atribuirlo al derrame, y pide no usar directamente esa agua.",
+   "fuentes": [
+    {
+     "medio": "24horas",
+     "titulo": "Seremi de Salud de Valparaíso detecta niveles de manganeso sobre los límites permitidos en el río Maipo",
+     "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/seremi-de-salud-de-valparaiso-detecta-niveles-de-manganeso-sobre-los"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/26/seremi-de-salud-de-valparaiso-informa-que-nivel-de-manganeso-en-rio-maipo-esta-sobre-la-norma-de-riego.shtml"
+    }
+   ]
   }
  ],
  "criticas": [

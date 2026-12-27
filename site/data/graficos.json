@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "metales": {
   "norma": "NCh 1333/1987, requisitos para aguas de riego",
   "ph_minimo": 5.5,
@@ -354,12 +354,17 @@
    "nombre": "Río Maipo",
    "lugar": "Recibe al Mapocho y sigue hacia la Región de Valparaíso",
    "afectado": false,
-   "texto": "Análisis preliminares de muestras del 20 de diciembre hallaron manganeso y cobre sobre la norma de riego. El Gobierno sostiene que están en rangos históricos de la cuenca, y el origen no está establecido.",
+   "texto": "Análisis preliminares de muestras del 20 de diciembre hallaron manganeso y cobre sobre la norma de riego, y el 26 la Seremi de Salud informó manganeso sobre ese límite en sus propias muestras. El Gobierno sostiene que hay registros históricos similares en la cuenca, y el origen no está establecido.",
    "fuentes": [
     {
      "medio": "La Tercera",
      "titulo": "Mundaca presenta denuncia por presunto delito ambiental en el río Maipo y cuestiona al Gobierno por manejo de la crisis",
      "url": "https://www.latercera.com/nacional/noticia/mundaca-presenta-denuncia-por-presunto-delito-ambiental-en-el-rio-maipo-y-cuestiona-al-gobierno-por-manejo-de-la-crisis/"
+    },
+    {
+     "medio": "24horas",
+     "titulo": "Seremi de Salud de Valparaíso detecta niveles de manganeso sobre los límites permitidos en el río Maipo",
+     "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/seremi-de-salud-de-valparaiso-detecta-niveles-de-manganeso-sobre-los"
     }
    ]
   },

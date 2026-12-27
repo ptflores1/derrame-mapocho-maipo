@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-26T13:45:00-03:00",
+ "revisado": "2026-12-27T09:40:00-03:00",
  "general": [
   {
    "quien": "Ministerio de Salud",
@@ -39,6 +39,24 @@
      "medio": "La Tercera",
      "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
      "url": "https://www.latercera.com/nacional/noticia/tenemos-la-certeza-de-que-esta-agua-es-segura-para-el-riego-gobierno-anuncia-apertura-de-19-bocatomas-del-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "quien": "Seremi de Salud de Valparaíso",
+   "fecha": "2026-12-26",
+   "zona": "Río Maipo, Región de Valparaíso",
+   "texto": "Tras hallar, en resultados preliminares, manganeso sobre la norma de riego, pidió no usar directamente el agua del cauce para beber, preparar alimentos ni en actividades recreativas no autorizadas; comprar frutas, verduras, pescados y mariscos solo en locales autorizados, y lavar frutas y verduras con agua potable. Anunció vigilancia de esos alimentos. El origen no está establecido.",
+   "fuentes": [
+    {
+     "medio": "24horas",
+     "titulo": "Seremi de Salud de Valparaíso detecta niveles de manganeso sobre los límites permitidos en el río Maipo",
+     "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/seremi-de-salud-de-valparaiso-detecta-niveles-de-manganeso-sobre-los"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/26/seremi-de-salud-de-valparaiso-informa-que-nivel-de-manganeso-en-rio-maipo-esta-sobre-la-norma-de-riego.shtml"
     }
    ]
   },

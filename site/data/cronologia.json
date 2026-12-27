@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T01:45:00-03:00",
+ "actualizado": "2026-12-27T09:40:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1563,6 +1563,27 @@
      "medio": "Cooperativa",
      "titulo": "El Monte exigió monitoreo diario a hortalizas tras reapertura de bocatomas",
      "url": "https://www.cooperativa.cl/noticias/pais/salud/alimentos/el-monte-exigio-monitoreo-diario-a-hortalizas-tras-reapertura-de-bocatomas/2026-12-26/192425.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-seremi-maipo-vigilancia",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "Salud de Valparaíso informa manganeso sobre la norma de riego en el Maipo",
+   "descripcion": "Según resultados preliminares de la Seremi de Salud, las muestras superan 0,2 mg/L; no es la norma de agua potable y no permiten atribuirlo al derrame. Pidió no beber ni usar directamente el agua del río y anunció vigilancia de hortalizas, frutas y productos del mar.",
+   "tipo": "agua",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "24horas",
+     "titulo": "Seremi de Salud de Valparaíso detecta niveles de manganeso sobre los límites permitidos en el río Maipo",
+     "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/seremi-de-salud-de-valparaiso-detecta-niveles-de-manganeso-sobre-los"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Seremi de Salud de Valparaíso informa que nivel de manganeso en río Maipo está sobre la norma de riego",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/26/seremi-de-salud-de-valparaiso-informa-que-nivel-de-manganeso-en-rio-maipo-esta-sobre-la-norma-de-riego.shtml"
     }
    ]
   },
