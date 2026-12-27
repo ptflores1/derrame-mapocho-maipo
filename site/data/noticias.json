@@ -1,6 +1,197 @@
 {
  "noticias": [
   {
+   "id": "8639dcf21f2b695d",
+   "titulo": "Lo Barnechea, Vitacura y Las Condes presentan querella criminal contra Anglo American por la contaminación del Mapocho",
+   "medio": "Chicureo Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXoxaFluMmIxRjBZMTJlUlhjSGlGZXBZaFAtcnU5YnFJaFhneFJHZGI2WHdRWUJYMWE4aUV3WkRIN1RoU3lWQk1MLUtrZmhUdzRpbUY4WmlWWW4xUmdXV0NidmQ0R3g0MlM4LVFSRFlOckJna3ZFdTFWUzc2bzVIUkp0cmJpWWFFS1JIa0pHdE5WMTdTSUU0eTZKQThLT3Jwd2cw",
+   "publicado": "2026-12-27T00:08:59Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "9152263e837de56f",
+   "titulo": "Manifestantes protestan frente a La Moneda por contaminación del Mapocho y exigen cierre de bocatomas",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3hmM19TQnlDWVZxTkY4X2tPX0VDNURrZ245akpObjhRTld4b0RyZjNYWUk0TERkdzFiMUFaYjZ3YTczVlNTMURVSkEwNlBOb1JZOE9ZVUZQc21Qb1h3bjZrd2hicE5qUGpvYzdzck5PYm5xNVkyUXJxZ0xZd2IzNVFhRkp6djVGN1BvV05HRFl5T2lFZTZBZWdGZ0dFU09pY2h5WFZVcDFrVDhf",
+   "publicado": "2026-12-27T00:00:53Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e0101599393f758a",
+   "titulo": "Municipios se querellan contra Anglo American por contaminación en río Mapocho",
+   "medio": "El Día",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3liYUpsRzVDeU5QUVZtcUgwdDVyUDh2RHBGbUQtdW1wdDRvVHNGN25YbW5QOGljdm8yZjByVTd6QUoxM29xYzFLdENiUzZXZWR3YlItS0NnYk92NzZCR1B1QTg5RG9KVU5STm14YklkUk4zVmQzakRkeWN5c285elA1c0MtOUh4eUNOV3lsU19WNkpoZF9tZ0dDWWV3d1B0LW1WNFdLblg3aHZpLUw0Wl9JdlZLY2xreThPcFVuMTQwZk5RUkxoLWNjeXNmNmc",
+   "publicado": "2026-12-26T23:35:13Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "4954ea2ce2891928",
+   "titulo": "SMA mantiene detenidas las operaciones de Los Bronces hasta el 15 de enero por falta de garantías",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNanplZnZLUUthY1VCZ1lHQXRMcVBhUUpXUGl2QTJJcHFNUU9FX3kweHlSZkwzb1lvUVhVb1UySERYeGI5MHFNOXl1NmZJM3daNWZycDRsNllDNWFDb21VeEpDUXJrbGVQTllPVzJZQkEwUEp2aTlITGNrem1MOXNITzZiektkUTFEN3FmM3pXNWtRWmNDaDh4M3pZemx6Wm5JOTBhcjNmMUlZQXhLMUZGbHFiTTlxeE1lUnZBMWQyaXNDZmt4eWVVZHh3RkxNaEI4ckZxNGFkdw",
+   "publicado": "2026-12-26T23:24:39Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "3138ab2246a9ea1b",
+   "titulo": "NGLOY: Chile Keeps Anglo American's Los Bronces Mine Shut",
+   "medio": "GuruFocus",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1pDMVE0QW1JV1BBRDlSSW5ZNUg4a2gzY3JqRU9mcng2S04tVVp1OGkteURtNGRFblF3dUpURVpmUGxkMXIwdTlnanJ5dlRWTWc1UldXendSa2QtZjIwSy0tUTd5S2dJcWZGWnhrMDBpQmhPVjluYy1uOGp1MlRSQmZuaDdSeVFVVnlDaVREZmJ0ejhsZ0lzYUNn",
+   "publicado": "2026-12-26T23:07:21Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "a63920bdbdc6df53",
+   "titulo": "Tribunal Ambiental extiende paralización de Los Bronces por contaminación del Mapocho",
+   "medio": "Chócale",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2FzR21BNUt1aktHa2NJS3BTN1FhUl9rVFpjem5kX0FRMWZub21WRUZBTlJtc2pZWGpFQlN4b1owTVVqU3g3Yy1tbldkUzhPYnA5NGNISmZJdXZBa3ZURjlFY1lQX1lvTllTYnFMa3U2OG9HSThVUlJTLXJJdEZTb3I3X3g3aWhhQURqdDRGTlVFX3IxX3o0MjRtVGl5Y1VhalNNU0xLUXJVTGJQSVluZDVPRQ",
+   "publicado": "2026-12-26T23:02:12Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "bc90eabbb6fb550e",
+   "titulo": "Protesta frente a La Moneda por contaminación del río Mapocho: manifestantes exigen cierre de bocatomas",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbThPaXdxWk54OHJkcWU4VjRpS1NJNkxPanNicE1YZ0RBZFROSGpad3gxODBfQ2oxdWlBeGswU3ZhOVRsOVlCS0NiVGo5WjU5amZvOHo3Wm5xc3l4T2dST3dkME9Rd3NsbG1ZT25qRGlNeFhJLS1yVUV1ZkpkYVFLUlNFd3N1UElwd2FZcWxMMHVjR2VPclIyUUNlU2p1a2JxSU8tM0dTRjdjNlI0MUJleXB2cUpLV1lYOTVhUFFPSHFhUnFPQ2g5WnVQSVZDdlpfbU9UcdIB6AFBVV95cUxQZVB1dWw2ZWcySVNOWHpZaVNwajdaZFdwYnh1alRiVXdMdXdkeTBYTDdGWUIxWUZrSEpSUWlMb0VKZkZLMWR0ekNDT1FUMUF3Qm50bGJ0V245aEQ4UGdDVUVfQi1KalRTX1IyYmxKd3RsOG51Y0RMdkY5NEwtb09aR09IMzNRRFZMbE1KZlh0RjNScnRHSUpSTWxhVmgzb0piV0dkUlRrcmVzZVdlS09jLTExVDlCQ05Xb2ZHcWY5WHctV1ppVG13QzhSYTBaRmIwM2Z0dWZYY01SRmRBMHdndE9qdjFFUUU2",
+   "publicado": "2026-12-26T22:53:51Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "4e49674b466edddc",
+   "titulo": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA",
+   "publicado": "2026-12-26T22:53:46Z",
+   "categorias": [
+    "legales",
+    "internacionales"
+   ]
+  },
+  {
+   "id": "7e13845639fe9f35",
+   "titulo": "El Monte exigió monitoreo diario a hortalizas tras reapertura de bocatomas",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/salud/alimentos/el-monte-exigio-monitoreo-diario-a-hortalizas-tras-reapertura-de-bocatomas/2026-12-26/192425.html",
+   "publicado": "2026-12-26T22:24:25Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "5a8528ed7dbb92d4",
+   "titulo": "Gobierno responde a propuesta de Boric por emergencia de Los Bronces y cuestiona gestión de su administración",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOak1OdlNBZDNBa3Y4b0NvemVER1FUeDg5bEctV0g0ZzZfbGFCWFVFbTVtXzFpd0NnWTVWR3c5WEVwU2dGc1V2Uk8xQUFmdU1RWEd3TjJpclBGLWVWeGR4ZmY3QmUtZVhjSFVNQ1RIZHlJYTJhS1NxTGlIbTVDSnRxdlRiOVlyR0YtRW9Gbk9kQi1vRmU1azlZcVFNUE9vVnpsOUhkMURESUNLOGJLSDAtbjNraFlTMm05TElyU29JY1NaWkFO",
+   "publicado": "2026-12-26T22:19:21Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ae1d0c40a31bbd7b",
+   "titulo": "SMA extiende paralización de Los Bronces hasta el 15 de enero: \"La empresa no ha dado las garantías\"",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZzdvYm1Qd3pPTVJ4bTR0TzlWM2otemhwdXNEQTM4VG1PeGJsc0p5WGt2aWU2bTN1SnZuOXNnWlRnZW4wZVJCUG5zTDBuM1c3SG1CWlhzcmVtNldPQ09tNEVRQVA5Ynh1Y3VodnJqTmNMYmoxWXBjdTM1Snk2c3o1WGFYb09mV1J4VW80Y0RVN2VIUl9wUFhhRW5FQm9IOFo3TTZrd0tIeWotSGg0NVlzVnR2UFlGLVZWTmtueEUxQUJsYWk3RlROY1BLN2lzaXdaOEVLSmpOM1FXYnVzNnZQZndnd0JrWmVMVGhWci10YzhtVUx3dDVoMERYb3RSUDNSd2lGalV5TEZBZmZT",
+   "publicado": "2026-12-26T22:19:02Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e52195744af492f1",
+   "titulo": "Los Bronces y crisis del río Mapocho: extienden paralización de la mina hasta el 15 de enero",
+   "medio": "Ex-ante",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15aEFsN0MzMkVOMmFrUmRGVUhSdmJXeUd5dmdTb0ZGQm83NHl4RjRQZGNyTFNRVmttUnpaMTNSRlVjNGFiSTBVN0lQTXpaNEUtYkdXT05xWEdfeloyRC1CODlzMDZnT0dfTXM4a2hfVkdERDVM",
+   "publicado": "2026-12-26T22:09:40Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "63699f2d50070b3f",
+   "titulo": "Tras autorización del Tribunal Ambiental, SMA extiende hasta el 15 de enero la paralización de Los Bronces",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNFVMNzI0MmQweXc2N244WVNYa3hKTnFSemoxdm5iT1VScjdVdEc4UTBVQXlxRzFUS0J0SHVIeEE0bHBKRzk4LU13Q1NtRzNTNkZLM0FmMTdYenBzZDNaRVViejFKZ2xwZ0Q0eFNLNDdiT3RPWVNobnVNRndWSGJVX0puekFPZ2pVRVB1OVpXeDNydUFIeS1SQ0NiNW1WLVJ0SWltUVViMEVlcWU5c3d6WW1YV3ppX3A1RXFyb2VLWlhaRnB5Z3VvRU1mTlRic0N6M2l3c2dHbGk5NWlMZUhiVldELVYteVlM",
+   "publicado": "2026-12-26T21:57:29Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "188c15fce26ea556",
+   "titulo": "Ex presidente Boric llamó a Kast por crisis de Los Bronces: entregó propuesta para enfrentar la emergencia",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaEVMcWdQcFZkTkpNSXI2UGFJdXczUVZsejJ6SmpReVFGMFMwYm43UnMxdlRQdUhzRHNveVh3cDRMbGRscG5jQzdYSGhwWlYyd1JYUDBVUUNjbVJxbzJGU28tMW1UbjVDMFZPdFZyUzBMVzZhekdJRlBDYmVvWXRqb2pPa0JsUTY4WTFOOVZzZEYyei04Mklyd1RhcHE0cWpINHNMRFQybXJIdTJPX2I5OWtvNF9RMWFDVHVkYURuUUNUc2w4",
+   "publicado": "2026-12-26T21:54:09Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "73eaf950f87f5bc2",
+   "titulo": "Extienden hasta el 15 de enero la paralización de la faena Los Bronces tras contaminación en Río Mapocho",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/extienden-hasta-el-15-de-enero-la-paralizacion-de-la-faena-los-bronces-tras-contaminacion-en-rio-mapocho/",
+   "publicado": "2026-12-26T21:45:38Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "33a1d08da6ec1753",
+   "titulo": "Los Bronces: Boric entregó a Kast una serie de propuestas para enfrentar la emergencia ambiental",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/gabriel-boric/los-bronces-boric-entrego-a-kast-una-serie-de-propuestas-para-enfrentar/2026-12-26/181346.html",
+   "publicado": "2026-12-26T21:13:46Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0583ca8185277700",
+   "titulo": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/",
+   "publicado": "2026-12-26T21:00:00Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "265121f2fea35769",
+   "titulo": "Boric entrega propuestas a Presidente Kast para enfrentar emergencia ambiental por derrames de Los Bronces",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzh6NTFTVG9KVDlGS1B0TmxuYjlUcEw5X1gyYW1qSUpkRjRWVjVoOXR2dWF0Sjh6OV9MTTBXMGxiT05sZXh1dUQ0RnBwa3lrVUJIellXN3loX1JYeHNBb0NxeUU5aTF3cTgyempNdW9QeWF6aTMxR2QzekpZSWJtM2YxXzlYNjd5OWlPSUgydlhQT2dHSll5S1dfbnlvaTVqTWNpZ0NkTmlfVDMzVDNjdDI4VTg5X0MzTUdaMUtSc0d1NEhsTmdvRlprZDJudUh4enRnbmJ6NWRPQdIB7gFBVV95cUxNMGJjMVF3bVJ2YzJXYnZpdmhnd05iWWNPajNZTlB5bHhPT1J2RDU0T0Zsc0JPd1pBdTZTODZ1WVloRzl5ZENKcnJhZ1EwRGduZE12dFpXM3BhWUlzUzVYWFZQdFJwU04tcjZMQ3A0QkNfeTNXQ0docl9oZ0huYWZva3RFdEItc21jdWJ4THVGZXVyVTI3Z3FpZXJFcDlyQUxTMmFudlhETC1WS0VRUzBkRi0yOG1DOFY2ekV0SWFHWEtCNU0xcE9sZGVIaVlLbnBoUWRzM3JfaDMwdnpCdlNLeXNLSjV3QzBvU0tYdnZR",
+   "publicado": "2026-12-26T20:57:08Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "7d513f3d89b5105e",
+   "titulo": "Evaluar Estado de Catástrofe y compensaciones: Gabriel Boric contactó a Presidente Kast ante contaminación del río Mapocho",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/26/evaluar-estado-de-catastrofe-y-compensaciones-gabriel-boric-contacto-a-presidente-kast-para-apoyar-en-catastrofe-del-mapocho/",
+   "publicado": "2026-12-26T20:52:21Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "e4d6bdb4ed5ccbec",
    "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
    "medio": "Diario y Radio Universidad de Chile",
@@ -18,6 +209,16 @@
    "publicado": "2026-12-26T20:19:03Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "32c1d9ffdeb6e0b2",
+   "titulo": "Gabriel Boric contacta al Presidente Kast y le entrega una propuesta de medidas para enfrentar los derrames de Los Bronces",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcTFvMDVXRFdjNHpHN3k2NElIM09UVEtSRDI5OUdmVXF5MlFrWFhqQjFVendJaUJpeGVQdFBPeWp4ZnVlVDRic2NTaW94Y1NMUzdpRXB2WUFTR1hBVFI5d21QdENRSEhDbjdlbFNHR3MxdWFrM2xMRk9OX2FnX05CZTRwbkQ2Z1ZCLWVjVjZrczVVY3F1SklzXzR0dVotNUxsalE4eTM1cmpXbXVyZnJISDVHSWxwLXp2YS1XVE0xZ1BGT1NQT1ZyWFR4enFXUGFnSjlydHF5Q1RvX0ZDUHU5WFZTT3E4NUNGNFpGOFFQekhWaEJ1NXRfS2t6bnRSSEE",
+   "publicado": "2026-12-26T20:17:19Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -220,6 +421,16 @@
    "publicado": "2026-12-26T16:34:45Z",
    "categorias": [
     "alimentacion"
+   ]
+  },
+  {
+   "id": "be89d9be6496d7dd",
+   "titulo": "Pulso Ciudadano: Un 66% evalúa de forma “mala o muy mala” cómo el Gobierno ha enfrentado la emergencia por Los Bronces y solo un 13% la evalúa bien",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUUY0bXVNQ3dteGRfbnJiNWdRUDdHdjl4cTBVdGc2dWd1eVFhQ09rbENYemYtYlZDdmJYMHE5WXFmby1VVFlkWmUxSy1Wbk5LMlhMT3pZSjBiaFZuNXJVQkxud3RPODlicFJOakNFcUNwcnVwRUg4dzdaYlI5RUR4R1lhM3V5WFZiWVNXUWhDQWJEbmtpUzRTTUd2VmltSXp3cDVMZ0p3OWhsd01QaFBQQ3V2clF0dTV5QUdfR25vdndvRE16d2NtM0hKeFpENC1QYTlidUlQRWk2RFV6c0U1bXFRYmpBaTdkcWxJMHJmSUxldW9UdDhoTGdmS1VBc3pHTUFV",
+   "publicado": "2026-12-26T16:34:23Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -734,6 +945,16 @@
    "publicado": "2026-12-26T12:38:33Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "47e2957e30ac45db",
+   "titulo": "SMA ordenó extender la paralización de Los Bronces hasta el 15 de enero",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-ordeno-extender-la-paralizacion-de-los-bronces-hasta-el-15-de-enero/2026-12-26/093832.html",
+   "publicado": "2026-12-26T12:38:32Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -5939,6 +6160,16 @@
    "categorias": [
     "alimentacion",
     "internacionales"
+   ]
+  },
+  {
+   "id": "1924b919b0c9536f",
+   "titulo": "Confirman que CEO de Anglo American declara como imputado por contaminación al río Mapocho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMWFSTElxay1CUWVwWk1xV0pEVk5zd1d1dFA2ZmU2UkN4YWxOU0lQQ2NJdVRhWTZZNDdndWg5c0Y1dUlRaEF6ZV9laUlNcl8tdVVxQUpzcUIyOG5adWtSakl4WDdsTWhfUEpnTkk0Q2hNUE5YZWlNOVVyZE0xTVBwUFdMNDJ2czlXcFdfUWYwM0txN1p0NFZhalFYdER2c3lob3BFOGFVSmgtVmkzMEpkbEcyV3Uyc1JXTDVZSA",
+   "publicado": "2026-12-23T13:04:00Z",
+   "categorias": [
+    "legales"
    ]
   },
   {
