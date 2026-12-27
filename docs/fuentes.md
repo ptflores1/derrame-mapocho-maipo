@@ -256,3 +256,18 @@ Pendiente de revisión:
 - Marcha del 27: sin cifra de asistentes ni balance de cierre. Se anunciaron nuevas manifestaciones para el 28.
 
 No se pudo abrir (fuera de la red permitida de la sesión): soychile.cl, radiopaulina.cl y eldinamo.cl.
+
+## Actualización del 27-12-2026 (17:35 de Chile)
+Agregado, con las notas abiertas: declaraciones de la ministra de Salud sobre las lechugas y la norma de riego (La Tercera;
+cronología y respuesta en la línea de tiempo) y la cifra de unos 4.000 asistentes a la marcha (BioBioChile, que no dice
+quién la estimó). Alimentos, gráficos y portada sin cambios: no se encontraron mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- Proyecto del diputado Francisco Orrego (RN) para eliminar el descuento de 25% en multas ambientales gravísimas o por
+  reincidencia: CNN Chile se abrió, pero no da la fecha de presentación (un resultado de búsqueda apunta al 23-12).
+- Alerta sanitaria pedida por alcaldes de San Antonio: sigue sin fuente abierta; las notas encontradas la atribuyen al
+  gobernador Mundaca, ya publicado.
+- Incidentes al cierre de la marcha: sin balance de detenidos.
+
+No se pudo abrir: theclinic.cl (HTTP 403), y elmostrador.cl, auroranoticias.cl, concierto.cl y g5noticias.cl (fuera de la
+red permitida de la sesión).

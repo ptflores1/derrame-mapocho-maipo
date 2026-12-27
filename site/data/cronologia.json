@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:30:00-03:00",
+ "actualizado": "2026-12-27T17:35:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1651,11 +1651,27 @@
    ]
   },
   {
+   "id": "2026-12-27-salud-norma-riego",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "La ministra de Salud defiende el levantamiento de la restricción a las lechugas",
+   "descripcion": "May Chomali sostuvo que el agua del Mapocho no tiene hoy más cobre ni manganeso que su nivel histórico. Según la ministra, la norma de riego, de 1987, es referencial y no se cumple desde hace al menos 10 años, por lo que habrá que cambiarla o dejar de cultivar junto al río. También reconoció que las comunicaciones del Gobierno el primer día pueden no haber sido las mejores.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministra Chomali por venta de lechugas: \"El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente\"",
+     "url": "https://www.latercera.com/nacional/noticia/ministra-chomali-por-venta-lechugas-el-agua-no-tiene-mas-cobre-ni-manganeso-que-lo-que-ha-tenido-historicamente/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-27-marchas-mapocho",
    "fecha": "2026-12-27",
    "hora": null,
    "titulo": "Marchas en Santiago por el río Mapocho",
-   "descripcion": "Una ciclomarcha y una marcha familiar salieron desde Plaza Baquedano. Los manifestantes responsabilizan a Anglo American y critican la respuesta del Gobierno; según Meganoticias, piden el cierre indefinido de la mina.",
+   "descripcion": "Una ciclomarcha y una marcha familiar salieron desde Plaza Baquedano. Los manifestantes responsabilizan a Anglo American y critican la respuesta del Gobierno; según Meganoticias, piden el cierre indefinido de la mina. BioBioChile informó cerca de 4.000 asistentes y que la marcha fue en su mayoría sin desmanes, salvo un grupo muy reducido que Carabineros controló en Alameda con Ahumada.",
    "tipo": "ambiente",
    "estado": "confirmado",
    "fuentes": [
@@ -1668,6 +1684,11 @@
      "medio": "Meganoticias",
      "titulo": "\"El agua es vida\": Masiva manifestación por avenida Santa María por derrame minero en el río Mapocho",
      "url": "https://www.meganoticias.cl/nacional/539568-masiva-manifestacion-por-avenida-santa-maria-derrame-minero-rio-mapocho-27-12-2026.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Marcha autorizada contra Anglo American reúne a cerca de 4.000 personas en la capital",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/27/marcha-autorizada-contra-anglo-american-reune-a-cerca-de-4-000-personas-en-la-capital.shtml"
     }
    ]
   },

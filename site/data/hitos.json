@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:30:00-03:00",
+ "actualizado": "2026-12-27T17:35:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -804,6 +804,11 @@
      "medio": "Meganoticias",
      "titulo": "\"El agua es vida\": Masiva manifestación por avenida Santa María por derrame minero en el río Mapocho",
      "url": "https://www.meganoticias.cl/nacional/539568-masiva-manifestacion-por-avenida-santa-maria-derrame-minero-rio-mapocho-27-12-2026.html"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Marcha autorizada contra Anglo American reúne a cerca de 4.000 personas en la capital",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/27/marcha-autorizada-contra-anglo-american-reune-a-cerca-de-4-000-personas-en-la-capital.shtml"
     }
    ]
   }
@@ -876,6 +881,20 @@
      "medio": "La Tercera",
      "titulo": "SMA bajo presión: los 16 días que tardó en intensificar las medidas",
      "url": "https://www.latercera.com/nacional/noticia/sma-bajo-presion-los-16-dias-que-tardo-en-intensificar-las-medidas-para-paralizar-los-bronces-ante-evidente-riesgo-de-descargas/"
+    }
+   ]
+  },
+  {
+   "id": "r-chomali27",
+   "fecha": "2026-12-27",
+   "quien": "May Chomali, ministra de Salud",
+   "titulo": "“El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente”",
+   "descripcion": "Defiende que se volviera a permitir la venta de lechugas y califica de referencial la norma de riego. Admite posibles fallas en la comunicación del primer día.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministra Chomali por venta de lechugas: \"El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente\"",
+     "url": "https://www.latercera.com/nacional/noticia/ministra-chomali-por-venta-lechugas-el-agua-no-tiene-mas-cobre-ni-manganeso-que-lo-que-ha-tenido-historicamente/"
     }
    ]
   }
