@@ -1,6 +1,26 @@
 {
  "noticias": [
   {
+   "id": "cc4ff3a71219c2ad",
+   "titulo": "Joven crea web para identificar alimentos seguros tras contaminación del Mapocho",
+   "medio": "Diario El Centro",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbG1ydWVnNklCNEF3ODEzR2o3REUtUjVNVHQ5bUwwWjRURF9BM3VPUXp3Yk9WVHVkWEtUSkVGRjdnSjItTjNVZTh6Zk5SaDJYWVIzY3o1ZklvM19IYmhPX2FRMXE3VjIxSVRpdm9fUWJDQmE0Nnc5MWI1WkF5YUR4Z21SZzhOeVJBVzVBVXZRVlhLWnFIM05tMVpKZG5oOVZWR2M2NjlpZ01FOElELWp5d0VzOVJ2bWhzTU9tU1lpbw",
+   "publicado": "2026-12-27T00:45:11Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "45cb43bbb9430362",
+   "titulo": "“Debemos responder con hechos concretos”: Anglo American anuncia avances en compensaciones por derrames",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUFiS051bW5PWFNadHNxLWNWX3lCaXpLMEdVRkFLelpkSzkwVmVwRkNQR01YQnVlNV9ZdTRyc1N2dWpSUUtWZHc4cFhrc1plVi1Sa2FxTjNpcUc2R2xVNmhRVllSTFlaMDV3ZEhiR0FpOGpRVGNHaTQ1VjRIUzZTeWpEenhlNTdiNE9KYk9CMlg4QjludDdGYXNRRFlfNkFqR21KaXl6RDY5S2Y4c0hTd1ppaw",
+   "publicado": "2026-12-27T00:23:47Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "8639dcf21f2b695d",
    "titulo": "Lo Barnechea, Vitacura y Las Condes presentan querella criminal contra Anglo American por la contaminación del Mapocho",
    "medio": "Chicureo Hoy",
