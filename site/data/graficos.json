@@ -271,6 +271,18 @@
    "texto": "Es unas 3 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,693.",
    "url": "https://www.latercera.com/nacional/noticia/contaminacion-del-mapocho-gobierno-destaca-baja-de-manganeso-libera-venta-de-lechugas-y-condiciona-operacion-de-los-bronces/",
    "medio": "La Tercera"
+  },
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.47,
+   "unidad": "mg/L",
+   "fecha": "2026-12-27",
+   "fecha_es": "medida",
+   "punto": "Río Mapocho, captación de San Enrique, 7:00",
+   "quien": "Gobierno",
+   "texto": "Es unas 2,4 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,601.",
+   "url": "https://www.latercera.com/nacional/noticia/los-bronces-niveles-del-agua-permitiria-procesarla-y-gobierno-presiona-a-minera-por-remediacion-a-corto-plazo/",
+   "medio": "La Tercera"
   }
  ],
  "reporte_oficial": {

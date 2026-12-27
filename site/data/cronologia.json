@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T09:40:00-03:00",
+ "actualizado": "2026-12-27T13:30:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1377,6 +1377,27 @@
    ]
   },
   {
+   "id": "2026-12-26-puesto-mando",
+   "fecha": "2026-12-26",
+   "hora": null,
+   "titulo": "El Gobierno instala un puesto de mando en Los Bronces",
+   "descripcion": "Con apoyo del Ejército, quedó operativo un campamento base en la faena para que Sernageomin, la SMA, Salud y otros organismos coordinen el trabajo en terreno.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "24horas",
+     "titulo": "Ejército instala puesto de mando en Los Bronces: base ya está operativa para coordinar emergencia ambiental",
+     "url": "https://www.24horas.cl/actualidad/nacional/ejercito-instala-puesto-de-mando-en-los-bronces-base-ya-esta-operativa"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: niveles del agua permitiría procesarla y gobierno presiona a minera por remediación a corto plazo",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-niveles-del-agua-permitiria-procesarla-y-gobierno-presiona-a-minera-por-remediacion-a-corto-plazo/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-26-tranque-perez-caldera",
    "fecha": "2026-12-26",
    "hora": null,
@@ -1592,7 +1613,7 @@
    "fecha": "2026-12-26",
    "hora": null,
    "titulo": "La paralización de Los Bronces se extiende hasta el 15 de enero",
-   "descripcion": "El Segundo Tribunal Ambiental autorizó a la SMA a renovarla, por un plazo menor que los 30 días pedidos. La medida anterior vencía el lunes 28. Según el superintendente, incumplirla sería un delito.",
+   "descripcion": "El Segundo Tribunal Ambiental autorizó a la SMA a renovarla, por un plazo menor que los 30 días pedidos. La medida anterior vencía el lunes 28. Según el superintendente, incumplirla sería un delito. Según CNN Chile, la SMA además analiza si debe reformular los cargos contra la empresa; aún no lo ha decidido.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [
@@ -1605,6 +1626,69 @@
      "medio": "Chilevisión",
      "titulo": "Tras solicitud de la SMA: Segundo Tribunal Ambiental renueva paralización de Los Bronces hasta el 15 de enero",
      "url": "https://www.chilevision.cl/noticias/nacional/tras-solicitud-de-la-sma-segundo-tribunal-ambiental-renueva-paralizacion-de-los-bronces-hasta-el-15-de-enero/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "SMA evalúa reformular cargos contra Anglo American por Los Bronces",
+     "url": "https://www.cnnchile.com/pais/sma-evalua-reformular-cargos-contra-anglo-american-por-los-bronces-e-ibarra-afirma-es-la-crisis-ambiental-mas-grande-en-la-historia-de-la-sma/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-acuerdo-codelco",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "El ministro de Minería dice que habrá que revisar el acuerdo Codelco–Anglo American",
+   "descripcion": "Daniel Mas señaló que se tendrá que revisar la situación del acuerdo entre ambas empresas, pero después de atender la urgencia del agua potable, el riego y la limpieza del Mapocho. No anunció una decisión.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Mas evalúa \"revisar\" acuerdo entre Codelco y Anglo American ante posibles sanciones a Los Bronces",
+     "url": "https://www.latercera.com/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-marchas-mapocho",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "Marchas en Santiago por el río Mapocho",
+   "descripcion": "Una ciclomarcha y una marcha familiar salieron desde Plaza Baquedano. Los manifestantes responsabilizan a Anglo American y critican la respuesta del Gobierno; según Meganoticias, piden el cierre indefinido de la mina.",
+   "tipo": "ambiente",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Ciclistas y familias marchan en Santiago contra la contaminación del río Mapocho",
+     "url": "https://www.cooperativa.cl/noticias/pais/manifestaciones/ciclistas-y-familias-marchan-en-santiago-contra-la-contaminacion-del-rio/2026-12-27/121812.html"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "\"El agua es vida\": Masiva manifestación por avenida Santa María por derrame minero en el río Mapocho",
+     "url": "https://www.meganoticias.cl/nacional/539568-masiva-manifestacion-por-avenida-santa-maria-derrame-minero-rio-mapocho-27-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-balance-manganeso",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "El Gobierno informa 0,470 mg/L de manganeso en San Enrique y ninguna descarga nueva",
+   "descripcion": "La medición de las 7:00 baja desde 0,601 el día anterior, aunque sigue sobre el límite de riego de 0,2 mg/L. Según el ministro de Minería, con esa tendencia disminuye el riesgo de racionamiento. El Gobierno sostiene que el agua potable de Aguas Andinas ha sido segura desde el primer día y exige a la empresa aplicar de inmediato las remediaciones de corto plazo.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: niveles del agua permitiría procesarla y gobierno presiona a minera por remediación a corto plazo",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-niveles-del-agua-permitiria-procesarla-y-gobierno-presiona-a-minera-por-remediacion-a-corto-plazo/"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml"
     }
    ]
   }

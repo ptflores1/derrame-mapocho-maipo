@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T09:40:00-03:00",
+ "actualizado": "2026-12-27T13:30:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -785,6 +785,25 @@
      "medio": "Cooperativa",
      "titulo": "Crisis del Mapocho: Reapertura de bocatomas motivó protesta afuera de La Moneda",
      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/crisis-del-mapocho-reapertura-de-bocatomas-motivo-protesta-afuera-de-la/2026-12-26/222120.html"
+    }
+   ]
+  },
+  {
+   "id": "c-marchas",
+   "fecha": "2026-12-27",
+   "quien": "Participantes de las marchas por el Mapocho",
+   "titulo": "“El agua es vida”",
+   "descripcion": "Responsabilizan a Anglo American y critican el manejo del Gobierno. El Gobierno sostiene que el agua potable es segura y que no hay nuevas descargas.",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Ciclistas y familias marchan en Santiago contra la contaminación del río Mapocho",
+     "url": "https://www.cooperativa.cl/noticias/pais/manifestaciones/ciclistas-y-familias-marchan-en-santiago-contra-la-contaminacion-del-rio/2026-12-27/121812.html"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "\"El agua es vida\": Masiva manifestación por avenida Santa María por derrame minero en el río Mapocho",
+     "url": "https://www.meganoticias.cl/nacional/539568-masiva-manifestacion-por-avenida-santa-maria-derrame-minero-rio-mapocho-27-12-2026.html"
     }
    ]
   }

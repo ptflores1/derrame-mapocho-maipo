@@ -238,3 +238,21 @@ Pendiente de revisión:
 
 No se pudo abrir: gob.cl/reportemapocho (HTTP 403); canal9.cl, elproa.cl e insularfm.cl (fuera de la red permitida de la
 sesión).
+
+## Actualización del 27-12-2026 (13:30 de Chile)
+Agregado, con las notas abiertas: balance del Gobierno con 0,470 mg/L de manganeso en San Enrique (La Tercera y BioBioChile;
+cronología y gráficos), marchas en Santiago (Cooperativa y Meganoticias; también como crítica en la línea de tiempo), puesto
+de mando en Los Bronces (24horas), revisión futura del acuerdo Codelco–Anglo American (La Tercera) y análisis de la SMA sobre
+reformular cargos (CNN Chile, sin fecha visible; sumado al hecho del 26). Alimentos sin cambios: no se encontraron avisos
+nuevos. La réplica del Gobierno a las propuestas de Boric ya estaba en la cronología.
+
+Pendiente de revisión:
+- APR Cuncumén: el ministro de Obras Públicas habría comparado 1,32 de manganeso con 1,49 en 2017 y 1,48 en 2018 (La
+  Tercera, 27-12). La nota no fija unidad ni tipo de muestra; no se publicó.
+- Ocupación de las piscinas (60%, unos 34.000 m³) y del tranque Pérez Caldera (87%): los porcentajes del tranque siguen
+  contradiciéndose; no se publicaron.
+- Ocho pequeños agricultores afectados por los cinco días sin riego (BioBioChile): no calza en alcance con otras cifras.
+- Exigencia de alerta sanitaria atribuida a alcaldes de San Antonio (SoyChile): no se pudo abrir.
+- Marcha del 27: sin cifra de asistentes ni balance de cierre. Se anunciaron nuevas manifestaciones para el 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): soychile.cl, radiopaulina.cl y eldinamo.cl.
