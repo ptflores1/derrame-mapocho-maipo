@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T21:35:00-03:00",
+ "actualizado": "2026-12-28T01:34:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1736,6 +1736,32 @@
      "medio": "BioBioChile",
      "titulo": "Gobierno por Los Bronces: No hay nuevas descargas y agua \"continúa siendo segura, desde el día 1\"",
      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-kast-comite",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "Kast responsabiliza a Anglo American y mantiene el despliegue hasta que pasen los deshielos",
+   "descripcion": "Tras un nuevo comité de emergencia en La Moneda, el Presidente sostuvo que la responsable de la crisis es la empresa. Señaló que el Gobierno seguirá desplegado hasta que quede atrás el riesgo de los deshielos, que se prevé para fines de enero, y rechazó el aprovechamiento político de la crisis, sin nombrar a nadie.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Derrame: Kast rechaza \"aprovechamiento político de una crisis tan grave\"",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrame-kast-rechaza-aprovechamiento-politico-de-una-crisis-tan-grave/2026-12-27/221912.html"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "Presidente Kast realiza balance por emergencia ambiental y culpa a minera",
+     "url": "https://www.meganoticias.cl/nacional/539590-presidente-jose-antonio-kast-culpa-anglo-american-derrame-contaminacion-rio-mapocho-27-12-2026.html"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Los Bronces: Kast extiende despliegue ante la emergencia y gobierno presiona a Anglo por compensaciones a los afectados",
+     "url": "https://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
     }
    ]
   }

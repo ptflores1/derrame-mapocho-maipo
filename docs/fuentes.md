@@ -1,5 +1,14 @@
 # Notas de verificación
 
+## Actualización del 28-12-2026 (01:34 de Chile)
+Agregado a la cronología: balance del presidente Kast tras el comité de emergencia del 27 en la noche (Cooperativa,
+Meganoticias y Diario Financiero, abiertas). Alimentos, línea de tiempo, gráficos y portada: sin cambios.
+
+Pendiente de revisión:
+- Alcaldes de San Antonio, Cartagena y Santo Domingo pidiendo alerta sanitaria por el Maipo (27-12): solo visto en un resumen de búsqueda.
+
+No se pudo abrir (fuera de la red permitida de la sesión): www.elmostrador.cl, www.concierto.cl, www.pauta.cl, g5noticias.cl y puranoticia.pnt.cl.
+
 ## Actualización del 26-12-2026 (21:40 de Chile)
 Agregado: renovación de la paralización hasta el 15-01 (La Tercera y Chilevisión), escrito de Anglo American del 22-12
 contra las cautelares del CDE (CNN Chile, que cita a La Tercera), clarificador y bombeo en la mina (La Tercera) y
