@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:34:00-03:00",
+ "actualizado": "2026-12-28T09:45:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -656,6 +656,27 @@
      "medio": "La Tercera",
      "titulo": "Corte de San Miguel declara admisible recurso contra Anglo American y decidirá eventual cierre de faenas mineras de Los Bronces",
      "url": "https://www.latercera.com/nacional/noticia/corte-de-san-miguel-declara-admisible-recurso-contra-anglo-american-y-decidira-eventual-cierre-de-faenas-mineras-de-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-equipo-fiscalia",
+   "fecha": "2026-12-21",
+   "hora": null,
+   "titulo": "La Fiscalía forma un equipo especializado para investigar las descargas",
+   "descripcion": "El fiscal nacional, Ángel Valencia, anunció un equipo que reforzará la investigación penal con fiscales traídos de regiones. Según 24Horas, lo dirige la fiscal Lorena Parra y su foco es esclarecer por qué ocurrieron las descargas.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American en la mira: Fiscalía conforma equipo especializado para indagar contaminación del río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-en-la-mira-fiscalia-conforma-equipo-especializado-para-indagar-contaminacion-del-rio-mapocho/"
+    },
+    {
+     "medio": "24Horas",
+     "titulo": "Crisis en río Mapocho: Fiscalía crea equipo especializado para indagar derrames de Anglo American",
+     "url": "https://www.24horas.cl/actualidad/nacional/rio-mapocho-fiscalia-equipo-especializado-derrames-anglo-american"
     }
    ]
   },
@@ -1762,6 +1783,22 @@
      "medio": "Diario Financiero",
      "titulo": "Los Bronces: Kast extiende despliegue ante la emergencia y gobierno presiona a Anglo por compensaciones a los afectados",
      "url": "https://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-fondos-urgentes",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Anglo American anuncia una primera fase de fondos de ayuda urgente",
+   "descripcion": "La empresa informó que acordó con el ministro de Minería definir cómo entregarlos a personas afectadas, usuarios de agua, agricultores y pequeñas empresas, y para remediar el río en el corto plazo. No dio montos ni fecha. Agregó que está formando un equipo para investigar las causas y que no reanudará la minería hasta que las autoridades aprueben las reparaciones exigidas.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Los Bronces: Anglo anuncia que próximamente detallará entrega de fondos a afectados y asegura avances contra derrames",
+     "url": "https://www.df.cl/empresas/medio-ambiente/anglo-asegura-que-proximamente-entregaran-detalles-de-la-primera-fase-de"
     }
    ]
   }

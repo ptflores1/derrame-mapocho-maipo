@@ -310,3 +310,16 @@ Pendiente de revisión:
 
 No se pudo abrir: cronicadigital.cl, elciudadano.com y adprensa.cl (fuera de la red permitida de la sesión) y
 gob.cl/reportemapocho (HTTP 403).
+
+## Actualización del 28-12-2026 (09:45 de Chile)
+Agregado, con las notas abiertas: anuncio de Anglo American sobre una primera fase de fondos de ayuda urgente (Diario
+Financiero, 28-12) y el equipo especializado de la Fiscalía, que faltaba (La Tercera, 21-12, y 24Horas, 22-12). Alimentos,
+línea de tiempo, gráficos y portada sin cambios: no se encontraron mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- Recurso de protección de OLCA contra el Minsal y la DGA por la reapertura de las bocatomas: sigue sin fuente abierta.
+- Primera sesión e invitados de la comisión investigadora de la Cámara: camara.cl no abrió y las fechas no coinciden.
+- Convocatorias de protesta atribuidas a Modatima (El Ciudadano): no se abrió; no se publicó.
+
+No se pudo abrir: gob.cl/reportemapocho (HTTP 403); auroranoticias.cl, olca.cl, camara.cl, businessday.co.za y
+nuevopoder.cl (fuera de la red permitida de la sesión).
