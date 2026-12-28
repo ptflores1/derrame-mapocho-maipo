@@ -271,3 +271,21 @@ Pendiente de revisión:
 
 No se pudo abrir: theclinic.cl (HTTP 403), y elmostrador.cl, auroranoticias.cl, concierto.cl y g5noticias.cl (fuera de la
 red permitida de la sesión).
+
+## Actualización del 27-12-2026 (21:35 de Chile)
+Agregado, con las notas abiertas: moción para quitar el descuento de 25% en multas ambientales gravísimas o por reincidencia
+(Cooperativa y 24horas; cronología) y el dicho del ministro de Minería sobre la capacidad actual ante un deshielo como el del
+19-12 (La Tercera; sumado al hecho del balance del 27). Corregido: la cifra de unos 4.000 asistentes a la marcha es de
+Carabineros (Cooperativa). Alimentos, línea de tiempo, gráficos y portada sin cambios.
+
+Pendiente de revisión:
+- Fecha de ingreso de la moción: las notas abiertas no la dan; un resultado de búsqueda (g5noticias, no abierto) apunta al 23-12.
+- Bombeo del tranque Pérez Caldera en unos 70 días: visto solo como titular relacionado; no se publicó.
+- Cartagena defiende sus lechugas costinas y dice que en Lo Abarca se riega con pozos y napas (Pauta, AD Prensa, Radio
+  Agricultura): ninguna nota abrió; no se publicó.
+- Ofrecimiento ruso de un producto (Polisorb) como donación (BioBioChile, 26-12, abierta): no evaluado por Salud; no se publicó
+  para que no parezca una indicación.
+- Marcha del 27: sin balance de detenidos.
+
+No se pudo abrir (fuera de la red permitida de la sesión): elmostrador.cl, pauta.cl, adprensa.cl, radioagricultura.cl y
+puranoticia.pnt.cl.

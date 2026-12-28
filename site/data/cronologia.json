@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:35:00-03:00",
+ "actualizado": "2026-12-27T21:35:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1651,6 +1651,27 @@
    ]
   },
   {
+   "id": "2026-12-27-proyecto-rebaja-multas",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "Proponen en el Congreso quitar la rebaja de multas ambientales gravísimas",
+   "descripcion": "Se dio a conocer una moción del diputado Francisco Orrego (RN), respaldada por parlamentarios de RN y Evópoli, para quitar el descuento de 25% por pronto pago en multas de la SMA por infracciones gravísimas o por reincidencia. Fue ingresada al Congreso y no está aprobada; las notas no precisan el día de ingreso.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Proyecto de ley busca eliminar rebaja del 25% en multas de la SMA tras crisis en el río Mapocho",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/proyecto-de-ley-busca-eliminar-rebaja-del-25-en-multas-de-la-sma-tras/2026-12-27/155047.html"
+    },
+    {
+     "medio": "24horas",
+     "titulo": "Tras contaminación del Mapocho: parlamentarios oficialistas proponen eliminar rebaja de multas ambientales por infracciones gravísimas",
+     "url": "https://www.24horas.cl/actualidad/politica/contaminacion-mapocho-parlamentarios-oficialistas-proponen-eliminar-rebaja-multas-ambientales"
+    }
+   ]
+  },
+  {
    "id": "2026-12-27-salud-norma-riego",
    "fecha": "2026-12-27",
    "hora": null,
@@ -1671,7 +1692,7 @@
    "fecha": "2026-12-27",
    "hora": null,
    "titulo": "Marchas en Santiago por el río Mapocho",
-   "descripcion": "Una ciclomarcha y una marcha familiar salieron desde Plaza Baquedano. Los manifestantes responsabilizan a Anglo American y critican la respuesta del Gobierno; según Meganoticias, piden el cierre indefinido de la mina. BioBioChile informó cerca de 4.000 asistentes y que la marcha fue en su mayoría sin desmanes, salvo un grupo muy reducido que Carabineros controló en Alameda con Ahumada.",
+   "descripcion": "Una ciclomarcha y una marcha familiar salieron desde Plaza Baquedano. Los manifestantes responsabilizan a Anglo American y critican la respuesta del Gobierno; según Meganoticias, piden el cierre indefinido de la mina. Carabineros estimó unos 4.000 asistentes. La marcha fue en general sin mayores problemas; después hubo enfrentamientos de encapuchados con la policía en Alameda con Ahumada.",
    "tipo": "ambiente",
    "estado": "confirmado",
    "fuentes": [
@@ -1689,6 +1710,11 @@
      "medio": "BioBioChile",
      "titulo": "Marcha autorizada contra Anglo American reúne a cerca de 4.000 personas en la capital",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/27/marcha-autorizada-contra-anglo-american-reune-a-cerca-de-4-000-personas-en-la-capital.shtml"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Ciclistas y familias marcharon en Santiago contra la contaminación del río Mapocho",
+     "url": "https://www.cooperativa.cl/noticias/pais/manifestaciones/ciclistas-y-familias-marcharon-en-santiago-contra-la-contaminacion-del/2026-12-27/121812.html"
     }
    ]
   },
@@ -1697,7 +1723,7 @@
    "fecha": "2026-12-27",
    "hora": null,
    "titulo": "El Gobierno informa 0,470 mg/L de manganeso en San Enrique y ninguna descarga nueva",
-   "descripcion": "La medición de las 7:00 baja desde 0,601 el día anterior, aunque sigue sobre el límite de riego de 0,2 mg/L. Según el ministro de Minería, con esa tendencia disminuye el riesgo de racionamiento. El Gobierno sostiene que el agua potable de Aguas Andinas ha sido segura desde el primer día y exige a la empresa aplicar de inmediato las remediaciones de corto plazo.",
+   "descripcion": "La medición de las 7:00 baja desde 0,601 el día anterior, aunque sigue sobre el límite de riego de 0,2 mg/L. Según el ministro de Minería, con esa tendencia disminuye el riesgo de racionamiento. El Gobierno sostiene que el agua potable de Aguas Andinas ha sido segura desde el primer día y exige a la empresa aplicar de inmediato las remediaciones de corto plazo. El ministro afirmó además que la infraestructura ya podría procesar sin derrames un deshielo como el del 19 de diciembre, de 5.100 m³ por hora.",
    "tipo": "agua",
    "estado": "confirmado",
    "fuentes": [
