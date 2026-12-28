@@ -323,3 +323,22 @@ Pendiente de revisión:
 
 No se pudo abrir: gob.cl/reportemapocho (HTTP 403); auroranoticias.cl, olca.cl, camara.cl, businessday.co.za y
 nuevopoder.cl (fuera de la red permitida de la sesión).
+
+## Actualización del 28-12-2026 (13:45 de Chile)
+Agregado, con las notas abiertas: vocería de emergencia del 28 (0,391 mg/L de manganeso en San Enrique, riesgo de
+racionamiento, bocatomas, piscinas al 52% y aviso de no tener contacto con el San Francisco, el Mapocho ni los canales;
+BioBioChile, La Tercera y 24horas), agua potable "100% segura" según Salud, recomendación vigente del Colmed sobre verduras
+congeladas (La Tercera), citaciones de la comisión investigadora (La Tercera, 23 y 28-12), dicho de Mas "no creemos que
+llegamos tarde" y comunicado del director ejecutivo global de Anglo American (BioBioChile; sumado al hecho de los fondos).
+
+Pendiente de revisión:
+- Resultados del INTA sobre hortalizas, esperados el miércoles 30: actualizar alimentos y el aviso del Colmed.
+- Comisión investigadora: la primera sesión estaba citada; falta lo que se dijo en ella.
+- Recurso de protección de OLCA contra el Minsal y la DGA: las notas que lo informan siguen sin abrir.
+- Ocho agricultores con alguna afectación según Indap (La Tercera, 28-12): no calza en alcance con otras cifras; no se publicó.
+- Volúmenes de los derrames (unos 5.000 m³ el primero y 55.000 m³ el segundo, La Tercera, 28-12): la nota no dice quién los
+  estima y no son comparables con el cálculo de BioBioChile publicado; no se publicaron.
+- Marcha convocada para el 28: sin balance.
+
+No se pudo abrir (fuera de la red permitida de la sesión): pagina19.cl y radio.uchile.cl. Una dirección de Cooperativa
+respondió 404.

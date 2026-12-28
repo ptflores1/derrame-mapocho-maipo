@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T09:45:00-03:00",
+ "actualizado": "2026-12-28T13:45:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1791,7 +1791,7 @@
    "fecha": "2026-12-28",
    "hora": null,
    "titulo": "Anglo American anuncia una primera fase de fondos de ayuda urgente",
-   "descripcion": "La empresa informó que acordó con el ministro de Minería definir cómo entregarlos a personas afectadas, usuarios de agua, agricultores y pequeñas empresas, y para remediar el río en el corto plazo. No dio montos ni fecha. Agregó que está formando un equipo para investigar las causas y que no reanudará la minería hasta que las autoridades aprueben las reparaciones exigidas.",
+   "descripcion": "La empresa informó que acordó con el ministro de Minería definir cómo entregarlos a personas afectadas, usuarios de agua, agricultores y pequeñas empresas, y para remediar el río en el corto plazo. No dio montos ni fecha. Agregó que está formando un equipo para investigar las causas y que no reanudará la minería hasta que las autoridades aprueben las reparaciones exigidas. En un comunicado, el director ejecutivo global, Duncan Wanblad, dijo que recuperar la confianza requerirá acciones sostenidas y resultados tangibles.",
    "tipo": "empresa",
    "estado": "confirmado",
    "fuentes": [
@@ -1799,6 +1799,79 @@
      "medio": "Diario Financiero",
      "titulo": "Los Bronces: Anglo anuncia que próximamente detallará entrega de fondos a afectados y asegura avances contra derrames",
      "url": "https://www.df.cl/empresas/medio-ambiente/anglo-asegura-que-proximamente-entregaran-detalles-de-la-primera-fase-de"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "CEO de Anglo American dice que están comprometidos a restablecer la confianza tras desastre minero",
+     "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/28/ceo-de-anglo-american-dice-que-estan-comprometidos-a-restablecer-la-confianza-tras-desastre-minero.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-comision-sesion",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "La comisión investigadora de la Cámara fija su primera sesión con ministros",
+   "descripcion": "Para este lunes desde las 13:00 estaban citados autoridades de Interior, Medio Ambiente, Minería, Agricultura y Salud y el gobernador metropolitano, Claudio Orrego. La comisión la preside el diputado Cristián Araya.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministro Mas remarca que crisis del Mapocho “está más estable” y responde por críticas a reacción del Ejecutivo: “No creemos que llegamos tarde”",
+     "url": "https://www.latercera.com/nacional/noticia/ministro-mas-remarca-que-crisis-del-mapocho-esta-mas-estable-y-responde-por-criticas-a-reaccion-del-ejecutivo-no-creemos-que-llegamos-tarde/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Cristián Araya presidirá comisión investigadora por crisis de Los Bronces e instancia determina a sus primeros invitados",
+     "url": "https://www.latercera.com/politica/noticia/cristian-araya-presidira-comision-investigadora-por-crisis-de-los-bronces-e-instancia-determina-a-sus-primeros-invitados/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-colmed-congeladas",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "El Colegio Médico mantiene su recomendación sobre verduras congeladas",
+   "descripcion": "El Colmed de la Región Metropolitana sigue aconsejando que las personas de riesgo, sobre todo embarazadas y lactantes, prefieran verduras congeladas hasta conocer los análisis del INTA, esperados para el miércoles 30. El Gobierno sostiene que el riego es seguro.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Colmed mantiene recomendación de preferir verduras congeladas en la población de riesgo hasta conocer nuevos resultados de análisis",
+     "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+    },
+    {
+     "medio": "24horas",
+     "titulo": "Mas asegura que minera Los Bronces debería resistir nuevos deshielos ante altas temperaturas",
+     "url": "https://www.24horas.cl/actualidad/nacional/mas-asegura-minera-resistir-nuevos-deshielos"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-balance-manganeso",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "El manganeso baja a 0,391 mg/L en San Enrique y el Gobierno ve mínimo el riesgo de racionamiento",
+   "descripcion": "Según la SISS, la medición de las 7:00 quedó por primera vez desde los derrames bajo 0,4 mg/L, aún sobre el límite de riego de 0,2 mg/L. El Gobierno informó que no hubo descargas en 24 horas, aunque sí aportes menores desde la trampa de piedras al estero San Francisco, y que las 19 bocatomas de riego siguen abiertas. Las piscinas de solución ácida estaban al 52%. El Gobierno pide no tener contacto con el agua del San Francisco, el Mapocho ni sus canales.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministro Mas remarca que crisis del Mapocho “está más estable” y responde por críticas a reacción del Ejecutivo: “No creemos que llegamos tarde”",
+     "url": "https://www.latercera.com/nacional/noticia/ministro-mas-remarca-que-crisis-del-mapocho-esta-mas-estable-y-responde-por-criticas-a-reaccion-del-ejecutivo-no-creemos-que-llegamos-tarde/"
+    },
+    {
+     "medio": "24horas",
+     "titulo": "Mas asegura que minera Los Bronces debería resistir nuevos deshielos ante altas temperaturas",
+     "url": "https://www.24horas.cl/actualidad/nacional/mas-asegura-minera-resistir-nuevos-deshielos"
     }
    ]
   }

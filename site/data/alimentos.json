@@ -1,6 +1,19 @@
 {
- "revisado": "2026-12-27T17:35:00-03:00",
+ "revisado": "2026-12-28T13:45:00-03:00",
  "general": [
+  {
+   "quien": "Colegio Médico de la Región Metropolitana (presidenta, Francisca Crispi)",
+   "fecha": "2026-12-28",
+   "zona": "Hortalizas; grupos de riesgo",
+   "texto": "Mantiene la recomendación de que las personas de riesgo, sobre todo embarazadas y lactantes, prefieran verduras congeladas hasta conocer los análisis del INTA, esperados para el miércoles 30.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Colmed mantiene recomendación de preferir verduras congeladas en la población de riesgo hasta conocer nuevos resultados de análisis",
+     "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+    }
+   ]
+  },
   {
    "quien": "Ministerio de Salud",
    "fecha": "2026-12-26",
@@ -201,8 +214,21 @@
    "id": "agua-canales",
    "grupo": "no",
    "nombre": "Agua del río Mapocho y de sus canales",
-   "resumen": "No usarla para beber, cocinar, hacer hielo ni lavar alimentos.",
+   "resumen": "No tener contacto ni usarla para beber, cocinar, hacer hielo o lavar alimentos.",
    "dichos": [
+    {
+     "quien": "Gobierno",
+     "fecha": "2026-12-28",
+     "zona": "Estero San Francisco, río Mapocho y sus canales de regadío",
+     "texto": "Pidió no tener contacto con esas aguas y no usarlas para beber, cocinar, preparar mamaderas o hielo ni lavar alimentos.",
+     "fuentes": [
+      {
+       "medio": "BioBioChile",
+       "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
+       "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+      }
+     ]
+    },
     {
      "quien": "Gobierno de Santiago (Gobierno Regional)",
      "fecha": "2026-12-19",
@@ -245,6 +271,19 @@
    "nombre": "Agua de la llave",
    "resumen": "Se puede tomar, según el Ministerio de Salud.",
    "dichos": [
+    {
+     "quien": "Ministerio de Salud (ministra May Chomali)",
+     "fecha": "2026-12-28",
+     "zona": "Red de agua potable",
+     "texto": "Afirmó que el agua que se está bebiendo es 100% segura.",
+     "fuentes": [
+      {
+       "medio": "24horas",
+       "titulo": "Mas asegura que minera Los Bronces debería resistir nuevos deshielos ante altas temperaturas",
+       "url": "https://www.24horas.cl/actualidad/nacional/mas-asegura-minera-resistir-nuevos-deshielos"
+      }
+     ]
+    },
     {
      "quien": "Ministerio de Salud",
      "fecha": "2026-12-24",
@@ -334,6 +373,19 @@
    "nombre": "Otras verduras y hortalizas a la venta",
    "resumen": "El Gobierno dice que son seguras. El Colegio Médico advierte que faltan mediciones.",
    "dichos": [
+    {
+     "quien": "Colegio Médico de la Región Metropolitana (presidenta, Francisca Crispi)",
+     "fecha": "2026-12-28",
+     "zona": "Hortalizas; grupos de riesgo",
+     "texto": "Mantiene la recomendación de que las personas de riesgo, sobre todo embarazadas y lactantes, prefieran verduras congeladas hasta conocer los análisis del INTA, esperados para el miércoles 30.",
+     "fuentes": [
+      {
+       "medio": "La Tercera",
+       "titulo": "Colmed mantiene recomendación de preferir verduras congeladas en la población de riesgo hasta conocer nuevos resultados de análisis",
+       "url": "https://www.latercera.com/nacional/noticia/colmed-mantiene-recomendacion-de-preferir-verduras-congeladas-en-la-poblacion-de-riesgo-hasta-conocer-nuevos-resultados-de-analisis/"
+      }
+     ]
+    },
     {
      "quien": "Ministerio de Salud (ministra May Chomali)",
      "fecha": "2026-12-22",

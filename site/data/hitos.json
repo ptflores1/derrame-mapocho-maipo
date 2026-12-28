@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:35:00-03:00",
+ "actualizado": "2026-12-28T13:45:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -895,6 +895,20 @@
      "medio": "La Tercera",
      "titulo": "Ministra Chomali por venta de lechugas: \"El agua no tiene más cobre ni manganeso que lo que ha tenido históricamente\"",
      "url": "https://www.latercera.com/nacional/noticia/ministra-chomali-por-venta-lechugas-el-agua-no-tiene-mas-cobre-ni-manganeso-que-lo-que-ha-tenido-historicamente/"
+    }
+   ]
+  },
+  {
+   "id": "r-mas28",
+   "fecha": "2026-12-28",
+   "quien": "Daniel Mas, ministro de Minería",
+   "titulo": "“No creemos que llegamos tarde”",
+   "descripcion": "Defiende la reacción del Ejecutivo y sostiene que la situación está más estable, aunque sigue la emergencia.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministro Mas remarca que crisis del Mapocho “está más estable” y responde por críticas a reacción del Ejecutivo: “No creemos que llegamos tarde”",
+     "url": "https://www.latercera.com/nacional/noticia/ministro-mas-remarca-que-crisis-del-mapocho-esta-mas-estable-y-responde-por-criticas-a-reaccion-del-ejecutivo-no-creemos-que-llegamos-tarde/"
     }
    ]
   }

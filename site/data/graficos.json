@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "metales": {
   "norma": "NCh 1333/1987, requisitos para aguas de riego",
   "ph_minimo": 5.5,
@@ -283,6 +283,18 @@
    "texto": "Es unas 2,4 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,601.",
    "url": "https://www.latercera.com/nacional/noticia/los-bronces-niveles-del-agua-permitiria-procesarla-y-gobierno-presiona-a-minera-por-remediacion-a-corto-plazo/",
    "medio": "La Tercera"
+  },
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.391,
+   "unidad": "mg/L",
+   "fecha": "2026-12-28",
+   "fecha_es": "medida",
+   "punto": "Río Mapocho, captación de San Enrique, 7:00",
+   "quien": "Superintendencia de Servicios Sanitarios, según el Gobierno",
+   "texto": "Es unas 2 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,470.",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml",
+   "medio": "BioBioChile"
   }
  ],
  "reporte_oficial": {
