@@ -298,3 +298,15 @@ Pendiente de revisión:
 
 No se pudo abrir (fuera de la red permitida de la sesión): elmostrador.cl, pauta.cl, adprensa.cl, radioagricultura.cl y
 puranoticia.pnt.cl.
+
+## Revisión del 28-12-2026 (05:35 de Chile)
+Sin cambios en el sitio: las búsquedas y los titulares posteriores al corte anterior no traen hechos nuevos que se
+pudieran comprobar. Se mantienen las fechas de corte.
+
+Pendiente de revisión:
+- Recurso de protección de OLCA contra el Minsal y la DGA por la reapertura de las bocatomas de riego del Mapocho
+  (titular del 27-12 en Crónica Digital; en resultados de búsqueda también AD Prensa, El Ciudadano y Aurora Noticias).
+  Ninguna nota abrió; no se publicó. Falta confirmar fecha de ingreso, tribunal y estado de admisibilidad.
+
+No se pudo abrir: cronicadigital.cl, elciudadano.com y adprensa.cl (fuera de la red permitida de la sesión) y
+gob.cl/reportemapocho (HTTP 403).
