@@ -342,3 +342,21 @@ Pendiente de revisión:
 
 No se pudo abrir (fuera de la red permitida de la sesión): pagina19.cl y radio.uchile.cl. Una dirección de Cooperativa
 respondió 404.
+
+## Actualización del 28-12-2026 (17:32 de Chile)
+Agregado, con las notas abiertas: pedido de estado de catástrofe de Orrego y la oposición (Cooperativa) y respuesta del
+Gobierno (T13; cronología y línea de tiempo); inicio de la comisión investigadora (Cooperativa); municipios como terceros
+coadyuvantes en la demanda del CDE (La Tercera); y aportes menores desde la trampa de piedras (BioBioChile), que corrige el
+hecho del 23, donde quedaba como si ya no llegara nada al estero. Alimentos, gráficos y portada sin cambios.
+
+Pendiente de revisión (conviene que lo vea una persona):
+- BioBioChile (28-12), con reportes de la empresa a la SMA: la filtración al estero San Francisco seguía activa el 24 y el
+  25 (1 L/s, casi 184 mil litros en tres días; 108 mg/L de manganeso en un punto del estero). Sernageomin informó que no hubo
+  derrames entre el 24 y el 27, y la empresa dice que son remanentes del 19. CNN Chile solo reproduce la nota. No se publicó.
+  https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho.shtml
+- Tranque Pérez Caldera (La Tercera, 28-12): 87% según el Gobierno y 64% según la empresa, con bases distintas; dicho de
+  Minería sobre falta de autorización de Sernageomin; retiro que podría extenderse hasta marzo. No se publicó.
+- Exposición del ministro de Minería en la comisión: las notas que la detallan no abrieron.
+- Siguen pendientes: análisis del INTA (miércoles 30) y recurso de protección de OLCA.
+
+No se pudo abrir: theclinic.cl (HTTP 403); eldesconcierto.cl, redimin.cl, mch.cl y pauta.cl (fuera de la red permitida).

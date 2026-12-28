@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:45:00-03:00",
+ "actualizado": "2026-12-28T17:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -811,6 +811,20 @@
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/27/marcha-autorizada-contra-anglo-american-reune-a-cerca-de-4-000-personas-en-la-capital.shtml"
     }
    ]
+  },
+  {
+   "id": "c-catastrofe28",
+   "fecha": "2026-12-28",
+   "quien": "Claudio Orrego y presidentes de partidos de oposición",
+   "titulo": "Piden decretar estado de catástrofe",
+   "descripcion": "Sostienen que daría herramientas para instruir a la empresa. Piden también cuantificar el daño a agricultores y entregar ayuda estatal inmediata, con costo para Anglo American.",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Contaminación del Mapocho: Gore metropolitano y oposición piden decretar estado de catástrofe",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html"
+    }
+   ]
   }
  ],
  "respuestas": [
@@ -909,6 +923,20 @@
      "medio": "La Tercera",
      "titulo": "Ministro Mas remarca que crisis del Mapocho “está más estable” y responde por críticas a reacción del Ejecutivo: “No creemos que llegamos tarde”",
      "url": "https://www.latercera.com/nacional/noticia/ministro-mas-remarca-que-crisis-del-mapocho-esta-mas-estable-y-responde-por-criticas-a-reaccion-del-ejecutivo-no-creemos-que-llegamos-tarde/"
+    }
+   ]
+  },
+  {
+   "id": "r-mas-catastrofe28",
+   "fecha": "2026-12-28",
+   "quien": "Daniel Mas, ministro de Minería",
+   "titulo": "El estado de catástrofe “no aporta la solución”",
+   "descripcion": "Dice que no creen que sea el momento de decretarlo, aunque se evalúa de forma constante.",
+   "fuentes": [
+    {
+     "medio": "T13",
+     "titulo": "Gobierno rechaza declarar estado de catástrofe por contaminación al Mapocho",
+     "url": "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026"
     }
    ]
   }

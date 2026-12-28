@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:45:00-03:00",
+ "actualizado": "2026-12-28T17:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -622,7 +622,7 @@
    "fecha": "2026-12-21",
    "hora": null,
    "titulo": "Gobierno Regional y municipios anuncian acciones legales",
-   "descripcion": "El gobernador Claudio Orrego anunció acciones legales coordinadas del Gobierno Regional y municipios de la región, que hasta entonces sumaban 19 comunas según BioBioChile. Vitacura, Las Condes y Lo Barnechea, y también Santiago, presentaron querellas; Providencia anunció que se sumaría a la de las tres primeras.",
+   "descripcion": "El gobernador Claudio Orrego anunció acciones legales coordinadas del Gobierno Regional y municipios de la región, que hasta entonces sumaban 19 comunas según BioBioChile. Vitacura, Las Condes y Lo Barnechea, y también Santiago, presentaron querellas; Providencia anunció que se sumaría a la de las tres primeras. Según La Tercera (28-12), Las Condes, Vitacura y Lo Barnechea también se sumaron como terceros coadyuvantes a la demanda por daño ambiental del Consejo de Defensa del Estado.",
    "tipo": "justicia",
    "estado": "confirmado",
    "fuentes": [
@@ -640,6 +640,11 @@
      "medio": "La Nación",
      "titulo": "Municipalidad de Santiago se querelló contra Anglo American por daño al río Mapocho",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM0J5V1p3TkViNU9iNy1DaVNlNWl4Nm1KRXUyamJ2ODVjMVE2R0ZPNnVSMFJfbzZ6a3k1Y3VTSTNlRnpVdW1FdjdMVERWQmRkbGJ1MUlsU1lrenpIemYtYW5tWnQ4QXhSQlA4VDFkMUNaZ1FpRjhBSVFjaUFqOVVVaUtVWTZWUWs0c1luRDJoeDFsSXN1c2NVTXNtT0xqc08wSHJuSW1FZEs4Q0xU"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Alcaldes buscan máximas sanciones contra responsables por contaminación del Mapocho y alertan que emergencia ambiental continúa",
+     "url": "https://www.latercera.com/nacional/noticia/alcaldes-buscan-maximas-sanciones-contra-responsables-por-contaminacion-del-mapocho-y-alertan-que-emergencia-ambiental-continua/"
     }
    ]
   },
@@ -880,7 +885,7 @@
    "fecha": "2026-12-23",
    "hora": null,
    "titulo": "Un escurrimiento menor vuelve a llegar al estero San Francisco",
-   "descripcion": "Durante una fiscalización de la SMA se detectó un escurrimiento desde los diques de contención. La empresa lo estimó en cerca de 1 litro por segundo y dice haberlo contenido ese día. El 24, el Gobierno informó que ya no había descargas al estero.",
+   "descripcion": "Durante una fiscalización de la SMA se detectó un escurrimiento desde los diques de contención. La empresa lo estimó en cerca de 1 litro por segundo y dice haberlo contenido ese día. El 24, el Gobierno informó que ya no había descargas al estero. El 28, el Gobierno informó que había aportes menores desde la trampa de piedras al estero.",
    "tipo": "derrame",
    "estado": "confirmado",
    "fuentes": [
@@ -888,6 +893,11 @@
      "medio": "T13",
      "titulo": "Anglo American confirma nueva descarga en Los Bronces el miércoles: Gobierno constató “algunos descubrimientos menores”",
      "url": "https://www.t13.cl/noticia/nacional/anglo-american-identifica-nueva-descarga-bronces-24-12-2026"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
     }
    ]
   },
@@ -1811,8 +1821,8 @@
    "id": "2026-12-28-comision-sesion",
    "fecha": "2026-12-28",
    "hora": null,
-   "titulo": "La comisión investigadora de la Cámara fija su primera sesión con ministros",
-   "descripcion": "Para este lunes desde las 13:00 estaban citados autoridades de Interior, Medio Ambiente, Minería, Agricultura y Salud y el gobernador metropolitano, Claudio Orrego. La comisión la preside el diputado Cristián Araya.",
+   "titulo": "La comisión investigadora de la Cámara inicia su trabajo",
+   "descripcion": "Revisará las acciones y fiscalizaciones del gobierno actual y del anterior. A la primera jornada estaban citados autoridades de Interior, Medio Ambiente, Minería, Agricultura y Salud y el gobernador metropolitano, Claudio Orrego. La preside el diputado Cristián Araya. El diputado César Valenzuela pidió además a la Contraloría un equipo especial que investigue la respuesta de los organismos públicos.",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -1825,6 +1835,32 @@
      "medio": "La Tercera",
      "titulo": "Cristián Araya presidirá comisión investigadora por crisis de Los Bronces e instancia determina a sus primeros invitados",
      "url": "https://www.latercera.com/politica/noticia/cristian-araya-presidira-comision-investigadora-por-crisis-de-los-bronces-e-instancia-determina-a-sus-primeros-invitados/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Contaminación del Mapocho: Comisión especial de la Cámara Baja inició su mandato",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-comision-especial-de-la-camara-baja-inicio-su/2026-12-28/113503.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-catastrofe-descartado",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "El Gobierno no decreta por ahora el estado de catástrofe",
+   "descripcion": "Lo pidieron el gobernador Claudio Orrego y los presidentes de partidos de oposición. El ministro de Minería respondió que aporta control territorial pero no la solución, que no creen que sea el momento y que la medida se sigue evaluando. Según Cooperativa, la oposición descartó además una acusación constitucional contra la ministra del Medio Ambiente.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "Contaminación del Mapocho: Gore metropolitano y oposición piden decretar estado de catástrofe",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Gobierno rechaza declarar estado de catástrofe por contaminación al Mapocho",
+     "url": "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026"
     }
    ]
   },
