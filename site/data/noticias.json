@@ -1,6 +1,16 @@
 {
  "noticias": [
   {
+   "id": "8b65b1dd0c808c41",
+   "titulo": "Chile to review Anglo American and Codelco copper deal after mine spills",
+   "medio": "MiningMX",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR21CcUZEd2Q4YktDM2JBRGVMYUlJdy02LU5EdkdIZDRmejZXMkJ5NmRJUTU4dUZTQTNDWEtlX08tVmRMQ0ZHY04tV2d5NllKVGZmeHhmUms4N3c4aFJ6TGhDRXBuYWR2c1RQWF9FSE91eThJMWhaSWZSdmtzdmRfekFsd2hndw",
+   "publicado": "2026-12-28T07:25:15Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
    "id": "2f1a9ae81dfe95b0",
    "titulo": "Cadem domingo: 89% cree que derrame en el Mapocho era evitable, 82% piensa que Anglo American ocultó información y 76% cree que el Gobierno reaccionó tarde",
    "medio": "G5noticias",
@@ -156,6 +166,16 @@
    "medio": "La Tercera",
    "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-indices-del-agua-permitirian-procesarla-y-afirma-que-se-aleja-probabilidad-de-racionamiento/",
    "publicado": "2026-12-27T23:53:50Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "316525a7bab32d9d",
+   "titulo": "Cerca de 8 mil personas participaron en manifestación en Santiago por derrame y contaminación en el río Mapocho. Hubo canticos contra el Gobierno",
+   "medio": "https://tropicalisima.cl/",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSGpoUFUwa01rSEZYTTB2MVRsYkJIUVhCYW85OV84blJTN1pBY2U2b2k5RmhENnVpUk9ISDNjOTc0d3lkVHhXaWlhZ21GVjVRYjR3V2lPbnh4dVlhcHAwendVRDRZUGtyRkhWenRvNUtNVVRWckVGckM5SGljUXJfcU5wal91S3k0UVEybnloek9ZV3M4WTBHYWQzdkhFN0dnZ1dWenRMYkRHZDE1Z1cwcmpvWnB4cm9JMmRzczZWWVhfYU12NXlqZ0JBMjNVaDdVTmFMVkFUaTRKVDh3Ni14TnZtT09EVVI1T3NQWFFkQXQ4V2Q1ZGRTSUZPRHY3ZmtzYkw4TnpQQ3FQS1J5aGc",
+   "publicado": "2026-12-27T23:45:07Z",
    "categorias": [
     "otras"
    ]
@@ -488,6 +508,16 @@
    "medio": "La Tercera",
    "url": "https://www.latercera.com/nacional/noticia/manifestaciones-por-la-contaminacion-del-rio-mapocho-provocan-desvios-de-transito/",
    "publicado": "2026-12-27T17:48:23Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "92385d6d84d48ddb",
+   "titulo": "Manifestaciones por la contaminación del río Mapocho provocan desvíos de tránsito",
+   "medio": "El Conquistador FM",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTlyb2trckhieEFITEdNMkIzMElRdlNnNnFIZHlvaDNmdGNTeEdaeEs2SFhJQUNDU3B1WnlaWnNnbERxcUd5azAtMmhuZ01jY0EtUGRGVDZmVEtoVGlFd2wtMmVmZXczbXpkdGJxZThpa1Q2MDlsSTB3ZTdrTnEtWFNwTWM1WkdWTzI4Vkd0d2N0VFZBVWd6eGhuQU1Wa3ZVcms2ZnJ4MzBhMlZzMTJnYldqYlRBLVRjWnc",
+   "publicado": "2026-12-27T17:47:55Z",
    "categorias": [
     "otras"
    ]
@@ -2686,6 +2716,16 @@
    "medio": "BioBioChile",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdkRfQ01GUzBRMTIxSHl5NUNDdzRlUEJ6cVZqTGtmME9tY1ZtYVhNOVBIejdGcldGaXdYX2VicmdJa2NST2tlR2p0dHhzakNwS0RPX1poaUloT2xiQVVMaXRrdGV3RHp6QjBZWVBqR0hNREdFaktuRlA0RFpqUjk1UWt3aUhXUExJNGdjdmxLSElqVExrZE1DVDVkS29reGRsOTBKZG1HNkJxSXlfVjhzaHB5T2RKbEZyQlFEakRJUTktZ1VwV01LWUJ0T0hZSzV5VGFYM1JPb1MzV0RRU01yUkRyWEF2dkI3RDNQMTk0U1BKdTRWNm95eTJLR2t0VnYtT2lwWXJ0eTJXQ3ha",
    "publicado": "2026-12-25T21:27:28Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e66dc5fa028f9855",
+   "titulo": "Chile: Environmental Emergency - Los Bronces Mine | Situation Report N°2 (24 December 2026)",
+   "medio": "ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNanFmQ2d1RFRuTzNNMmxISlA3aGhmdzM1RUlkQlNrNm9KRTBvbTVXTFFheU9fQjBXaHNxdlFmNmRRN2JMWGt0R1JILWxSNWJXZFlXdkpSNDlHMUlncng4bnZvU2tndW5sU2s2bHlmbk1LZHNERXh3a3V4Undybk5LQVdzYzdpcEJibWZYZkRZaFluZzNmVFdRMktiY2FjdWEyV0NkTFVDck8tR180Y0hid0VfUTB1aWVGNWZBM2tR",
+   "publicado": "2026-12-25T21:27:05Z",
    "categorias": [
     "otras"
    ]
@@ -7755,6 +7795,16 @@
    "titulo": "CHILE: Environmental Emergency – Los Bronces Mine, Chile",
    "medio": "ReliefWeb",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHo4X3kycWdOc0F0bTFrMkFhWDU4WnpwcGVWSEZoYUFFUWg1N3NLTnZiUVNhWm16VnpRVXpUS3FSX0VmVEcyZHZPQ0dDU3pIZ3V6QkZwRGd3cVpUZXl0Nkw5bVI5cFpKc1NFallXSEtXWXpRb3FqNVdjMDlmTGxvVlRmT3NMMXpsMjlJa3JhOHM",
+   "publicado": "2026-12-22T21:33:36Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2d1e4616e2b9c2b3",
+   "titulo": "Chile: Environmental Emergency - Los Bronces Mine | Situation Report N.º 1 (22 December 2026)",
+   "medio": "ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3Ywc29YTzZZckZGaERxc3ZIUGh6aHMzV2NGejVqT1lPZjQxeC1BZ0kzYk5GdTFXaVEzcV8tMVdfRXB2Z0NmTUpnVy0tWU40YUdJLWRMc1hWRWRZdU1JUFhZUDIybUJlOUZLazlGVVBmbG80TEo3U0N4TEVYMVo1bDhJZF9sRkpVcHMyT2VuZFlseVNZZFExdXBWUVZPSjZVZ0k3eUZEcUd5V09MQ0JJNHpqNzE5MzhMU05yVw",
    "publicado": "2026-12-22T21:33:36Z",
    "categorias": [
     "otras"
