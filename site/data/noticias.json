@@ -1,6 +1,216 @@
 {
  "noticias": [
   {
+   "id": "718a95f228c32170",
+   "titulo": "Anglo American admitió a la SMA que continúa filtrándose ácido al afluente del Mapocho tras falla de barreras",
+   "medio": "Resumen.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1pFNzJGVlRxcGVMdUt5OE1rTHZwNUNFNi1ZOUM3X3pFb3JjTzN1Z3BjVFltaTdPdllBM1F3RVI5U2pEMXh0TkNhTUxzeUdUVTFIYmFONmt2ckVpSXJhSGg5eGM1RzZFSHRIY2tjZVZ2Q0FpUWlPaWRja0xqRHo5bkgwVWZza0tFek5JNzNMYkhlVWltRVNieVBsZmk4NzFRcnRMLVFrSXQ4blNhcnpmRjd1OThkMTBjZXVLTTVqV21kS3Z6LWxYTkVjM2w1eXJDWVh1cA",
+   "publicado": "2026-12-28T19:11:27Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f21d8528a2f51880",
+   "titulo": "Emergencia en Los Bronces: Ministro Mas detalla ante comisión investigadora las medidas adoptadas",
+   "medio": "Minería Chilena",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkFpUDMwYnJwNmt6bzBZeExSMDd0ZFBzMXNjazBQTkJPZXdIdkp6MURpbFJyZmZvMmRfekk2eHBDZElNWFNRVXk5VlJwUmJWbFhyQU93UnVFbUg3bnMwVjdnYXlHQTd4Vm9IQmJIZ0NrZi0ta19LS1J4dk5aQV9UZXNxSXAtZF9yYUw1cWpuM1lEOGxpOXVQRTU4ZlVPeEdvRXo4T1pwRTdfWm85alFGa3c4Q3k0eTQ",
+   "publicado": "2026-12-28T19:09:55Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "128ed2c879892e68",
+   "titulo": "El Especialista Responde - dudas por contaminación del río Mapocho",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOG12WDFNMUpndmNMLVhnYlNDbDVfLXE2QmJqdHBodFcwUTdWTTdlU0J1NHVveERsbWRXTUVRbGlXZ0xaaUhYNVRvb2RYWXFqVUFCMVhkVF9TbW12RFZ3ZWd2R1Z3YkQtUGVjUjRRbmpJN1hManZOMldmNGEtX19kNlYtTFJpLWtmcFlqb01RVWxBeURCUTlkaWY5S0loWl80ZTZjSVlMTzJZcHpNMnBmZGE4RG01N0FtWXRSa1AzTQ",
+   "publicado": "2026-12-28T18:54:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "c176f1d76a5c52f6",
+   "titulo": "Alcaldes buscan máximas sanciones contra responsables por contaminación del Mapocho y alertan que emergencia ambiental continúa",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/alcaldes-buscan-maximas-sanciones-contra-responsables-por-contaminacion-del-mapocho-y-alertan-que-emergencia-ambiental-continua/",
+   "publicado": "2026-12-28T18:51:46Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "86d9cb8e1a56aa74",
+   "titulo": "Derrame en río Mapocho: oposición critica gestión del gobierno en medio de la crisis, pero se aleja de idea de AC a Toledo",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/derrame-en-rio-mapocho-oposicion-critica-gestion-del-gobierno-en-medio-de-la-crisis-pero-se-aleja-de-idea-de-ac-a-toledo/",
+   "publicado": "2026-12-28T18:44:57Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0749dc69effffd43",
+   "titulo": "Diputados transversales cuestionan eventual acusación constitucional contra ministra Toledo por Los Bronces y llaman a priorizar soluciones ante emergencia ambiental – La Razón",
+   "medio": "La Razon.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNeTVSNHVJdWtSZjk3MjB0c1dCazA5T0ZVZDBfdTNVQkZldTJENHZtQXI4VGFabXJJb21XeFRDLWZRYUtaYm1OeHctMGhra2k5eDUybXA2TldNdzRXbHFIaWppSlA3cGdJTkJpU2JEUTM4ckpTOUpVM0VxR01wQmV4bVRBQnRjaUhtanlraUVqWTQ5aktJT1ZwSEVQLWFsWTNkeTIxZ2FqQnlGZlFZaGVpVWNoZnpsRkFfMVctUFVyTG51YTBNdFF4dHdYSlFfLWNnSV9xZW4yNmF0YVRuMEcxYVRkVy1FQkdjaFNjVDFrM0lpcm5ILVMyWEg0V3pBQzhIVGsxaXUxSWdHUVhHRVdVa1RSejRnVV9hM3NkY2V4UE1FT2NSaWZB",
+   "publicado": "2026-12-28T18:38:37Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a050020310cb7de4",
+   "titulo": "Proponen cambios al diseño de multas y fiscalización ambiental tras emergencia en Los Bronces",
+   "medio": "AdPrensa",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjctTXp5eVI3eUJqNGVXTl9GQVk3QnV3NDJsTTlDNXBfOTl6Y1BqNHExbFBranNzWHl1bmQ3MUJPeWZYclkyVjBENHZlZ3doMXFjNThfSmwtTXJZT2ZLQ2xQNHJWQXRIN2VyMGdlOUpIaE8zTkl3Y0JKLUpmM3ljYjRzaWFuS3NheGVzbDJPWi1DblV6QldZUXhkU1FGUUdSOXU2UDg0TVFDX3Z5ZHBWcml6NEk",
+   "publicado": "2026-12-28T18:27:48Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "8c4ae21288f55f00",
+   "titulo": "Cadem: 76% prioriza la protección del medioambiente tras contaminación del Mapocho",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQTBVWUppTEEycFg2ZVpQVDRzQUhfeFhHSmtySy1aMGdBQ3U5anZUcDNrcXNZTW1wc2Q0ZUZPaG5OMEV3YVozRFJBQXZvdWJ0QmpEekdDb1FDSjdOZFB6OGg4WEludGJJY095MXM4X2I4US1OYUlWbzhkdktDaGZROUY5OU9LcDlpWWJsM25tV0FxamdYOEFqSGNaQktlOFhnRjc5MG1BdTN1dC1WUjNZY2FxODhRSHJHY3hQdk9HUVBqX1U",
+   "publicado": "2026-12-28T18:27:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "fed999f8d0510d3f",
+   "titulo": "Ministro Mas exige a Anglo American responder por emergencia en Los Bronces",
+   "medio": "Reporte Minero",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDRhX1A1clBvZXlmeWhkelplX3dGOXR6bm1QUS0yRGo3NWlkS2Y2YlNmaWZJbUZnMmd3ODhZUk9VX0VyT25nZ1JkRnNBZEpyXzRoWUxTX0tLbHZ5Q2JtNGRYMnBRVFBYSEh1U2dad3ZiZ21JQ0lhbVYyWUJmUVlQdFNVdHdsZElFXzFzWDlWU3VaSXIyOEoyUWo2RWgyYkw1NTZ2TmZoWmZ6Y1BGVl84",
+   "publicado": "2026-12-28T18:17:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "32bc28af57682999",
+   "titulo": "Anglo American compromete \"fondos de ayuda urgente\" a afectados por contaminación en el río Mapocho",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1p5d2psYmNaM1NUN0hIZGRFQ2pJUGFBZDFIb2E0M2dfMTVuZXI1Z21DWEZvTzFjVWttR2Y0eG5TUWNBRVB2d0dGLW0wcXRxdlphTDBqWTdOdlR2Z0tCcmkyY3dHbFBFNlo4cVJnU3lPQWpoemluSUd6Zl9qRnozRktLMXVvMjBxQ2VWbnVMTnJLRWx0dGVzV3RPR2VJWnBSVllr",
+   "publicado": "2026-12-28T18:08:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2bfe7903c4d85ea6",
+   "titulo": "El parche de Anglo American que duró menos de 16 horas y destapó nuevas filtraciones de ácido",
+   "medio": "Página 7",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1U4bi1RcXRXaGl6bXVhQkNSWlJoNmQzTzFFWWpIcjU2OVp6NEFJYzA2VGNMVS0wc1JzT3R2OGVySTdKRm8xWWVUdzJrdndQOHRDV24xSjFTODAyVWNxSkhDeU5vaVpZb0Fqd2lKUDdPLVJUVDJFOC1LVkhYYWsxeGlSdWFyYVF4Z2xoelpxRHp5OEVpd1lTaTJOeDUtU2FXbXE1ejdSOXFMZTY2MFhYTkIteUVXWkUxSzd2eV9zYjFTeHN4eGJj",
+   "publicado": "2026-12-28T18:07:51Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "cc29249bbeb1c8f9",
+   "titulo": "Productores y comerciantes de Biobío llaman a la tranquilidad tras contaminación del Mapocho",
+   "medio": "La Tribuna",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTDR4c0tubGRCSnZqTmZsc3FYYm1VV1F5akRIMXJiZnZLdExYZDAwRko1ajI2TXhkQmVSbkIyLUQwdnZfQ2stbnd0M0ZQWXBnS3dmQUEzWG9KZ2RaMzZ2R0t1LXJ3OWQweWNySnY4cGdoR2V3UnpaVExBdkg4Y0U1cFV1a28zVEhrZjFVSmVSTm9zSFE2Rk80RzZHT0ZFcm5sa09PX1FWUkFmUDB4SU45cWUtbW5ESEotSWctUEhCamFkaVZnS0hNRG8xQWNsTXJwLVlSc2Z4RTRabGRqN3o00gHnAUFVX3lxTFBYcV9IRkZVOUxFUzFCVGVWdGNvNmlVVFg5OGJDdng1RjhiWnF2OEVHU2dsRkhHSFRsM09vdkx2NmF4ZENDektHeUtzRUVrQlR2bzhMb0RuRTZfdHFYY2luNTVJS3g3QS1heF85YTlST3VMVGhjZ3dZc0g2YTlxUkJNUWhWZW00SVlBZEVvTVVsNEgxaGRlSWZmNWVjRFhKdGtsWGpXaUJIb2VHb2lUV3BYaE9CQTFnM0tZTENvcXJ5TGFudnB1U25NYl8tSVpvZWpDaFpsc1FWNXRfdnNJejZCWjBxejJCOA",
+   "publicado": "2026-12-28T18:03:37Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0481f807c034ddc3",
+   "titulo": "Anglo American anuncia apoyo tras derrame tóxico en el Mapocho",
+   "medio": "El Periscopio",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1BIR21rSDF5aFFoWkxjVXVjZC0tTzNHLW9RQWFManAwVUNFSG40VmtMRGg1SjBlMXM4WlNLT1ZZb3h4eHJNdElQS0dXeUVQc0ZfUFlrb2pqYTJHS09OMmg1UUtMaXVyWEJNelV1SjBzWXJ1ODdSUFdRUGdLbkl5OTl2bllKUF90bUs5V0d6VXhadjNwbEdxVGFWVVMzVy1pakJxMFdB",
+   "publicado": "2026-12-28T17:57:04Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "1f2ddbb636272e20",
+   "titulo": "Anglo American reconoce que filtración de ácido al estero San Francisco persistía durante Navidad",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTNLRlE3a0xUY3JUWlF1bWFjQVNDMkJiNXFDWkloenludnIxV2pjX1VzcXh5c0RKWnRjOFA0VGNYRnNSX3VHaU1aRXh1WnJVREh5eHRpSXhveE02aFZFejNMSzdRY253NU5wdllzeldsc19EMGdKWGpET093ZU1LdjJnNnluR25DanBHd0QzTTJMSHNRdm9KTHE0b2RLc1RLOGR3VDRnU0NtSVZUU2dFY1FxdTlhUGRhNVpLdFhKa2RXZWxmT1VtTjFhcTRURUlZcEE",
+   "publicado": "2026-12-28T17:41:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b7ab9fae63443ac9",
+   "titulo": "Contaminación del Mapocho: Gore metropolitano y oposición piden decretar estado de catástrofe",
+   "medio": "Cooperativa",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWWVzS3hxU0NLRHRWa3dDU2prSHMxQ0YzWlFpMEtNaGtRMkVWbmdlV0FEQ0R0UjFZbFh0a3dIRUtzUUs1QjRscEQ1Z1I2MmQ2dXdyYVZ4d2dYOUcweHd4QzRVUmkwUmx4aTFxWncyOERQUXRzQzFoOVR0UUxGTmg1NUQtZy1yU21tdklVc1dGM0hHQ2tYQTlnYlVWeF9TTkpNbEFEUG9YVUswTTEyRG1EQjJWTVYySnlnRHJDRG1Kal9ROWVudTI5WnBKMGFWck51UDN0VWxBZlZiZldUUUFJSHBmQVhucExwZFhPVmU0dkNZMDJYcFHSAYwBQVVfeXFMT0xIbWZDYnIwTlpoVFVucUFvaEJseGIzOE51U1g0UnIycEFsaGdocllsYUJwbTQzSXpEdHBXR0owQks1WVBIQnFvVWdPdTN2STV1N2xyX2ZvLTNKQmZDQXdjNjlxZkZxTUIxaUxqcG5JcmFSZWFzNkY2Y2htRDlqY2NVb3o0S2RlT3pTcVA",
+   "publicado": "2026-12-28T17:22:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "5b1b2bb0ae90ce33",
+   "titulo": "Anglo American mantendrá cerrada la mina Los Bronces hasta completar obras para evitar nuevos derrames",
+   "medio": "Bloomberg Línea",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHU2TUJyOXNVTDA4NWs4cDZhR0xWeDdMT3ByUGxwSHNXNFlrNFM1TEZqMzc5RmxTTmUyNVEtNVplV0NwbkNTRGZZWV96T1BwaTB0WmRFcVQyNmlYbHJ0NFJpQWJ4ei0wT3JMdXlBZ0gxZlV4T1ZYVXRBUURweFdKd0s0N3E0WFdOeDFjbTlXNFY0U3JFaWF1bERybHpIdWVjZk5sOTZ5elRuSnJFbVBXb2VxYXRkSEJpa2p6SnEwMUt6WGVHUHRSZ2hxQ2Z5NEVXNWszbld5V0FSSHRHZ1ItODIyNUxJRVNiWWfSAf4BQVVfeXFMTWJiUnllaGNfdnhCUXVaUmxnUzFIMklLSGdLanVzcWRKeG1GZnlXYV9aX3BwdE1kWDU0RFBBQ3dCcmhkbEY1ZEFRZVdmbldjbHVTUmJOYXg3aXlmb1RpcXVhUWtwOE1QQm1YX2pBZjNCNGE3eC1TSWlIV3NtYlBrU0JEbFNXZS1wMHJZZ0x0eTJJb0UwVno5N1ZVRTEtQV9Vd3EwUjBWUFY0Y2g3U0FKVEIxTUM2OV95NjV5X0lRRXd1RGVhVHlGOU5MUU5TTGhpRFZVb20tYVpSSkZjTzgxc05qVGM2UUV5bHlOZUJ5ei03ZUxwMXNpWmxLQkxrZlE",
+   "publicado": "2026-12-28T16:59:55Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "10ab320d92235eb9",
+   "titulo": "Ministra Toledo defiende las medidas tomadas por contaminación del río Mapocho ante posible acusación constitucional",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbm5taUVNdG8yNE50M1U1QlpJOHdkSDkydVVyNURCRklmN2tVaVdiektMMjhTcEItY09hcEg0cDN0bWs5QjVCVngwUE50VWtlMElKUmhCYUZ0eXI4emVIdHBCdEdEYk52M3hRbE1nc1lNVVhxQk11TjVnaS1ubWFjMC1IOE5Jb051dGhJZHJXVzdSTmJOdEloYmVETWU2bWdaYlJMa25McC1vZw",
+   "publicado": "2026-12-28T16:59:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "495d3789ccd08038",
+   "titulo": "Los Bronces: Gobierno afirma que bajó el riesgo de racionamiento de agua en Santiago",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbzc0dDM4S0dGUkVkeXE0OTR5Y2lMNm1iTGRpSHZsejFXMVhOMExsLV90a2FLX19xRkRXWEx1U21oMmVOZ2MzN2JhLWdIVnZBVTR6enRMSWdQRU00eGd5bVFpUDRJcl92MmphbHpnN2pPaGd4T29qNmFxWEliTktUYm0xemNRdzFZbXZTRTBpLV93cEZ0M2c",
+   "publicado": "2026-12-28T16:52:20Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "322a4670870effbd",
+   "titulo": "“Qué puedo comprar”: La página web que ayuda a identificar alimentos sin contaminación del río Mapocho",
+   "medio": "Sabes.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYV81SjIyaE80VVNHZmJRMXZKSXUyLUZNMmhsY3JnYWxNQkszMHR0UWNoXzBHMG1mZy1aUVNtWndGS1lRdGl6bWRzU3BzZ2hhLWFaT2tQTTl1cTFhOXFOQm9INWUzRjl5M3pvSFlGT2hObWNyUVJuLUplT0stQ0hUbUhfei1xRGFkSF9aZmYxRy01WGFtSm11WmdxSDlsWFVpdm4ybUVqYUw3UHBFekFoVkZrckFzUnFILWp2dVNHVTlzMEtnTVV3",
+   "publicado": "2026-12-28T16:50:45Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "efbf8a4d242f86ca",
+   "titulo": "Anglo American asegura que entregará fondos de “apoyo urgente” a afectados por contaminación del Mapocho",
+   "medio": "La Cuarta",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWlDQTBBYXkwUlpScGRSV2wtbTJIOWlOVENaNGZsQ0VzNFBWdDBpMXg1RG0yTEFmd0VTS0ZRM1RmOV81SW5mdE9FdDdZbWZqN0lEZG1qUVdoM2l6WlZwVjFVaFhHUi1oRDhLYWQxS2NSRzRuLTcyR0FxTjJmZzZyc2oxWmlJcmtwdDZXMXZ6X0NLakNKczZKX3hpZkNEOXAzNHE4allSRmNNN0Znc0JQQV9RZzBFQWZuNlFyWXlONzlGQWZCdkVrVHc1Qks1WEhjOFdIMk00eEzSAfoBQVVfeXFMT2JXemljMnBWWnh4dmhnLUJpMndYZVczVGF6RlZrbHI1TzFZSkVXMWVSNk9sV0V3OUF2RUxvdFlLdzEzOTdYZGlVMG1mcUFyMndodDBTRmRSS1ozTWVyYW1Xd2NzZThTSTYtRW5RSGpsVWI4YnRRYWI5Zmp3SVR4VUxhSkZtaW1CcGxLbFREb3JGSzcwcjVES1E4R2FQSVdLVkwwSm1JVGx5S0Z4Rmp4aEgxWC1EZVdTWjFEV01LcVViWnl4QzdLMEF1ZkdSeG9rdTNBc3FFR2J5TU5yb05LTkdkMS1Bd0t3bzJMUnNsN3V1bWFtN0hLTDN0QQ",
+   "publicado": "2026-12-28T16:45:56Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0b53da90eb54c25e",
+   "titulo": "Presidente Kast se reúne con expertos mineros para abordar la emergencia en Los Bronces",
+   "medio": "Revista Nueva Minería",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUGF5Y1IxVzg1YTQ2NG9FT3pKaF90NTZtMDIxY3l5QTN6Wmx0bnlQc3YxTC13WVpLODdCV3lYNDlsUXBvOVpleHZYQktfSVZfeW5iY0tuM05hVEl1emZCZ0ZvcXp6NGVPYWxvdVRBR0Zya1Q4b01jdTYyLU1zQXVZd2pSU25GVm95YURLZTNaZEFyaHEtTTN3cUxiblNrR1h3S2RWX2dHLVdpcktxSWlYam9IS2hXQmJNSWl4ZUpWV25Eemc",
+   "publicado": "2026-12-28T16:37:24Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
    "id": "5718ca2e819b5249",
    "titulo": "Anglo American anuncia fondos de ayuda para afectados por contaminación del Mapocho",
    "medio": "Chicureo Hoy",
@@ -11,11 +221,31 @@
    ]
   },
   {
+   "id": "33ed8e10c6634f3d",
+   "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/las-dudas-que-persisten-sobre-el-tranque-perez-caldera-y-la-amenaza-de-los-ultimos-grandes-deshielos-cordilleranos/",
+   "publicado": "2026-12-28T16:31:21Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "80955033ed9ec0c1",
    "titulo": "Mundaca acusa destrucción ambiental por manejo en derrame del río Maipo",
    "medio": "El Reporte Diario",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEU5N3VVZDJVdnF2aWVrTG0waWtNQndCa1FuMW1FRnNGUW5vR3BYaHNhVEFwYWQydmhvcnpSOUVZNkRKZ3FXeUVOektkYmNvblhwcUhuN0pweVJCYjlESDdTc1hvUDNER0pYSVlYbGtjOXQ1WWplc1k2ZG43cGVRZmliYW1IZEpETEpFT1ZvTk9kWkZKZTlUc2hYaWFmbnFiQnRuOHI5dHp3OXZCbW51M1NaXzFTVHNPMUFYQ0RPOEJMVzZQaFE",
    "publicado": "2026-12-28T16:31:05Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e5310ae9aba76e7d",
+   "titulo": "Oposición estrecha lazos con Orrego, llama a cuidar liderazgos presidenciales y prepara cita en casa del gobernador",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/oposicion-estrecha-lazos-con-orrego-llama-a-cuidar-liderazgos-presidenciales-y-agenda-cita-en-casa-del-gobernador/",
+   "publicado": "2026-12-28T16:30:00Z",
    "categorias": [
     "otras"
    ]
@@ -96,6 +326,16 @@
    "medio": "La Cuarta",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZTdqM0tIR2Vac2xEOTJoaFYwbzdXSnB1OGNiRzdxZm81cTRCanZZQVBHZFYwLU5MejItRzl4Z19jX1ZWWWRuSzk3Y1dOc1NzN1NJS2J1TGhLcEZ3cW5DN2xZS2J5SlkxYlNucmhOT0NHdWZ0WV9tYld2THhGbjNFejVfWWdhRXRfUERXNFdxbUNSVlhicUpKODM4eFB4aVJabV95dmJDWTR4OERvSzZ3OEk4THZuOERTUV8wZlRCakhlekt3bm1LTUhQVWx6MkphczBER0pQMV92MHdwVFHSAf8BQVVfeXFMUFlDeTd2SlBYUzcwTW9RNTVBeXZrYjhld3lzNjg0dUtIbk1pZTcxN1VJM3ZXTXphVnFhQmJXMGkwWGt4WE5HTU1YZU9kTHJZVmtzalNtSmNNcWV2Ym5fWHg1ODMwTVJxV1JZeERmLWtMaEJBR3JYdGNVbXJMbXJ2RjA0dllmWFZ3ZUhhd2lZYVFXTUYzNUxaUTVJQTFnaUpwZFFFVEE3V3dSZUtWaE1aVWhZUV96LWF2Z00yQjBBelVjY0lWNnJMb0ZzdXowc1BGTXhYbjQxM0loZzYzLUFyZ2NUam1QZ3ZodTBPdlJ2ZU5ORm15NFJRRXRzZExKU3hr",
    "publicado": "2026-12-28T15:38:09Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "35a3be335089567c",
+   "titulo": "Lo que no vemos en la contaminación del Mapocho",
+   "medio": "Mestizos Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOERGU2JfNkFXSGM4azNHSmJyZ21LWF90aV9hN1dOaXdYaUJNbnlmU1hHNVBicW8xVkZSNGhLN2pDTXg0N2pRcVM4ckM3NDh3d09zdEhQWVVQTUR6NWdIT1FncGZ5bDlCZjdhVTFPcFU3b0U4UnJrUXNtNTdsdEF5LTEwd3dVb2c0RUtKZUdNQV9Kd2kwbUl0R2N0b0hBZlFtT1NTd2p5aEnSAbABQVVfeXFMT2dGd0dEOUs2blZVLWpaSWg2ZFo5bDBid0t0R2cwYmRBRlh5Q2FOQnloSFVfTXdJY1dJdFVIeG5aa3JBTGJYRVRrcFc0T1huVVVINDBaN3A1alNZcjhueWlCYWMzeHpNb3ZZcS11dTZnMjRmdjExRkQzaV8wd3gyUTZVczZWQlBPRlhFak04cGswNHZST2lTWlAyZ0lqQTZIN1Q5VWpiaTEyS2RiT3dWNko",
+   "publicado": "2026-12-28T15:37:40Z",
    "categorias": [
     "otras"
    ]
