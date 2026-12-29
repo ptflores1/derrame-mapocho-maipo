@@ -417,3 +417,20 @@ Pendiente de revisión:
   protección de OLCA.
 
 No se pudo abrir: lanacion.cl (fuera de la red permitida de la sesión) y gob.cl/reportemapocho (HTTP 403).
+
+## Actualización del 29-12-2026 (13:32 de Chile)
+Agregado, con las notas abiertas (La Tercera, 29-12): manganeso de 0,582 mg/L en San Enrique y filtraciones de cerca de
+1 L/s (cronología y gráficos), plataforma de calidad del agua anunciada por Salud, fondo en evaluación para agricultores,
+respuesta de Carabineros y de Arrau sobre la mujer herida (cronología) y crítica de la alcaldesa de Las Condes (línea de
+tiempo). Alimentos sin cambios; portada revisada, sin cambios de texto.
+
+Pendiente de revisión:
+- Volumen de las filtraciones de Navidad al estero: la empresa habría informado 86.400 L (24 al 25) y otras notas dan
+  172.800 o casi 184.000 con otros períodos; no se publicó.
+- Alza de casi 49% y deshielo citado por El Mostrador: la nota no se abrió; solo se publicaron las dos mediciones.
+- Plataforma de calidad del agua: se anunció para el 29; falta comprobar que esté en línea y su dirección.
+- Atribución del disparo a Carabineros: sigue siendo una acusación sin confirmar.
+- Siguen pendientes: resultados de la Armada en la desembocadura del Maipo, análisis del INTA (miércoles 30) y recurso de
+  protección de OLCA.
+
+No se pudo abrir (fuera de la red permitida de la sesión): eldinamo.cl, nuevopoder.cl y elmostrador.cl.

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T05:32:00-03:00",
+ "actualizado": "2026-12-29T13:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -870,6 +870,30 @@
      "medio": "Cooperativa",
      "titulo": "Contaminación del Mapocho: Gore metropolitano y oposición piden decretar estado de catástrofe",
      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html"
+    }
+   ]
+  },
+  {
+   "id": "c-sanmartin29",
+   "fecha": "2026-12-29",
+   "quien": "Catalina San Martín, alcaldesa de Las Condes",
+   "titulo": "Pide que el Estado tome el control de la emergencia",
+   "descripcion": "Sostiene que las medidas de la minera no han dado resultado y que la empresa sola no puede. El Gobierno afirma que el riesgo de racionamiento sigue bajando y la empresa, que no hay nuevas descargas.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "San Martín insta al Gobierno y al Estado a tomar el control de la emergencia en Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/san-martin-plantea-que-no-se-puede-confiar-en-los-bronces-e-insta-al-gobierno-y-al-estado-a-tomar-el-control-de-la-emergencia/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Gobierno reporta leve alza de niveles de manganeso en bocatoma San Enrique tras continuación de filtraciones ácidas",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American descarta nuevas descargas hacia el estero San Francisco en Los Bronces y reporta avances en obras de contención",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-descarta-nuevas-descargas-hacia-el-estero-san-francisco-en-los-bronces-y-reporta-avances-en-obras-de-contencion/"
     }
    ]
   }
