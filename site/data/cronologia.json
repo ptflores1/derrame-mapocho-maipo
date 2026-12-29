@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T01:40:00-03:00",
+ "actualizado": "2026-12-29T05:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1992,6 +1992,22 @@
      "medio": "La Tercera",
      "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
      "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-sma-nuevas-medidas",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "La SMA ordena retirar soluciones, sellar diques y monitorear hasta la desembocadura del Maipo",
+   "descripcion": "Según La Tercera, la resolución cuenta al menos 17 episodios de descargas o aportes al río San Francisco desde el 25 de noviembre y da cinco días corridos, desde su notificación, para retirar lo que queda en diques y trampas de piedra, que luego deben impermeabilizarse. También exige un programa de monitoreo de aguas, sedimentos y suelos hasta la desembocadura del Maipo, con un primer reporte el 4 de enero.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: SMA contabiliza al menos 17 episodios de descargas y ordena a Anglo American monitoreo hasta la desembocadura del Maipo",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/"
     }
    ]
   }

@@ -393,3 +393,13 @@ Pendiente de revisión:
   protección de OLCA.
 
 No se pudo abrir (fuera de la red permitida de la sesión): t13.cl y puranoticia.pnt.cl.
+
+## Actualización del 29-12-2026 (05:32 de Chile)
+Agregado, con la nota abierta (cronología y línea de tiempo): medidas de la resolución de la SMA del 28-12 (retiro de
+remanentes, impermeabilización, monitoreo hasta la desembocadura del Maipo y recuento de al menos 17 episodios; La Tercera,
+29-12). La resolución misma no se abrió: conviene cotejarla en SNIFA. Alimentos, gráficos y portada sin cambios.
+
+Pendiente de revisión:
+- Balance de la marcha del 28: sin fuente abierta.
+- Siguen pendientes: resultados de la Armada en la desembocadura del Maipo, análisis del INTA (miércoles 30) y recurso de
+  protección de OLCA.
