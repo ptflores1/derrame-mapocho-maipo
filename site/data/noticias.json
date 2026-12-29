@@ -1,11 +1,101 @@
 {
  "noticias": [
   {
+   "id": "fadbf433014459d2",
+   "titulo": "Actualización Los Bronces: comienza la extracción permanente de solución ácida desde el tranque Pérez Caldera y disminuye el riesgo de racionamiento de agua potable",
+   "medio": "Diario Estrategia",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSW5IRmluZGloNGRpSk55aU9BU21EeXM3RzV1d0Uxd0JkMkJFbDJkV1U5OXQ3dVdaS0l0UEUxNmJVeVRBeFNPODBid0ZrUWhiLWxkMjd2U3NkNEVKVnh0U2ZjWlQyWmp1SnU4TkV1X3BTUGgtWk9HY0JadG5vM0J0SFZWUmRNcU1VdGlFajV3cHNKOUhhZGE3b254d3V6N0pwQlBtZExmR0F4bTBHZ19BMkQyQjc4d2ljdTdoVUQ0MkEzVmRJRl9RRHBCV2lfOG5WOTRwODRkVlNkVFBPTWxENngzbGZFTkYyejhfYlQ4YV9mVFBTNzNBNWhZYkxQTE14YXRBcVM5LTBoTXpPVHBfenA0NzdpeVhFSGpuMDgwY3V4WXBoUmxV",
+   "publicado": "2026-12-29T10:52:51Z",
+   "categorias": [
+    "salud"
+   ]
+  },
+  {
+   "id": "12be81c7284d5a14",
+   "titulo": "Comisión Investigadora por Los Bronces: Citan a Sernageomin y Superintendencia del Medio Ambiente para entregar antecedentes",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWlcwMXNYLXZQM2h6RWtwU2FhZF9rV1lkaHYtWXY5VWhGZ1BmcmhMQXIzUGVxcE9SYXlPWlY0NU9xR2t1R0V1U2ViLWhES2FYcUpGODNKM09VSjA3S2NFVm5wVTRyM2RNWVdlM1pZekdRYjNxVlFiUjFIS2lNM3dpaDJtNmZfNFlPSE1nc3hyaDcyMUh6Zk14RG1IZUpkOEtmcjE1R0xrVUdXNlUzTFpLZWxpWnFfbmpjWmYxVkpaWDBLOXI2QS1rUlhFRXpHTVhsVFRCY28wMnA2bzRlaDJnUkdpbDdET0hPQWc",
+   "publicado": "2026-12-29T10:45:35Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "da5b73d5a7a24ae0",
+   "titulo": "Mujer fue operada tras resultar herida de gravedad en marcha por la contaminación del río Mapocho",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEliQWpJMW1tbXFLOU40VUM2MGVKOWFWTDdKal9nTmpTMzJ6bDdycjI2Z09POHRHeF9CVHpYZTNPWDd2MFBiQUliaHRfT0VWd2FtamdMZkV2ZzZKd0dwRXdfcGZuVEx1elRpbm82cERQaHliNkhYajFXRnkwQXZUN1YtazJXcnl6TFFLMHdySlI2aUNZX0RSSlMxMk91Q2xGNHZVZmhqY204VWtLQmszckdDam0xTGJRa2FfNThPSGlQS2tWSG1OOVExcGpYX0YxRHfSAdcBQVVfeXFMUDhpU2lOU2dtbVA0RGxvdHQ1dlRwR3dvYnA4a2RPcEpIbWRSRVhsenlsQXZNaXF0WjhueE5MeVFiS1dXcjRfcW1nM0JnejRqUFdXZlc0Q3FqRGF6Tnh2a2ZPQmp4NG5lRkVpdGY1NGRCR2o1ZG1wUWVLOFRvX2l3d0RqZVZIY0tnaUZlVlNoSndWdXRuUVJVRllTTVdUVU1kVEJqa0wwRzRDcUJyZ0dDSnpRQU9RNWZVLTJRSmNpMERWakZpUVhycTlVbzB6eFc5c05JZlVhSjQ",
+   "publicado": "2026-12-29T10:45:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "eb3674a08a868811",
+   "titulo": "Miles de personas protestan en Chile contra Anglo American por la presunta contaminación del río Mapocho",
+   "medio": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9tcks1T18zSHlvbjQxNDktMUV6OVB6STlRTTZENzRxaE9pbGFzTGNuWE1URGZ2X0p5VUVOZHNGZzVvaW9aVFBiQlZLajZLRHc5WGhpSFpnNUw2QmppNGJSLUNnSTVNRjRNSjVhVDcxVG9QWWNYUmhncjluNS1rWHBOOG5ZQlY2OVhkOQ",
+   "publicado": "2026-12-29T10:35:32Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "af1dfc069519cc1f",
+   "titulo": "Vídeo. Protestas en Santiago por contaminación del río Mapocho acaban en choques con la Policía",
+   "medio": "Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVZqUXNZTG9qZTVyMU1tVXFLMGs5WVIyZmJ1OGdrSGY4SGNJY0g1MEsxNXRqZWE3Q2dXeG9VYnBwemJ6ZVF6RmZVVkRFYld0MUZqUzZQRGlaQ1NsT1NNdURQZFVDRzVwcGdvblhsNG9oZ0phck9DMXFEV3lLbVlTQjNiNFFZeEVFUW9YMjN2bS14MThHeXloYTZQc2NldVZ0S2tmZjNrTG0zWUFMTzM1aFBTa1RuUVBBX0Z2bEFid2JTTFhPNkhwRA",
+   "publicado": "2026-12-29T10:21:46Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ca68c79016a440e6",
+   "titulo": "SMA identifica al menos 17 derrames en Los Bronces y exige extender el monitoreo hasta el río Maipo",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzJOWV9IVVhSaDVZTW1qb0YySlBrdGhSeWtwb2hycHFxVzZTQ1V4VWtaUGVpVjU3WFF6dWpGcDREc2N2TnNrVG1kYXV2N3Njb3VxR3Y3Z1NPUFA1aG5wU1kzOVNNRDVadEx3bnFzaXJqeVlOUzFZU2lJWHBCYU9qYk1FUV9oU2U4d3A0VWp4cEFiZGZTN0VLM1lpN015XzNrR293eEpQT0lEdGU4eElpSUZaVEZvNDhXNUctX2dyWmthUkZJdGF6Nmw2VFdzRDhOSEE",
+   "publicado": "2026-12-29T10:11:11Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "27317b763e3e8b3a",
+   "titulo": "Chile — Chile: miles de personas marchan en Santiago contra Anglo American por la contaminación del Mapocho",
+   "medio": "Prensa Mercosur",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVmlLVm1HdVpCU1k5bFY5WkNaRkxRdzFYTmJCUEo2U283TkYwVEJySTlLb1owa19iQVV4OWtRNm5UbnpVYUpJYXlIQU9TZmlDbTk2aE1pWGdOaG1Zc0N6d3NaS3dxamF1dGNGRUtzbVBmbGxaVTdYd0VfWHU4X0N2RGZiSVhsU2lFZzNueVVVbUZ6THRicERDVllpb09XTmt2WVRpY2pMUkJiNTJpdWVlekVneVYzOTRlX3RtQlhhZGFVWWptcXp5b0huQWlXNldNU3FJUkFRRTNCSzA",
+   "publicado": "2026-12-29T10:09:44Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b709a6709438cbc1",
+   "titulo": "Anglo American Keeps Los Bronces Copper Mine Shut Until Chile Approves Repairs",
+   "medio": "ChemAnalyst",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYk9TcndVaGFXRFgzbHFrQ2dPTmNYM3lva19PeTk5bWVGbFpBbnZpWnN0bVY3RF9WNkNKSVh1V2ZBNkYtVWNPeE1TN2VGczVEMGlrV2dQNHZOX3JKM05FeXdvbE1CUjNTanUwMW1BMlg4TEtWOEd0bmtDMGVLTllkQ0Y2RVdRODltaDRVc05faE1LR3BXM0lpMVJGeElKSnRIRzk2aDNVWjhRd0M3",
+   "publicado": "2026-12-29T08:41:17Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "06619c3fa30fed68",
    "titulo": "Anglo American will keep Los Bronces shut until...",
    "medio": "Pluang",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckw2NlJlYmZsMzFIZ3RCRVJQeDJqQktFNjM0b2dZYXQ1V3pjY2RzN0J1a1FzTi1HQ0Z4SnJoWFZwMXR3ZGtwMDhZMWgtQU16ZU91N3R1OGdKaXNwU2xCTFZZT0RQZEdhY2lPSkNHN18xdlQ4UHpIaE9SemJvRjIxNVZpQ1YyZWFWaVhwODQ1cF9IX1NB",
    "publicado": "2026-12-29T07:53:53Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "543cf6d8a47ec146",
+   "titulo": "Chile Anglo American keeps its mine shut and prepares aid for victims",
+   "medio": "beninwebtv.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXVyWTl3NTBNelFNek9icDlLT0R5M09zQlhHN0tGZzNZVy1ObzVlN3FldnpKbjFmeG1DdGMwOVRzT0J4RXk0SC1uWVhhWnNqbE5ibmJCYXk5aWtNTktjNGVkdGh4Q0V5eWJ4UEtnWDFEbkJLbzYxdmRTZ3pWZVBMdEJ6bURPMTVfUWxEdlJMQTBHcWhJYXpIUVowalk",
+   "publicado": "2026-12-29T07:41:07Z",
    "categorias": [
     "otras"
    ]
@@ -932,6 +1022,16 @@
    "publicado": "2026-12-28T20:09:17Z",
    "categorias": [
     "cientificas"
+   ]
+  },
+  {
+   "id": "c7d0764d5587e90d",
+   "titulo": "Exdirector de Sernageomin por Los Bronces: \"También hay que reconocer una falla institucional\"",
+   "medio": "Tele13 Radio",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlJiYUNERE1GQXBNQnVYUi1vRFo1dDEwQ3Mxdzkxb3BkQV83WWgzZGRyWXYzQW0zaXNOUkdSdnNtNzI0aWZqOEhXemRNRDY5NEZ5NngxYVZHUmx5X2ExREk2cEZXUURoMHRoZVA0cGtHSDlRQWY2d2ZEYmJjdmNMaU9jY3E4S0NxQnI3bGFMODhnNzMtQkxmakJReDZHSExFUWZuX05qdnA2QmpJQlhnOWhHa0ZTaHJUbjB3UHdpQQ",
+   "publicado": "2026-12-28T20:03:55Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
