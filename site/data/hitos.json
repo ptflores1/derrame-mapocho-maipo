@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:32:00-03:00",
+ "actualizado": "2026-12-28T21:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -29,6 +29,13 @@
    "hito": "v-19",
    "detalle": "19 a 21 dic: nuevo derrame. La empresa y la SMA discrepan sobre cuándo terminó.",
    "intermitente": false
+  },
+  {
+   "desde": "2026-12-23",
+   "hasta": "2026-12-28",
+   "hito": "v-23",
+   "detalle": "23 a 28 dic: filtraciones remanentes desde diques, según reportes de la empresa y el ministro de Minería.",
+   "intermitente": true
   }
  ],
  "antecedentes": [
@@ -504,6 +511,30 @@
    ],
    "medida": "Clausura temporal de Sernageomin",
    "responde": "2026-12-19"
+  },
+  {
+   "id": "v-23",
+   "fecha": "2026-12-23",
+   "carril": "vertido",
+   "titulo": "Filtraciones remanentes hacia el estero San Francisco",
+   "descripcion": "Desde diques de contención. La empresa las atribuye al derrame del 19; el 28 el ministro de Minería las cifró en cerca de 1 litro por segundo.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho.shtml"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Anglo American reconoce que persisten las filtraciones de ácido al estero San Francisco y la SMA prepara nuevas medidas",
+     "url": "https://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-persisten-las-filtraciones-de-acido-al-estero"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
+     "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/"
+    }
+   ]
   },
   {
    "id": "j-24",

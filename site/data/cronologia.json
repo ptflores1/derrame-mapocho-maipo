@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:32:00-03:00",
+ "actualizado": "2026-12-28T21:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -885,7 +885,7 @@
    "fecha": "2026-12-23",
    "hora": null,
    "titulo": "Un escurrimiento menor vuelve a llegar al estero San Francisco",
-   "descripcion": "Durante una fiscalización de la SMA se detectó un escurrimiento desde los diques de contención. La empresa lo estimó en cerca de 1 litro por segundo y dice haberlo contenido ese día. El 24, el Gobierno informó que ya no había descargas al estero. El 28, el Gobierno informó que había aportes menores desde la trampa de piedras al estero.",
+   "descripcion": "Durante una fiscalización de la SMA se detectó un escurrimiento desde los diques de contención. La empresa lo estimó en cerca de 1 litro por segundo y dice haberlo contenido ese día. El 24, el Gobierno informó que ya no había descargas al estero. El 28, el Gobierno informó que había aportes menores desde la trampa de piedras al estero. Según reportes de la empresa citados por BioBioChile, la filtración reapareció el 24.",
    "tipo": "derrame",
    "estado": "confirmado",
    "fuentes": [
@@ -898,6 +898,11 @@
      "medio": "BioBioChile",
      "titulo": "Gobierno dice que riesgo de racionamiento de agua por Los Bronces \"ha bajado a su mínima expresión\"",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho.shtml"
     }
    ]
   },
@@ -1822,7 +1827,7 @@
    "fecha": "2026-12-28",
    "hora": null,
    "titulo": "La comisión investigadora de la Cámara inicia su trabajo",
-   "descripcion": "Revisará las acciones y fiscalizaciones del gobierno actual y del anterior. A la primera jornada estaban citados autoridades de Interior, Medio Ambiente, Minería, Agricultura y Salud y el gobernador metropolitano, Claudio Orrego. La preside el diputado Cristián Araya. El diputado César Valenzuela pidió además a la Contraloría un equipo especial que investigue la respuesta de los organismos públicos.",
+   "descripcion": "Revisará las acciones y fiscalizaciones del gobierno actual y del anterior. A la primera jornada estaban citados autoridades de Interior, Medio Ambiente, Minería, Agricultura y Salud y el gobernador metropolitano, Claudio Orrego. La preside el diputado Cristián Araya. El diputado César Valenzuela pidió además a la Contraloría un equipo especial que investigue la respuesta de los organismos públicos. En la sesión, el ministro del Interior defendió la coordinación del Gobierno, el de Minería dijo que no hay fecha para reabrir la mina y la diputada Constanza Schonhaut (FA) cuestionó cuándo el Ejecutivo consideró que había una emergencia.",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -1840,6 +1845,11 @@
      "medio": "Cooperativa",
      "titulo": "Contaminación del Mapocho: Comisión especial de la Cámara Baja inició su mandato",
      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-comision-especial-de-la-camara-baja-inicio-su/2026-12-28/113503.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
+     "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/"
     }
    ]
   },
@@ -1908,6 +1918,32 @@
      "medio": "24horas",
      "titulo": "Mas asegura que minera Los Bronces debería resistir nuevos deshielos ante altas temperaturas",
      "url": "https://www.24horas.cl/actualidad/nacional/mas-asegura-minera-resistir-nuevos-deshielos"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-filtraciones-estero",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Anglo American reconoce que siguen las filtraciones al estero San Francisco",
+   "descripcion": "La empresa dice que son remanentes del derrame del 19 de diciembre, retenidos en diques, que lo filtrado se retira o se devuelve a la faena y que no ha afectado la calidad del agua del Mapocho. El ministro de Minería las cifró en cerca de 1 litro por segundo y afirmó que no son un nuevo derrame.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo American detalla obras de contención en Los Bronces tras filtración en las últimas horas",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/anglo-american-detalla-obras-de-contencion-en-los-bronces-tras-nueva-filtracion-en-las-ultimas-horas.shtml"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Anglo American reconoce que persisten las filtraciones de ácido al estero San Francisco y la SMA prepara nuevas medidas",
+     "url": "https://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-persisten-las-filtraciones-de-acido-al-estero"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
+     "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/"
     }
    ]
   }

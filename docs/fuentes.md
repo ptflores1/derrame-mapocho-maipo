@@ -1,5 +1,23 @@
 # Notas de verificación
 
+## Actualización del 28-12-2026 (21:32 de Chile)
+Agregado, con las notas abiertas: la empresa reconoce que siguen filtraciones remanentes al estero San Francisco
+(BioBioChile, Diario Financiero y La Tercera; cronología y línea de tiempo, con período intermitente 23 a 28-12);
+lo dicho en la comisión investigadora (La Tercera); y dichos del ministro Campos sobre riego y consumo (BioBioChile,
+alimentos). Gráficos y portada sin cambios.
+
+Pendiente de revisión:
+- Volumen filtrado: circulan 86 mil litros en el reporte del 27 (Diario Financiero), 172.800 en 48 horas (Radio U. de Chile,
+  no abrió) y 184 mil en tres días (BioBioChile). No se publicó volumen.
+- Concentraciones en el estero (881 mg/L de manganeso y 1.888 de cobre el 25; 108 en un punto de control): una sola
+  investigación (BioBioChile). No se publicaron. Según la misma nota, Sernageomin informó que no hubo derrames entre el 24 y el 27.
+- Catastro de Indap: 29 agricultores según el subsecretario de Agricultura (Diario Financiero, 28-12); antes se informaron
+  36 y 8 con otros alcances. No se publicó.
+- Diario Financiero menciona, por fuentes internas, nuevas medidas en preparación en la SMA: sin anuncio oficial.
+- Siguen pendientes: análisis del INTA (miércoles 30) y recurso de protección de OLCA.
+
+No se pudo abrir (fuera de la red permitida): www.camara.cl, 24horas.cl (sin "www") y radio.uchile.cl.
+
 ## Actualización del 28-12-2026 (01:34 de Chile)
 Agregado a la cronología: balance del presidente Kast tras el comité de emergencia del 27 en la noche (Cooperativa,
 Meganoticias y Diario Financiero, abiertas). Alimentos, línea de tiempo, gráficos y portada: sin cambios.
