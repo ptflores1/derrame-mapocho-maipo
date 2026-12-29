@@ -403,3 +403,17 @@ Pendiente de revisión:
 - Balance de la marcha del 28: sin fuente abierta.
 - Siguen pendientes: resultados de la Armada en la desembocadura del Maipo, análisis del INTA (miércoles 30) y recurso de
   protección de OLCA.
+
+## Actualización del 29-12-2026 (09:32 de Chile)
+Agregado, con las notas abiertas (solo cronología): mujer herida de gravedad en la marcha del 28 y la investigación de la
+Fiscalía (La Tercera y Meganoticias, 29-12). No se publicó su nombre. Alimentos, línea de tiempo, gráficos y portada sin
+cambios: no se encontró un balance de agua ni avisos sanitarios del 29.
+
+Pendiente de revisión:
+- Atribución del disparo a Carabineros, hecha por la familia y una organización (acusación sin confirmar; no se publicó).
+  No se encontró respuesta de Carabineros. Seguir el estado de salud y la investigación.
+- Marcha del 28: sin balance de detenidos ni de asistentes.
+- Siguen pendientes: resultados de la Armada en la desembocadura del Maipo, análisis del INTA (miércoles 30) y recurso de
+  protección de OLCA.
+
+No se pudo abrir: lanacion.cl (fuera de la red permitida de la sesión) y gob.cl/reportemapocho (HTTP 403).

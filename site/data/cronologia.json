@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T05:32:00-03:00",
+ "actualizado": "2026-12-29T09:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1846,6 +1846,27 @@
      "medio": "La Tercera",
      "titulo": "Municipalidad de Santiago anuncia querella por incendio de módulo de seguridad y rayados a Fuente Alemana durante manifestación",
      "url": "https://www.latercera.com/nacional/noticia/municipalidad-de-santiago-anuncia-querella-por-incendio-de-modulo-de-seguridad-y-rayados-a-fuente-alemana-durante-manifestacion/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-herida-marcha",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Una mujer resulta gravemente herida en la marcha del 28",
+   "descripcion": "Una mujer de 31 años fue herida en el cuello por un proyectil durante la protesta en el centro de Santiago y fue operada en la ex Posta Central. El fiscal Javier Mayer la describió como grave pero estable, y la Fiscalía Centro Norte encargó a la PDI investigar; no está establecido qué la hirió ni quién lo disparó.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American",
+     "url": "https://www.latercera.com/nacional/noticia/mujer-resulta-herida-tras-recibir-disparo-de-perdigon-en-su-cuello-en-manifestacion-contra-anglo-american/"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "Mujer fue operada tras resultar herida de gravedad en marcha por la contaminación del río Mapocho",
+     "url": "https://www.meganoticias.cl/nacional/539708-mujer-resulto-herida-de-gravedad-en-marcha-por-contaminacion-del-rio-mapocho-29-12-2026.html"
     }
    ]
   },
