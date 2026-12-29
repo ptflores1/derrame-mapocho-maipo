@@ -1,6 +1,86 @@
 {
  "noticias": [
   {
+   "id": "06619c3fa30fed68",
+   "titulo": "Anglo American will keep Los Bronces shut until...",
+   "medio": "Pluang",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckw2NlJlYmZsMzFIZ3RCRVJQeDJqQktFNjM0b2dZYXQ1V3pjY2RzN0J1a1FzTi1HQ0Z4SnJoWFZwMXR3ZGtwMDhZMWgtQU16ZU91N3R1OGdKaXNwU2xCTFZZT0RQZEdhY2lPSkNHN18xdlQ4UHpIaE9SemJvRjIxNVZpQ1YyZWFWaVhwODQ1cF9IX1NB",
+   "publicado": "2026-12-29T07:53:53Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6a1aee9476fd46bd",
+   "titulo": "Anglo American to fund urgent relief in Chile as Los Bronces mine stays shut",
+   "medio": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkN4WTlXV0E1QTdxVFI3dzBYMDNJR09yM2Y5UUNZVWFGajZSb3hQRS1zOG9JY0JUQVFoRzZta29sVGtOYkx1TUtybjJ2d3JLdmljU1cxVzlENGZfQ2kteDZQc0lKM0hESU1mVjF1ZWE5aXVBVlM2YWlQbndJdHd3QW9yODY2Rng2Y3c",
+   "publicado": "2026-12-29T07:38:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "4e502f61319f5cb6",
+   "titulo": "Anglo American deploying more experts to stabilise water system at Chile mine",
+   "medio": "EWN",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHFtNTRia01zUWt1NzI0Z1g2QUxUUUhlV1ZVaW1jOW0tQ25kdVJCUGUtYnk1OEhlbm9ZZzg5RURkbDgzZk5sOURyRUtiZjNTNGxoZDVtY18xXzc3Qnd0elN2WW5PSVZaaVVrbjFGcVhpekItOXV6NFpFNDB6UlpXTzFaWEM2SlhhVlhfTk52Z1hKemtLTTl0MnZTQzJoYWFKY08xYzJ4R3hWazU5UU44",
+   "publicado": "2026-12-29T07:31:25Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "90a43d79531b91c0",
+   "titulo": "Chile: new protests against pollution of the Mapocho River",
+   "medio": "Bénin Web TV",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQlkxYUIxM2M0R0x3ZXZ4dW5zNXQ3T0ZsTW1CWU5rVjBDaVFLaXRSNVlFSXZTeHBCYTN3STJxVmE1SG44V1VlamdCaDBMR20ySUhHX1FpQng4ZWRpN0dFM2dwMmhhcW00RlZTLUpqb2dQNVNrdWtKNFBuX3FmYWtjbF9ENnlFM2tXdUFr",
+   "publicado": "2026-12-29T07:24:49Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6134e3bcc595600c",
+   "titulo": "Mujer recibe perdigón en medio de marcha ambientalista contra contaminación del Mapocho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY29CSmRxbmZRSWNkVEEyWXJXWjFWcC1PRW1QX1l4RzZoemNhcWFjYXNic3pwY1RkbG1DbVFnSzJVVnU0UDdqcVJJN3JST29OQk9YZkNuQWl5Q0xKQ0RwTGM5RVRpajkyYm8xeTRiODlqVGdzMEFDWW42eTVmeEIxYl9GZlFaOW13OVlNRmsyMkZBZjU5eUZmazE1M0xNS01kbldfb1lwMEc3cHdjQW43NV9lY0IwTEZGcERVRURpSF9ZR2Vf",
+   "publicado": "2026-12-29T06:29:12Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e8e073c7055a87f4",
+   "titulo": "SMA ordena frenar Los Bronces por riesgo de daño inminente",
+   "medio": "veredictum.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXVsVEZQWXNUZVNENDlUSHJQa3pLM0Iwa0cyNV94cHJaajlMRnR1dExIN3FBYXhiQThQRDZicXBDenlKaXdKOHZkU1YzY1RqRGVCTWxoMGNHWkpCM0xNLTBadENZWTFwWkRJOTZsdjk3ak9YTkRGUnIzTXZNTWxocXhmdW5VYmx4",
+   "publicado": "2026-12-29T05:10:18Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a0f85c4b7ad0c9e9",
+   "titulo": "Mujer es operada tras recibir perdigón en el cuello durante marcha por contaminación del Mapocho",
+   "medio": "24horas",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPelVqdTB2NS1HZEZZY2EzbUMyZ3llblZoaGVhdGRjRjBCSmpvaHZHRl9ESHlFRHVTRk9aZGJwa2J6UHh0clJLdllqUGhoc2dmMVpxTXRJTUJkOXAwei12SWF3RVRyNVRKOVd3V2VwR0ZWTkg1MVhEU0R5dEFpclJJUEluS2NLd0pzRUdVQUV2WHJYRU1McEJCTWV6VV9nUVlNNVZ4YXMzenBJMUc0RUHSAbMBQVVfeXFMTkdTQUNNVHczS3hoeXNEOElnTTBiQWZjYVlVeTNuVEZtZzZTYVl0cmxWdWR4d0VvNFJyTm5UQkpJd1U2bFE4VU5jMThoQ2F0SFlXRmJ6WEhnSjFtaXYyb2ludXZoSnBZT2dsaFEtM3duS1IydUkyelBqbzlabF9EOVRNb1p6N0dhYlQ1M0c5dF9QdUJueVM5Unh0cmpEZXlJZ3AzRWNGdVdFXzBNR2U1UkF1dVU",
+   "publicado": "2026-12-29T05:03:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "49543c35a29f5f82",
+   "titulo": "Protestas en Chile por contaminación del río Mapocho generan incidentes",
+   "medio": "Enfoque Digital TV",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmhfSzV3TWphNHY2UE41Z0lPSmgwY3VONTFuME5Ndm1JaHc2cXBQUGxvMERjODlVcGlpcEpfbjVtRkNCVDBkVHg0SkZZZ21fTzVONGFxc09MMWxPX0tob0dCV082ekFGNVp2cFY1MzZKVVdrLTZQLWFHaFFjS29STUlqX0l5blkxT25uazNlWWVtVTQtQnRMMWJzTlUxekE",
+   "publicado": "2026-12-29T04:36:18Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "4e1a7dbeca62a046",
    "titulo": "La cuarta manifestación por la contaminación en el río Mapocho acaba con incidentes y desmanes en Santiago",
    "medio": "EL PAÍS",
@@ -27,6 +107,16 @@
    "medio": "La Tercera",
    "url": "https://www.latercera.com/nacional/noticia/los-bronces-sma-contabiliza-al-menos-17-episodios-de-descargas-y-ordena-a-anglo-american-monitoreo-hasta-la-desembocadura-del-maipo/",
    "publicado": "2026-12-29T03:59:24Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6472c76b0eb72233",
+   "titulo": "Pollution: mass protest against Anglo American in Chile",
+   "medio": "Le Temps",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT180N3BqZHVGT0Y5UUg0ejg4MXpFOFZHX25odGxsdG1iSENwRmtQRmZMWmszM1Etam1UckV6MXlhQUN3bXU0OGZoMHJhUXgtc1hDemJ2NHpqSllGazBBUGxYVzJkS3M3SktCRmhEZk9rYm5IRnZYbkJxdklMY2xYcWtFTkt5bWg5bkNUa1JqQlFSVkc3N3VHVEsxVQ",
+   "publicado": "2026-12-29T03:38:00Z",
    "categorias": [
     "otras"
    ]
@@ -120,6 +210,18 @@
    "publicado": "2026-12-29T02:11:22Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "bb98f5cbdd2f435d",
+   "titulo": "Demanda contra minera Anglo American en Chile indica que daño al río Machopo es \"irreparable\"",
+   "medio": "La Jornada",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbmttX2lYRkRUZndPcE5kcF8yNGxNQ2ZfU2NhamRyeTlrZm96RGYwU0p5clNRdEFMbl9vd2toY2M2RWtnbl9LNVZlMGVMUnZONWpPeFdBMm1qaENJNFl4S0UyNUg2bnJPZG1BNV9uRWRRWW1xN3hwZkJPUE5iVXp3WkM4ZDBSdmU3Qk1sQnRnTk5vb2NFM2xhQTVhVnlLa1hJSmF3V0RIdjY1QlFjVHF5X28yTXRMemM3aV9SNnpKZ200WFN3VDZWVUFyMEpOanp1bEpSQmVMWUEtS0U1R2lj",
+   "publicado": "2026-12-29T01:46:00Z",
+   "sitio": "www.jornada.com.mx",
+   "categorias": [
+    "legales",
+    "internacionales"
    ]
   },
   {
@@ -1663,6 +1765,16 @@
    "medio": "La Hora",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1g5UHpTNXpLRWloekxwM1J2ZEM1ODdjdWJpUGowU0xtRTNfc3FrYldVZjdZMEpjdnJjVFhVemdNQklZdUdnZWZ2SGkzYmhMaExzR3F4RjVDelc1czhrdWpxNWpJd25Bd1pnalBhOTdldEl6c0lBdkVhNE9SM2xTRnEwc3FSWHJfbjBJNl9JWkl5bWpQUXBZcldJSTI1Yl9LTkE",
    "publicado": "2026-12-28T13:05:28Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2c782dbca9a3a20e",
+   "titulo": "Anglo American to provide financial relief after water contamination at Chilean mine",
+   "medio": "EWN",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcUNqVHdGTmMxUVlJZWFoVW9uT29KbF9mSjZUSjJidXNiTHA4VnJLb2owaXhUZFgxZGlTNzU2TXYwZGpyb0NYTWwzbkctRXpaaVlSaXV3WXBHRTNwTE1WM0ZKTmRWcmdEMDMwUXgyaGtyWUdabWQwMk9NNDh6RzBOZndmUmZtQzVVNS0tX01MV0RlUTBQMjNYdzJsOFpXek1lVWlYbXdUMG9pN3JwNGV6OXNFYkpicXl3Vlg0bg",
+   "publicado": "2026-12-28T13:04:23Z",
    "categorias": [
     "otras"
    ]
