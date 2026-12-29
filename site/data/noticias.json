@@ -1,6 +1,177 @@
 {
  "noticias": [
   {
+   "id": "1a28bd2d114b5a60",
+   "titulo": "Ministro Mas confirma fin de filtraciones en Los Bronces",
+   "medio": "Reporte Minero",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUEFUdGJPdEc5c2lXbjNjeE9mQTBSWGgtaG9hSVg5eVUySEJzLUxybHJBRWJCVDRsbnhSMXB4ZmVfeTFXMVFGaTM4QU5YVFlSOVdGay1aU3Ftd19oWnFNUWNxV0YweW52TDQzd2FIZ01KWFZOWEk1ZVM5REFIWTd4d2xVMnhOT2htYkFYTEFrSThidGRHVUsydnhfal9tRzVETFVZakotbS1rdEhRZkE",
+   "publicado": "2026-12-29T20:25:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "9adacca6e485df14",
+   "titulo": "Superintendente del Medio Ambiente advierte ante comisión por Los Bronces que la RM cuenta con 10 fiscalizadores",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHNRQVpQQk9WbWZNSnhPREVsd21qWWprQ0VwbHpSYWZycVIyZEpDa1EtTEY4Z2pISjI5MU1JSlpMdU85aGhqbWwyaURhY2lMcU5ZWnplalB1UkZwNENxUmpoeVNxWUNKbTdJa1pjdW1GRE1IUHdlWXc3V01mNkxxaTFzR2FtWFVuaWdnYndMZzRVU2JFd3BvUFZLRzFnRTBScUJiLQ",
+   "publicado": "2026-12-29T20:16:17Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "70840f284a58a5ae",
+   "titulo": "Más de 86 mil litros al día: filtración desde Los Bronces hacia río Mapocho seguía activa en Navidad",
+   "medio": "La Voz de Maipú",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUEwtS1dSZzRxeEdadXZGbU9tc0tVTnR2Qkw5NHl2S1VlZmFCa19RdE5iS2tmSXZFUmtEZS1uV3ZBaG1wY3M1U3ZhNVVRclBnNXVjVkFja3RoT0RFLVVKUGJHMlByS1dfbkhsdmpOcDFxNE42WURMa21qMHNabDExUzF3ejZqaDNWWlpMNlFnYy1uSUdxSXJsZVRNZno",
+   "publicado": "2026-12-29T20:07:26Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ebb305a13ddcb293",
+   "titulo": "Nueva plataforma del Minsal permitirá vigilar la calidad del agua del Mapocho y evaluar riesgos sanitarios",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/29/nueva-plataforma-del-minsal-permitira-vigilar-la-calidad-del-agua-del-mapocho-y-evaluar-riesgos-sanitarios/",
+   "publicado": "2026-12-29T20:07:08Z",
+   "categorias": [
+    "salud"
+   ]
+  },
+  {
+   "id": "4114a5a9dca4f67c",
+   "titulo": "Ministro Mas aseguró que “ya no hay filtraciones” en Los Bronces y se refirió a deshielos en la cordillera",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzF1eTh6OVpnU05tSkp3UW9XMEt1X3gxaVBwU0VObVRVbHROQlZEbWo1aFR4T1ZaYzBHMV82N3RQSVJraTVUbW1qSXByQXkzMWk0eFlzZ1BaTlhzcWVfS3hnWlZDNEdPeFpkeFc5MWVTUUJJMlpScURTRkJHMlc2OVVWbTBFcHdpN1BFRTlTOWxFbDNnSlZ6TjhQWVNHMlNzREZ1Rl8wSThoTF8wY3V4X0RxWmpKZlBwYWU1VDhtUDNuLUpVLU5rTmpUTDh6QkFKV2R4d2VlY0VBUTlHTGJIb1AtZmY",
+   "publicado": "2026-12-29T20:05:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6364166b85a05dba",
+   "titulo": "Tras fiscalización diaria en Los Bronces: Mas asegura que “ya no hay filtraciones” hacia el estero San Francisco",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/tras-fiscalizacion-diaria-en-los-bronces-mas-asegura-que-ya-no-hay-filtraciones-hacia-el-estero-san-francisco/",
+   "publicado": "2026-12-29T20:04:26Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a8484798dba37981",
+   "titulo": "Emergencia en Los Bronces alcanza a más de 270 empresas y la mitad ve su negocio en riesgo alto o crítico",
+   "medio": "OvejeroNoticias",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObjFPQW9HUmlPdF8wejVacTFMcEJIVHh2LXZkcUk0VE4tYWJzbVN6aDViYjB0NWlJbldiQjRqLTVmdXo4Q2NXSFpMLUZzV1lJcFlIV3paV1hjTWEyUGpmbDUxdHYxUnZMcmJoS1A5OXZlTDhJRDZiV1p5SWtocDRBMW5wNkVFVGxRSFRSRUgwWUdXbHhZUG1QSVhsQ1JzVk1VTHFyMkk5LU95MUxBOUpOU29hdTBCaTh5TmN2NkJ6SVhvWEh3S0d1dlowTVhCX2tDQmU3UWhfa2FTTFFTV3c",
+   "publicado": "2026-12-29T19:57:24Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "c13276b5e5c89287",
+   "titulo": "Ministro Mas confirma fin de filtraciones en Los Bronces y responde a superintendente por \"recortes\"",
+   "medio": "24Horas",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONGRDYWtGemFDWGxJQm0zOXFRWmJnY1JLb0NkbjI1aFV5R3dVU195b0ZLNE5JNkVuQjZrM29mUXRpOHBzWTVzMWpHYjJZUFd0SG5jVmM5b2Utc0hoUEVObTQzdHpxeUwzc2pIZXU3YnNXaGVrQ1duOXRYbTdYZ2tmdUE2VXBjSkQ4TWF1aDFWZ2xfbEY0TlFpaEFKU1Q5aDlyYVpzWVB2RnA0UjBaREFqLU4yaVVWbkpOX3d0NEFRQzJLaE05c2fSAcsBQVVfeXFMT0w4Y3I1OGE4NWc4RnA4SDdhNnJIOWM2RzRLdDlMZGZmampQMmVLdmNwd3JhZUlndnNlSzBkTzBfRkg2UEFodEtlZlhKYU9uS0tBdFZjZ0EzZ2VOTTdnMmwzZnJpVnRsRFl1TG4wUzI3MDU4dFZvRGFPclFadW9KZTNHUGtTRy1IOHJzdGt6OXRVS1B4Zm9ISndKRXo4SXdDOFl0cmoyYm9ERVZrNDhQamk3cmxyaFhJc3kwYVNRVk1DODYtaVJnSWxsY28",
+   "publicado": "2026-12-29T19:51:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "02805e4bd890065d",
+   "titulo": "Kast invitó a Boric y Bachelet a viajar juntos a Brasil para la asunción de Lula",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-invito-a-boric-y-bachelet-a-viajar-juntos-a-brasil-para-la-asuncion/2026-12-29/164936.html",
+   "publicado": "2026-12-29T19:49:36Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "5b6fe28aa407bec9",
+   "titulo": "Chile reporta 29 detenidos en marcha contra Anglo American por derrame en Mapocho",
+   "medio": "teleSUR",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BRUxEUkE1SUZ2Q0VrcUZQRlJSN2Ytb3daYnI3aTh1WVhFSEZYRTdoZ3prWExvb0FtdXRIWTZMSHBjTzJhRHRXTFRXeFdINGhnYVNZdUlUVWNBNnNiN25Pc1VmeHRpSHVSbzktTV9kb3pOcURHcjNhdw",
+   "publicado": "2026-12-29T19:43:36Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "427c13f2198a27c8",
+   "titulo": "De los telescopios al río Mapocho: el sensor creado en la U. de Chile capaz de alertar vertidos contaminantes en menos de cinco minutos",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/29/de-los-telescopios-al-rio-mapocho-el-sensor-creado-en-la-u-de-chile-capaz-de-alertar-vertidos-contaminantes-en-menos-de-cinco-minutos/",
+   "publicado": "2026-12-29T19:38:59Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "fd16292e46101c34",
+   "titulo": "Desde Los Bronces hasta San Antonio: crean plataforma gratuita para seguir la calidad del agua que llega a la región de Valparaíso",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2d6QVFyWFQxRU1BZ2tmYkZMRTVOMXNNYTVzRVdLZTYzcVcyWUxkSklDQTdrWXl4bjVMamdjd0pxcFB1WGVRS010dVJyZE9aanFIZDBBRmtzeHh0VTJFb0w5XzNkazk2d1FKYThwUm1SY0Qzb2JoYWJNektkVS05Y0RzMFcwcElnTUFVZUFKaU01RjdEYjJDbW1lRFBMX1BnWHVHVWtoWXN6TEVsODkzRGkwaTlINEhKOWc",
+   "publicado": "2026-12-29T19:27:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "49154904aef26000",
+   "titulo": "San Antonio exige alerta sanitaria y COGRID urgente por contaminación del río Maipo",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcS1NRUJPUjZOb3Z6bmhDOWotWmVyblh0eXJHRzhSVnVjeldhRGU0ZllaRGxtYzYtSUdlNklKZ1RVZHhlaEhRV3RDb1ZfTEE0dUlsU3NGbjYycmd1Ym9IRUl6MTR2VUtGanEtWWpsVnZhejZOak9kbmROaE5McnFONFBpTU1sSDlXVktkX2tXdmJNZ3dSclVXelpvVVNkdHBFSzJrTw",
+   "publicado": "2026-12-29T19:18:12Z",
+   "categorias": [
+    "salud"
+   ]
+  },
+  {
+   "id": "5e57996e5f6e2331",
+   "titulo": "Mapocho contaminado: reconocen que Anglo American sigue vertiendo líquidos tóxicos en Chile",
+   "medio": "Diario Vox",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3p3WWhPT1NNd0N1bkV0VHlrVmlzNWNSb0dNcnJjVktTaUUzNWdmX2twRWpQREliU0U0UzB3Yi1WMTE5azJKeFNuMWtIZEVKYktSMXY0WGNBRFdTRWp0bnpQRzFIcEpHREpVb0pUQzBfOXZkNHpPOG56Vm8taFpKS3Fjc3JrdmkzZ2RHTDg5T25KTmFVa1lrdzRoQkVPTGUxblRvbDk5ZWk2WEtaTVhydFVjdUZ6T0hPemhUV3F1VFozZzVqS2c",
+   "publicado": "2026-12-29T19:15:13Z",
+   "sitio": "www.voxpopuli.net.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "eed3361580cd9764",
+   "titulo": "Diputado Olavarría (UDI) por emergencia ambiental en la RM: “La crisis se está abordando adecuadamente”",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/29/diputado-olavarria-udi-por-emergencia-ambiental-en-la-rm-la-crisis-se-esta-abordando-adecuadamente/",
+   "publicado": "2026-12-29T19:11:22Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "66ead8f89e946509",
+   "titulo": "Jaime Mañalich califica como \"una bomba atómica sobre Santiago\" la contaminación del Mapocho",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2FaOU9tZi1BalZ2b05IblRMR1pFcjFRbGZyMjBUaHg3UFFMZGtuT3NWaUxsX1RkRTRVdi1Zdmo4RkcxcDBYNnVBbkJXWGs1cE9rX1pWcWFwaDZzcmFoWThFdE1DLUJ5X2pHN2VPbFRzZ0tlX0I1MW9SbDN5cGkwTUtkXzJhZnJzZnR6Q0hSMkxIWjJvSWlRanBxMEV5RnlrbHZnN3Q3Mkx3bnhCTnVzeUhEYnRhU2doQ3RkdjQyM1FwNTVBM1lOc0VjZm15ZTQ",
+   "publicado": "2026-12-29T18:57:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "aa9b91d51bcf2b36",
+   "titulo": "Aguas Andinas mantendrá paralizadas seis plantas pese a mejoría en la calidad del río Mapocho",
+   "medio": "Cooperativa.cl",
+   "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/aguas-andinas-mantendra-paralizadas-seis-plantas-pese-a-mejoria-en-la/2026-12-29/154615.html",
+   "publicado": "2026-12-29T18:46:15Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "47e4858ed70c3463",
    "titulo": "Una mujer resulta gravemente herida en protesta contra la contaminación del río Mapocho",
    "medio": "Infobae",
@@ -8,6 +179,16 @@
    "publicado": "2026-12-29T18:45:00Z",
    "categorias": [
     "internacionales"
+   ]
+  },
+  {
+   "id": "9f7f5fb66ac90fb3",
+   "titulo": "Cadem: desaprobación a Kast llega a 74% en medio de críticas por la contaminación del Río Mapocho",
+   "medio": "VLN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV3ZJV0JWWWtIRkRHWEJUbHBWdy1iSHJIb215SXYxbkdRRmx6c01pbnktWDljVUN5QnAwX2ZvWDlHZ1QwRXdGa2d3WDdaa3JmRC1FR3dkekhvLVNtME9UWHdjVU5NSDh0aUZLd1FPT1NTQXczRlc2d1pBdUJoZGx5bnl3TGZHclIyX2JvUFgzaFpaSUVuejNaaEE2eHFJTm5xQjJ1N2lRNlVuSFZvbHpLRm4yYktNTFJWelNHUVA4d1VMYkZwU201T1NONE9nUFYtelVtS0pOUXZJWkhhRnMtekZaQQ",
+   "publicado": "2026-12-29T18:42:14Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -51,6 +232,16 @@
    ]
   },
   {
+   "id": "c32dc2825d31cf25",
+   "titulo": "Crisis ambiental en el río Mapocho: Kast recibe a Comité de Expertos por emergencia en Los Bronces",
+   "medio": "El MorroCotudo",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOW9ZRTBnQWE2akdRRGRMb0w2dHNHYjIyMUEyT0MtUmNIUmFPSjJkeThJRlF1cEdtRHJ0SG9ROEFYNHRDVWJvQkp4cTJCNmZQWmRHNEd3dlpGNWJWMlhFT0dmOWZRTFh0WkJ2WklrRzhfZ2dvcXViZHBDQzZCQk5MZlRTTTFJNU90MzU3eEpKVWdQbDZPbjFNMUoxSndYZkJucjVkd2puOHlnN0J3SHJySG8xaXRWSDQwR054V0FZeDBXMlI3eWRtNw",
+   "publicado": "2026-12-29T18:05:19Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
    "id": "29171efc2c0283f3",
    "titulo": "Los Bronces: Minsal garantiza la calidad del agua potable en San Antonio, pero faltan análisis",
    "medio": "El Mostrador",
@@ -58,6 +249,26 @@
    "publicado": "2026-12-29T18:00:24Z",
    "categorias": [
     "salud"
+   ]
+  },
+  {
+   "id": "d911de55a43f83f0",
+   "titulo": "SMA contabiliza 16 derrames en Los Bronces y junto a Sernageomin alertan que es “imposible” fiscalizar preventivamente por la falta de recursos",
+   "medio": "Diario Financiero",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjlCQWt0R05tUi12MmNPMk5hZ01tUDRrMmVEZW13dlNaNWlnZ2hMWHQ0R2VUNXhOcDJPSGFFeXo5MWhLSHZELV9HVWlqLVJjalNFRGJEUDJQSzFnd0d3NkF0ZExxV0VrdF9sT0Fubk96Z3BPTkkwc0JaX0I1OHByWVNPTVZCYkViVkY4LXUtZURBR0VPY3ZQUTUyNXpic2ZBekhnVDFVNUE0MkJZN0xF",
+   "publicado": "2026-12-29T17:49:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "06fe21f546538e38",
+   "titulo": "Contaminación del río Mapocho: qué revisar antes de firmar una oferta de compensación",
+   "medio": "EstadoDiario",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04OXdhLWJ5ZXJFcWhzZU1vbjFreDNFZUJaNmNhc1pDbGR0bFBZaGQtVF9HTk4tWV9XcDZhLTduSGlvM0xVTU90ZEZKYi0wRER3THo5ekhWQ1I2LUhvU2xCdTZDbC1qMDR6SmxlcFIzVVg3UQ",
+   "publicado": "2026-12-29T17:40:17Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -267,6 +478,16 @@
    "medio": "ADN Radio",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYjBoYWhDSnBUejZCMzJOdkU1RXk5N250ZlhMZGptU28wUFhpM1FXR09BYUtkSnpadFBIc2k5WnVTRHJtVU91OWhzQUN5cHNqYWZuZ0JydUZGSEViMTc3R2dhYmdjZ1RXNUpTcE5BM0lBcUMtdEhJSXpNVDVjRzVkVnVwQm9yWlA0NVF2aUJ6MTFUUE4yUEk2bGxKOXdXR2czNG5DWDFoekVFRGl5N2Z0V05OMEZsUVJUaG9sdzlUU0N3Zjd4cmE1RWY3Y2Z5algyamxrUDJ1SdIB6wFBVV95cUxOSl9ZTWRtaHlDWEwyU1lScFBYc2pEakoxcE5HLTNxRXZtejNiZTJzbFhhMVFRT0Uyd2pZWHFhM2hGVWNxY1JRR2lDSWlWdHZVWG1jWHNLUmZESGsycm16bFBMbmtYN1hGXzRKbkpEZWx6bFM1cUNmWEw3NnhDZngza0tLMEZaVXZlSDRlejVRRVg0bkhFZDN0THVGYUNLLUpJUm9UcjU1SFVVbk1uLXlaMzhtUmhfdTNzSmZTT0FNRE94ZmZUcm1RS09YTUZwYXFZU245dVlXWnd1Z0lXTnV2VFJkdDBVYnRnTkNj",
    "publicado": "2026-12-29T16:19:23Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "518de9e290e9cf9e",
+   "titulo": "“No quiero aparentar algo que no soy”: Claux habló de su bebé y de la polémica contaminación del río Mapocho",
+   "medio": "Fotech.cl",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLWxyNkxReTZnQkJWZVdFb3RnQVNmREp2Skp6YTJNZE81dDJzcVluTUs5S1ZYNnlyZklVQVI2dUJyM19ZYk9sY3VPWkdidFdaWjRfWjVLNFhEbjh5QVJJVG10cnltMGtQUDBqTXFmQWU1NXRBQkhwR0g5TG5oQXR0cy1TUm0zdlhmUmdoUkV1ZWJ6M3hQZE12UGFpd1puQVJ2N195UTN3",
+   "publicado": "2026-12-29T16:17:59Z",
    "categorias": [
     "otras"
    ]
@@ -576,6 +797,16 @@
    ]
   },
   {
+   "id": "af3dcbbd48937333",
+   "titulo": "Vodanovic (PS) por derrames de Los Bronces: «Es el Estado el que tiene que solucionar el problema»",
+   "medio": "https://estapasando.cl/",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0JDWTJsQjVHOFZpVGI0QVN0bFJ3TUJNSDh5bGVGU2FiVTVRZ0c2Ymp2LWhNMzRGLVJHdU1JX3ZjejhtamROWVhCLXY2MjhnQXB3eUc0dlprYmtybUV3dGh4b3owSm9odWdrZkRXVkZoRENWR1lWWGVCTUtRS1E1U3B2bEh4cmFnVDVNZkNOVmpZNlZ0TjdRNlBKVzdyTnVGQWNJcXZRUTZWNllyNFd1LUcwaE9OaUpYYXE5S2ZONHRJQnF0",
+   "publicado": "2026-12-29T14:17:30Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "cade2316feb23ec5",
    "titulo": "Mapocho: nuevos derrames y más presión sobre Anglo American",
    "medio": "Diario la Ventana",
@@ -635,6 +866,17 @@
    "publicado": "2026-12-29T13:53:36Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "90f1b2a86970477a",
+   "titulo": "Contaminación del Mapocho: académicos UOH advierten que metales pesados pueden permanecer décadas en suelos agrícolas",
+   "medio": "Diario El Pulso",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa1VlSW5JM3ZyVzV5NTdXaHdiNWw3ZVc2UThQV2lmc2oxM3duZ3VuNFBFdUpyVHJjTzBnMTFDZXZpZ2htcUVyVGF2eklGblJHUTZULXZGNDlVaFRZdWhsczlzQXA5enRyOHViUk95b0pwU0F2MzB4Q1AxVzFLYkE1N3BmUWFaMWhvX1QtYVRLWVdacENkNEJoQU5ZS1ZoblBGVGpXZnh0Zkp1MndCTFpFdVRrSkxjTHRKUkgtVy1zUjdQQ2c2YUt1ek5HNk4waGlEcHBpNlNnNVZLRzBJdXVETXN1RUNwME9yVmpyajBn0gHzAUFVX3lxTE5RWThrR1pWRjFnTVJqYUttTW51bEpteHNHRXBhb01ONUY5LUZzM0JfcmNVb1lqSFFoMERfeWYxNmpLcW1teDhOR01Cd2J5SVgyTWFwemVOSDlnZU9pem5zVzJybEdycXI0Y3BkeEF4VF9MdmNtYi1tYlBYa3VsdzVhdHpsby1LdFAwUk5iSDJrR2ZsV05wNXpHdlJMcFNMSjlqVnhDRXlyTl9rLVk1WmxMdTZQV3UzdFRmZU5qcDAzTUdvT0FmWklWWUhZM1psWWVPd3RTbmxySUVsTnM2T3M2dDdLUF91Yy0yMHA2WDVPU3VaOA",
+   "publicado": "2026-12-29T13:49:58Z",
+   "categorias": [
+    "cientificas",
+    "alimentacion"
    ]
   },
   {
@@ -784,6 +1026,16 @@
    "medio": "Head Topics",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHRqanh4UlMtNHlkdUV5T21vemVWS3M2OXRVZk1Qa1J3Z25EMmVkdmF6UGVTV2k4dGV5TFF6MTJQeDBHSG11bUxPanNaQko3RHdoZHFsOWExU21XeWw1eVZwUjJqTEtBTVRENEVXdzNzRk94di1YYy1yUC1vQW1LME1OMi1SS01lZ2o3OGZFUTJNNE51LUE",
    "publicado": "2026-12-29T13:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "1126699a65a8702f",
+   "titulo": "Grave contaminación de Los Bronces: José Antonio Kast, un liderazgo ausente",
+   "medio": "Crónica Digital",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fRDhDUUk4NmVlVU92Q3V4Q1g0cXVEeGd2VXZvQVFLeDBENGZ2OHFJR3dJY3VZWHY4SzExYlRvTkJUek9tRDdwZ194NjZ0bzlGcURtUDhJSnVkbi1zdmFwblVEVzZTVFpyamdkaWo4aVV5UQ",
+   "publicado": "2026-12-29T12:56:37Z",
    "categorias": [
     "otras"
    ]
@@ -1481,6 +1733,16 @@
    "publicado": "2026-12-29T00:09:08Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "48d83af465b6e279",
+   "titulo": "Comisión investigadora Los Bronces: ministros confirman coordinación ante derrame del Mapocho",
+   "medio": "Reporte Minero",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbG16Nkw2a01rVEs5VkF2d1QwcF8xSUxxUlBtREpzbGM5LUVjR0ZiUlhoell5Y09VMTl5ZjVvZHlPcVhJMUtLTHJROFRHSWJKbUMwMnZMLVVFeDBXX25hMHh6WWJTOGRHeTdsa1N1VkpqSHpvTXFObnhZaXJGZ04xaGFoWkR5OEJIX2NEbl9uNXdRZXZQRW1jaEF2ell2b0dkLURoMXhmRUtYd0I4VFBWYl95ekw2TUFVcC1yQmQ3b29wdHVnZHc",
+   "publicado": "2026-12-29T00:01:00Z",
+   "categorias": [
+    "cientificas"
    ]
   },
   {
