@@ -378,3 +378,18 @@ Pendiente de revisión (conviene que lo vea una persona):
 - Siguen pendientes: análisis del INTA (miércoles 30) y recurso de protección de OLCA.
 
 No se pudo abrir: theclinic.cl (HTTP 403); eldesconcierto.cl, redimin.cl, mch.cl y pauta.cl (fuera de la red permitida).
+
+## Actualización del 29-12-2026 (01:40 de Chile)
+Agregado, con las notas abiertas (solo cronología): envío al CDE de los estudios del Maipo (BioBioChile, 28-12), marcha del
+28 en Santiago y querella municipal por los daños (La Tercera) y recuento de La Tercera de recursos de protección y
+querellas (una sola fuente, atribuido; conviene revisarlo). Alimentos, línea de tiempo, gráficos y portada sin cambios: no
+se encontraron mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- Volumen de las filtraciones de Navidad al estero San Francisco: las notas dan cifras distintas (86.400, 172.800 y casi
+  184.000 litros, con períodos distintos); no se publicó ninguna.
+- Marcha del 28: sin balance de detenidos ni de asistentes.
+- Siguen pendientes: resultados de la Armada en la desembocadura del Maipo, análisis del INTA (miércoles 30) y recurso de
+  protección de OLCA.
+
+No se pudo abrir (fuera de la red permitida de la sesión): t13.cl y puranoticia.pnt.cl.

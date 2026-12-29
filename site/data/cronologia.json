@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T21:32:00-03:00",
+ "actualizado": "2026-12-29T01:40:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1671,6 +1671,22 @@
    ]
   },
   {
+   "id": "2026-12-27-maipo-estudios-cde",
+   "fecha": "2026-12-27",
+   "hora": null,
+   "titulo": "Envían al CDE los estudios sobre manganeso en el río Maipo",
+   "descripcion": "El delegado presidencial de Valparaíso, Manuel Millones, remitió al Consejo de Defensa del Estado las muestras que superan la norma de riego, en el marco de las acciones judiciales por daño ambiental. Según BioBioChile, la Seremi de Salud advierte que una sola medición no permite atribuirlo al derrame, los monitoreos no detectan riesgos para el agua potable en San Antonio y faltan los resultados de la Armada en la desembocadura.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Río Maipo: envían a CDE estudios que mostraron concentraciones de manganeso por sobre norma para riego",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/28/rio-maipo-envian-a-cde-estudios-que-mostraron-concentraciones-de-manganeso-por-sobre-norma-para-riego.shtml"
+    }
+   ]
+  },
+  {
    "id": "2026-12-27-acuerdo-codelco",
    "fecha": "2026-12-27",
    "hora": null,
@@ -1798,6 +1814,38 @@
      "medio": "Diario Financiero",
      "titulo": "Los Bronces: Kast extiende despliegue ante la emergencia y gobierno presiona a Anglo por compensaciones a los afectados",
      "url": "https://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-recuento-causas",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Un recuento cifra en 33 los recursos de protección contra Anglo American",
+   "descripcion": "Según un recuento de La Tercera, se presentaron en las cortes de Santiago, San Miguel y Valparaíso: cinco declarados admisibles, nueve inadmisibles (dos apelados) y el resto pendiente. El medio cuenta además 23 querellas en el Cuarto Juzgado de Garantía de Santiago. La admisibilidad no es un fallo sobre responsabilidades.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American suma 33 recursos de protección en su contra y más de 20 querellas tras contaminación al río Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-suma-33-recursos-de-proteccion-en-su-contra-y-mas-de-20-querellas-tras-contaminacion-al-rio-mapocho/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-marcha-agua-rios",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Nueva marcha en Santiago por el agua y los ríos",
+   "descripcion": "Organizaciones sociales y ambientalistas marcharon contra la contaminación del Mapocho. Según La Tercera, se incendió un módulo de seguridad municipal junto al Mercado Central y se rayó la Fuente Alemana; la Municipalidad de Santiago anunció una querella contra los responsables de esos daños.",
+   "tipo": "ambiente",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Municipalidad de Santiago anuncia querella por incendio de módulo de seguridad y rayados a Fuente Alemana durante manifestación",
+     "url": "https://www.latercera.com/nacional/noticia/municipalidad-de-santiago-anuncia-querella-por-incendio-de-modulo-de-seguridad-y-rayados-a-fuente-alemana-durante-manifestacion/"
     }
    ]
   },
