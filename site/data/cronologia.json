@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:32:00-03:00",
+ "actualizado": "2026-12-29T17:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2043,6 +2043,27 @@
    ]
   },
   {
+   "id": "2026-12-28-pide-plazo",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Anglo American pide más plazo para cumplir medidas del Tribunal Ambiental",
+   "descripcion": "En un escrito presentado la noche del 28, la empresa pidió ampliar plazos de cuatro medidas, con todas listas a más tardar el 31 de enero. Entre ellas está desviar la quebrada Los Machos y los canales que van hacia el depósito San Francisco, que tenía tres días hábiles; aduce razones técnicas y de seguridad. Las notas no informan que el tribunal haya resuelto.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American pide prorrogar hasta fines de enero el plazo para completar las medidas exigidas por el Tribunal Ambiental y CDE",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-pide-prorrogar-hasta-fines-de-enero-el-plazo-para-completar-las-medidas-exigidas-por-el-tribunal-ambiental-y-cde/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Contaminación río Mapocho: Anglo American solicita más plazo para cumplir medidas y revela que todavía no puede desviar los deshielos",
+     "url": "https://www.t13.cl/noticia/reportajes-teletrece/contaminacion-rio-mapocho-anglo-american-solicita-mas-plazo-para-cumplir-medida-29-12-2026"
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-plataforma-agua",
    "fecha": "2026-12-29",
    "hora": null,
@@ -2075,6 +2096,48 @@
    ]
   },
   {
+   "id": "2026-12-29-plan-monitoreo",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "Medio Ambiente prevé un primer informe del daño a fines de marzo",
+   "descripcion": "La ministra Francisca Toledo informó que ya comenzó el monitoreo de agua y de flora y fauna en las cuencas del Mapocho y del Maipo, con un equipo asesor y un sitio web para recibir mediciones. Las medidas de reparación se definirán según los resultados.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Toledo anuncia que esperan tener hacia finales de marzo un informe con el daño ambiental tras derrames ácidos de Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-comision-filtraciones",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "Sernageomin y la SMA confirman en la Cámara que siguen las filtraciones",
+   "descripcion": "Ante la comisión investigadora dijeron que soluciones ácidas continúan llegando al estero San Francisco. El superintendente del Medio Ambiente, Emanuel Ibarra, precisó que no es una descarga nueva sino un remanente, y reconoció que a su institución le recortaron el presupuesto por decreto y que faltan fiscalizadores: según dijo, hay 10 en la Región Metropolitana. La ministra del Medio Ambiente había sostenido que los presupuestos se reforzaron.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
+     "url": "https://www.latercera.com/nacional/noticia/sernageomin-y-sma-afirman-que-continuan-filtraciones-de-acidos-desde-los-bronces-y-explican-medidas-para-detenerlas/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Los episodios que han tensionado la comisión investigadora por Los Bronces",
+     "url": "https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Superintendente del Medio Ambiente advierte ante comisión por Los Bronces que la RM cuenta con 10 fiscalizadores",
+     "url": "https://www.cnnchile.com/pais/los-bronces-sma-fiscalizadores-region-metropolitana-recorte-presupuesto/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-balance-manganeso",
    "fecha": "2026-12-29",
    "hora": null,
@@ -2087,6 +2150,22 @@
      "medio": "La Tercera",
      "titulo": "Gobierno reporta leve alza de niveles de manganeso en bocatoma San Enrique tras continuación de filtraciones ácidas",
      "url": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-aguas-andinas-plantas",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "Aguas Andinas mantiene detenidas seis plantas del Mapocho",
+   "descripcion": "La empresa sanitaria dijo que no las reabrirá hasta que el manganeso se mantenga estable bajo los niveles aptos para potabilizar, y no dio fecha. Según la empresa, las últimas filtraciones no han afectado de forma sustancial la calidad del río y el suministro a Las Condes, Lo Barnechea y Vitacura sigue con agua del Maipo y subterránea.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "\"Se requiere estabilidad sostenida\": Aguas Andinas condiciona reabrir plantas por índices de manganeso",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/se-requiere-estabilidad-sostenida-aguas-andinas-condiciona-reabrir-plantas-por-indices-de-manganeso.shtml"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:32:00-03:00",
+ "actualizado": "2026-12-29T17:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -32,9 +32,9 @@
   },
   {
    "desde": "2026-12-23",
-   "hasta": "2026-12-28",
+   "hasta": "2026-12-29",
    "hito": "v-23",
-   "detalle": "23 a 28 dic: filtraciones remanentes desde diques, según reportes de la empresa y el ministro de Minería.",
+   "detalle": "23 a 29 dic: filtraciones remanentes desde diques, según reportes de la empresa, el ministro de Minería, Sernageomin y la SMA.",
    "intermitente": true
   }
  ],
@@ -517,7 +517,7 @@
    "fecha": "2026-12-23",
    "carril": "vertido",
    "titulo": "Filtraciones remanentes hacia el estero San Francisco",
-   "descripcion": "Desde diques de contención. La empresa las atribuye al derrame del 19; el 28 el ministro de Minería las cifró en cerca de 1 litro por segundo.",
+   "descripcion": "Desde diques de contención. La empresa las atribuye al derrame del 19; el 28 el ministro de Minería las cifró en cerca de 1 litro por segundo. El 29, Sernageomin y la SMA confirmaron que seguían.",
    "fuentes": [
     {
      "medio": "BioBioChile",
@@ -533,6 +533,11 @@
      "medio": "La Tercera",
      "titulo": "Comienza comisión investigadora por crisis en Los Bronces con presencia de tres ministros y el gobernador de Santiago",
      "url": "https://www.latercera.com/politica/noticia/comienza-comision-investigadora-por-crisis-en-los-bronces-con-presencia-de-tres-ministros-y-el-gobernador-de-santiago/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
+     "url": "https://www.latercera.com/nacional/noticia/sernageomin-y-sma-afirman-que-continuan-filtraciones-de-acidos-desde-los-bronces-y-explican-medidas-para-detenerlas/"
     }
    ]
   },
@@ -701,6 +706,25 @@
    ],
    "medida": "Orden de retirar remanentes, sellar diques y monitorear la cuenca",
    "responde": "2026-12-19"
+  },
+  {
+   "id": "j-28p",
+   "fecha": "2026-12-28",
+   "carril": "justicia",
+   "titulo": "La empresa pide más plazo al Tribunal Ambiental",
+   "descripcion": "Para cuatro medidas, entre ellas el desvío de la quebrada Los Machos; pide tenerlas todas a más tardar el 31 de enero. No hay resolución informada.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American pide prorrogar hasta fines de enero el plazo para completar las medidas exigidas por el Tribunal Ambiental y CDE",
+     "url": "https://www.latercera.com/nacional/noticia/anglo-american-pide-prorrogar-hasta-fines-de-enero-el-plazo-para-completar-las-medidas-exigidas-por-el-tribunal-ambiental-y-cde/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Contaminación río Mapocho: Anglo American solicita más plazo para cumplir medidas y revela que todavía no puede desviar los deshielos",
+     "url": "https://www.t13.cl/noticia/reportajes-teletrece/contaminacion-rio-mapocho-anglo-american-solicita-mas-plazo-para-cumplir-medida-29-12-2026"
+    }
+   ]
   }
  ],
  "criticas": [

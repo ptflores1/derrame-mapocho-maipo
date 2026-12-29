@@ -434,3 +434,22 @@ Pendiente de revisión:
   protección de OLCA.
 
 No se pudo abrir (fuera de la red permitida de la sesión): eldinamo.cl, nuevopoder.cl y elmostrador.cl.
+
+## Actualización del 29-12-2026 (17:32 de Chile)
+Agregado, con las notas abiertas: solicitud de más plazo de Anglo American al Tribunal Ambiental (La Tercera y T13;
+cronología y línea de tiempo); Sernageomin y SMA sobre filtraciones y presupuesto de la SMA ante la comisión (La Tercera
+y CNN Chile; cronología y período de filtraciones); plazo de fines de marzo para el informe de daño (La Tercera); y seis
+plantas de Aguas Andinas aún detenidas (BioBioChile). Alimentos, gráficos y portada sin cambios: no se encontraron
+mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- Cooperativa (29-12): según el superintendente, la SMA formulará cargos por un episodio de mayo de 2025 en el Mapocho,
+  con expediente reservado y sin responsable identificado. Una sola fuente abierta; no se publicó.
+  https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-formulara-cargos-por-contaminacion-del-rio-mapocho-ocurrido-en-2025/2026-12-29/142451.html
+- Unos 80.000 litros de remanente citados por un diputado en la comisión, sin confirmación; no se publicaron.
+- La Tercera cifra en unos 183.600 litros lo filtrado entre el 23 y el 25, según reportes de la empresa; sigue la
+  contradicción con las otras cifras ya anotadas y no se publicó.
+- Siguen pendientes: análisis del INTA (miércoles 30), resultados de la Armada en la desembocadura del Maipo, recurso de
+  protección de OLCA, dirección de la plataforma de calidad del agua y atribución del disparo del 28.
+
+No se pudo abrir: mma.gob.cl (fuera de la red permitida de la sesión). La búsqueda no permite consultar adnradio.cl.
