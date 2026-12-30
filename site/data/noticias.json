@@ -1,6 +1,76 @@
 {
  "noticias": [
   {
+   "id": "9877cf1e6fc13938",
+   "titulo": "Académicos y académicas de la Universidad de Chile trabajan en el Plan de Recuperación Ambiental del Río Mapocho",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/30/academicos-y-academicas-de-la-universidad-de-chile-trabajan-en-el-plan-de-recuperacion-ambiental-del-rio-mapocho/",
+   "publicado": "2026-12-30T12:16:52Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "6ef37765a88e659d",
+   "titulo": "Ministro Campos descarta riesgo en verduras regadas por el Mapocho y dice que Anglo American “tendrá que pagar todos los daños”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/ministro-campos-descarta-riesgo-en-verduras-regadas-por-el-mapocho-y-dice-que-anglo-american-tendra-que-pagar-todos-los-danos/",
+   "publicado": "2026-12-30T11:47:33Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "9c15eebc96d236df",
+   "titulo": "Alcalde Alessandri insiste en que se debe declarar zona de catástrofe en la cuenca del Mapocho por emergencia ambiental",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/alcalde-alessandri-insiste-en-que-se-debe-declarar-zona-de-catastrofe-en-la-cuenca-del-mapocho-por-emergencia-ambiental/",
+   "publicado": "2026-12-30T11:33:34Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "49dadf3eba02559f",
+   "titulo": "De Chañaral hasta el río Cruces: Los desastres ambientales que recuerda la contaminación del Mapocho",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmdBaUZKemFyTzRtRXc4UkVZVGE0ZUUzT2pXekEtazJCTkhUb2piZVJTUFYyZjF5b2Y1cTJGTEFZeXpRSHkyMVBrMVg2ZW1KYzNYMS1fZGktTTNxSjZ4Ul9rQkVsTlVBMkx1UU41a0FvUGZJdFBVLXM5Yk4yZ24wZnljVEU2S1BWaXFVUTV6SlZwXzk2a1RubndEdzRmdC1LRWt5VVpUNTAxTjdjS2xUdXhtNzNEdlBGUHlYSUkyWnNkQTlNMWVib0VNVWI0VFhiWG5fUVdLMGFOdGM",
+   "publicado": "2026-12-30T11:31:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "182a5d1785f92fc0",
+   "titulo": "Chile: contaminación del río Mapocho sigue inspirando desconfianza en los consumidores",
+   "medio": "Acento",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ1U2a1A1cGZnWHppT3BRZDJHTlNrb243ZVc1VmhmNjFaQjY1QWRiaFNnMWp4TUNhaGk4YmtpS1Y4QnZFd0JCLTFOVVdYanhJbzJxMnJzOV93WFNydHRiSUZuVjBnRkVTLTQ5ZkJMcjVtbHlyR2lMbmdyM09DcnpFcHF5OGloYndXTExZcU41elVxMUUwckFkOUk2SFF0Uk9va3Z2WXJYVGVGRUFTMGIzVXRJUV9sbE50blFQallORUNqQdIBwgFBVV95cUxPZ1U2a1A1cGZnWHppT3BRZDJHTlNrb243ZVc1VmhmNjFaQjY1QWRiaFNnMWp4TUNhaGk4YmtpS1Y4QnZFd0JCLTFOVVdYanhJbzJxMnJzOV93WFNydHRiSUZuVjBnRkVTLTQ5ZkJMcjVtbHlyR2lMbmdyM09DcnpFcHF5OGloYndXTExZcU41elVxMUUwckFkOUk2SFF0Uk9va3Z2WXJYVGVGRUFTMGIzVXRJUV9sbE50blFQallORUNqQQ",
+   "publicado": "2026-12-30T09:50:04Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0eed56de28cec425",
+   "titulo": "Contaminación del río Mapocho mantiene cerradas seis plantas de Aguas Andinas y sin fecha para retomar su funcionamiento",
+   "medio": "tropicalisima.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcHpyT25UVTRuVlJ0UGdqd05PLWJDc2YtRjMySDRqZndJTnZVTWhXVXdBN21jNVVKa1ZETjFmMVZZeklSLVE4TWpIbmJ6dF9NcDRaVmdyZTg0U3RlU1p2eS1CYVJkd19zVkpsb0hmMmxpSGhBMldLS1JuVWJrckp1YmZJVlFJLWxJV0xReVh1dmFpWFRjSE9pR2otRDFialV0b2tPS0hnOWcydmJrYnlySU9CcTQ3QXRKR0VWVjV4N3NzeWRyMDNETVlfbmtaWEZuc0lQdTZtalJWWUoyZzJMQmo1M2V6aEtYLUl4LXZB",
+   "publicado": "2026-12-30T09:45:05Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "c210e0ae74aac019",
+   "titulo": "La contaminación del Mapocho pone a prueba al Estado chileno",
+   "medio": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUV9tbThqRzVCNG9uQlZNM3NiMlBjYUpNcXpDNzFxU0pwM0FzQzZxVElLbHZmU3dQeUJnWW04NzVYb3F5MmotTm1FN252ZXo0RjVNYUpSVDBhTDFaZXpLV2hQVzk1ZmFCNHFaN2p1SlV5bThEUnN6VlQ0dDY0SFZsdUpRRm9wUXAzZ25TT2RwYTMzd2JhXzJYQV8zV3BJYTNlZDR1QTQ4Rl9UaEhMLW1J0gHDAUFVX3lxTFA0ZHRGcU85SC1Ca2h1U3I2cWxZNVRjUHIyLVNPbnVnMndYWVZ3MEkxSFRFRlJHMWNJanMxZ1ROLUxSbWtpSW5DUmRwc3dITy1IWFhSQkc5RllKbF9yVEc3WjlyZndIaWtOeFJSME8yRVNWTjBnYjNaV2QyS1I1dzNPaFlVQmxya3lzOVpuZVRIaU5MdlRnUEd5cWk0SGNxeXNFLVY0YXdaT0ZPLXR3dUFJWXNDakhsWjdnSTRuRktlNWdjQQ",
+   "publicado": "2026-12-30T09:30:00Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
    "id": "3d64670acf1f8674",
    "titulo": "Los Bronces: medidas para contener la emergencia concluirán en febrero y arreglo de fondo queda para otra etapa",
    "medio": "Diario Financiero",
@@ -1851,6 +1921,16 @@
    "publicado": "2026-12-29T08:41:17Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "8f0caa71a050fbfc",
+   "titulo": "Entrevista a Jaime Mañalich, coordinador de Salud de CLAPES UC sobre el riesgo de contaminación prolongada en el río Mapocho por sedimentos tóxicos de la minera Anglo American",
+   "medio": "Clapes UC",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOemFzX0p3ZnN0dXVIRi1wX0szN2xURVVkM3RQdTk5amg1S0g0aGh1a1c1UXdkam0zVE01TFNZdTNWZWtGbDVBdGo2MTRGdFg0RkZTek14YWF0YzFIenpQWEprRzBRd1BnWTc4bFVTdnNYaFppUTJoU05GdFJzWWVtNkh2cnFFNFViek1OWl9oZkxpT1FVODl3OG9iV1FzVlc4cUgwa0hiX1Y1ZExvUjljRm85bWxreU13Y0NBaFdtLTZDUTRiZU5ZTjRIT2ZCb1lubnhDb3ZxbVNTQThDV0tpNXV5dmFabTRweU1EZWZKcnM5Q2JMWVltTWtQZFZhLWdwczdJN0pSM1dxbGJ6YkJzSU1JRHcwZTRkZXd2LWFzZnFlUWJFN3l2WExacVYyYjlxeGc",
+   "publicado": "2026-12-29T08:00:00Z",
+   "categorias": [
+    "salud"
    ]
   },
   {
