@@ -1,6 +1,454 @@
 {
  "noticias": [
   {
+   "id": "85e53165cbee4992",
+   "titulo": "Ministra Toledo admite que Gobierno desconoce alcance de contaminación en el Mapocho",
+   "medio": "El Periodista",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWt5NHlhWFlyRlI3YnJzVXFwaUNBNWZobkMtYVFrLUczREVHa2NueGtCVnJER1BPeExST0duUVVYanMzRGtTVm0zaDc4ZGhMLUhfMUhGUE5LNWtNNGxZTkxSN21zT1RVY2JJZWdXMjFPTjZSYV9WSWg1SkNwRy1EcVlscm9aNzNDZmhRVkFjNTJtaTFNcW84OE9BaG1EZEU0WEN2Q1ZLVWlNaG5mLWhZOWJEWTJjQ05MSmUxWlFR",
+   "publicado": "2026-12-30T20:29:51Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "55f755ad3f05f051",
+   "titulo": "Anglo American suma a René Aguilar para abordar los impactos ambientales del derrame de Los Bronces",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/anglo-american-suma-a-rene-aguilar-para-abordar-los-impactos-ambientales-del-derrame-de-los-bronces/",
+   "publicado": "2026-12-30T20:27:19Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "094e97cca2b7b1df",
+   "titulo": "Anglo American designa a ejecutivo para liderar la respuesta ambiental y social al incidente en Los Bronces",
+   "medio": "Minería Chilena",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEhON0pVbGs3Y1FNZzliNVkyYy1STDRQQ2owdGctTVNQSVd0WXV4Y2I1UExUTUNBY3BkZ0NIWG1BZWl3NFNOd0h6YjVrdjVnVVM4bDJMQjJlNm9wcFp5TEptZ19fbHFKSEFQRHVDcmJmUkh2YXJ5djBleG1FRUF6YVFTY3J3VnVRSkxneERHRlRPMnBKY3VsVVMwbmdWY09JenRwbkZacXdlQzlRblNmcGhxck1YRXBsWk5KTGQyV2F3bXpBdUE",
+   "publicado": "2026-12-30T20:14:39Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "55a9b3e974d87545",
+   "titulo": "Derrame en Los Bronces: Fiscalía incauta correos del último año de 15 altos mandos de Anglo American",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcjJiUUdaajBIbnZ6cWNqQ3UzWHFUMl9uR2M4SWJpUTl3WUVMMkxkZGkzWTNXa3JEMTQ2bFVFYkJwT2tLaWgwOXZGekxuQ2dwU2RNVjdXNUlNQkx5YS03cFdIdmZyOE9hS0VheEtmVWlpVTJjTHZZdUlyT0pMVmVKSmdxVTBEOXdJb1FyVWJ3UUdRSmY5bUhtdzhvdVVfWDh2ZzMydHJpZDEwX2lvVXdac3NlUTRqYWs5YWQ3ZVFlREZ1ZWx5ZHdud3dOc05wOWR6Y3c",
+   "publicado": "2026-12-30T20:11:43Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "d2594d05411eafd1",
+   "titulo": "Anglo American anunció un fondo inicial de US$100 millones para los afectados por la contaminación del río Mapocho",
+   "medio": "Tiempo de San Juan",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeGJUTzRjRnNZN2FDc1hNRHFpRHZfZzlvbDZ0QjlPS1ctVkMybTYyNHU1bU9XTnJ1Y1NBS04wM2k2RFlHVlNOVkp5Q3lhU3hnS1NENFlxVzNYU1U1dEcwUFpvUjVjbWM5djVVMDQ0dTNablpjS3hoM0h2R3V2VnBaUVY5YnAtOE10VDRiNFc0Szh4RjJ1dVhpaGdMQmNiSzd0bGI3VVV2WjZYM3RKMG5Oa0gzRDh5Tkp5dlIyeUhVSmkyOHZuYmZEN3Nla0dLTmVuZUFYWXAzT2xZLVo0Tkd3R1lTY0U3VW5iekxUQlVjVmowVHhUd3c",
+   "publicado": "2026-12-30T19:56:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "63e22813725cd982",
+   "titulo": "Greenpeace denuncia a Anglo American por uso de tranque Pérez Caldera como botadero sin permiso",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamhCSmdEWUhQeXIxSElTVHR6UVppNHlCc0t4Z2F6VlM5SkJlcW9hXzhmb0VNems4a0FZZmwzR3BCX0xjczMyRG1vSjlwY21zbTZUQlVDZUlSUlUwUDVIenQ3TXhJREFkWk1iLVJCTzVCUTVPRGFFX2EwWjNsV3NIWmd0RncydHVyUlJFRlBRemZYYU9QOGFYTTl3cEdpbGdQQVl0ckdFTjJJOUNGdlpzV24yX3M5VGZGblNJZlVBSFBUTU80MzNENEFQa2kzbXpEM3c",
+   "publicado": "2026-12-30T19:55:38Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f33e07df68cd305c",
+   "titulo": "“Nos fuimos a cero”: agricultor critica fondo de compensación de Anglo American tras derrame en el Mapocho",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNGpDSFhzNlpGVmc5NkxnY1BtRHY2ZGNtWkRDdjU4TTVaZzJuRFJWTU9FdnV5U2pyWUc4ZjJjSXZaSFM3a1NxR2V5Y2VxY2xya2t2T1owWC1VZ3pMckxxUmt5X0hWbHQzTEJJdlV5QTdUeVBLYmdNNDFZakxDamxSS3VxNG5DNUthTXh1QllJM2dIaDNiZ0FhamJWUkVUQWItZDk4czJhRDVkbDNVQXBEcmJSYkpiM1lNYlpWSnVBcXRiNkU0bVE4ZGszOWd3Z1dPc05DRHRDY1NTUzNiVE9sVmxXS3kyd3QxOTlKeXJIcmMzdw",
+   "publicado": "2026-12-30T19:55:22Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f0bae55290269bbf",
+   "titulo": "Anglo American destinará US$ 100 millones por el derrame tóxico en Chile",
+   "medio": "Radio 3 Cadena Patagonia",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMm9TdDBBUjlMZFA1R3BHV25hNDUxMlZYWjJMTG9kWUlzRDVtWXAtSDFwTURzSmk1c2R5alY4WFJKdnlRZWNDWXlnN0Q3a3pEdFREQl9tZGRKamJIU284N1RxbDNmVXlDWkoxdUpaU01nZkRmbW1GdjVDZW42UXNWMG1wSlpVbU5MVW01WWxGR01UOC0yRUZCZFRTZ3czTmxfdjFIX0pVQWZ1eUptOGc",
+   "publicado": "2026-12-30T19:48:09Z",
+   "sitio": "radio3cadenapatagonia.com.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "76e0df2e3fa49311",
+   "titulo": "Anglo American creates $100 million fund for Chile toxic spill victims",
+   "medio": "Latest news from Azerbaijan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3BfQ3FYcDROZjhmUXQycHMwSml6Q2lWc2JqWnJfZzkzRThCczFwa1diVG5tTExza0FoRC1yWUoxZlZmclQ3d1lEc2tYWXVqSHlRczlhMWd5T05aX2ZaYkdWVHQ0bFVISFNfeXJQT25aYTBqUHFvQTZ2UkVjNGE1aEd6MVFZYW1lMFlSMWhDVDBtZ0sy",
+   "publicado": "2026-12-30T19:39:13Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "dcce5d94d9d43321",
+   "titulo": "Anglo American establishes $100 million fund for those directly affected by toxic spills in Chile",
+   "medio": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGdVUUxfSjV1UW9POUJmRHRWTXRiOS10YU8wLXhWNTBjMldTdFp3UkZHN3hCZ01ZYjBmRzQ5aGpZSC1ReGxRSU96d3dMb1VuWGNxRzB0cGR6TGRUQW9LV0pxYU5fekZ2VGx6TXJYTkU3WDZJc1kySm53VTZQOEYyS3hiT24tTmZ1ankzUTBEdUFmelM1NFl3NGRycDc2bjhHUHc2c3I5TDg1N1MzS2lOUGZicjloZ9IBuwFBVV95cUxOZlpPUVJVRjZMc3JxRGdBOEQzckZfMkJzMmNWWnRnOVYwMHlhQlhvTjNWeVlwaTlXeV9zT2Jxc1NOZlV3V1hEdnFqWGR2TEppeHlqVHdFd3I5ZnktcEY1aVRsQ2pGZThiMi1TaHROc2VSeUN2SW40aVdOeW50d2JSV0ZfTDJ5TFhXQmtRLUtYcEd3ZnJWX0FGcjUzcHNxcy1PZ015dmJqM0xQcmltbW5OTE0tdkw1eGVJdWxN",
+   "publicado": "2026-12-30T19:35:22Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "59a05e6a653540c0",
+   "titulo": "Mas señala que fondos compensatorios de Anglo American son insuficientes: “Nuestras estimaciones son que los daños son mayores”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/mas-senala-que-fondos-compensatorios-de-anglo-american-son-insuficientes-nuestras-estimaciones-son-que-los-danos-son-mayores/",
+   "publicado": "2026-12-30T19:27:03Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "8119b37b72023c4e",
+   "titulo": "VIDEO | Así se veía Los Bronces horas antes de que Mas anunciara el cese de las filtraciones hacia un afluente del Mapocho",
+   "medio": "elciudadano.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ3hteEFRQW1uRm5fTUk2R3dXSFdlZ2ZmTWZod0x6cnNRTHgtRGNsQjNhaVoxaHlzNWk4R25JYm5fNHhOcFNwUXJDNHZ5WS1zVE9IbEp5VjVyYU55QXVDNkU4MHZ0RE1GYmpCazRCM3ZVeUdZU1dlMDBEQ3cwcEVTcXhSQzkzSnNhMVN0dXBjZ0NMR2hieXZCSE1IWHBGbzk0WmJkZVVSOThoY0FveGZ3R2pjY2ZTWnZwaXAtS1ZvdVJYTUZFcHpmeGd5aHJZd3ZqeDVONS1uaG1GTnI5b1oxandFZnJheHRCS0U2ajFfa2xHX3lkNFFTcHZjb1FEZzg",
+   "publicado": "2026-12-30T19:19:48Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ae961230b42238f8",
+   "titulo": "Fiscalía incauta correos de 15 altos ejecutivos de Anglo American en investigación por contaminación del Mapocho",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTlMxODBSamM1cm8wSUVwTzhlWUJqV2phTFJWa3pINXJMbmFRbXl1em1XSGM0bDBvVXExY1NfRTBOTEV5bTNPaEJhNm5LbWotZmpaU2dFN2FheWJUMDJHRG5idjBLWkx4MkJKTTRKOEZpZUJzT3VrOUxISGIwSE90Q3NBdXFROFZiR1FILXpzcmIwU0RGajJxQ29pMjgxU3BYdEFzZTB6S2JIVjFpNEc2RzFNRTlwX28wVnZnY0pIVkZKVjhKaFdNR1c5d0gwMUxOVFhaeG1lSjBWTG82Tnh0RWxB0gH2AUFVX3lxTE5QTmdyNnhDR1BnZUNodDlGQUFhNmd4YnpscVdxT1FDSU1VaDl3LTNaNkhzUERocm5zT3lRX2QtMVB6dFpYcmtBY1d2NllPU0tVUTlYTTlEUHBLUWJJcksxOFpfWTVkdWY4UmpMRGtaZ0Q4RE90cGlFRzFYWl9tczJNMUUySXdjQWxadUVTWEhCR1h0N0t6Q2RkY2J5eGNiUmdDRGluNWxCM0l0TkdJRmFHZUlRa0toZjFPbEhPZzY1WGdhMjF2UGtiR3MzSGN2NHlLUm1vNjBaT21YS1hWMGhTN2E0ZWs3c2ZnS2thOXJENi02cVM4Zw",
+   "publicado": "2026-12-30T19:18:01Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "a749b7e09951f57f",
+   "titulo": "Durán (RN) apunta a la SMA por fallas en Los Bronces: “Que no le eche la culpa a este Gobierno”",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZGRTQ3puRkt0cEtIWWJtRGJDUGdRMDI3QlNjUVRXUGVWOFNYcVJXS3dKemFmNGJWOE9Ja3lJZ2JtdHNQbHVnLVpmR1RHMVRaMXVPS2lKRjk1UWVKb05qaFhGRUUyaUl1TXZaSk5nb0dZMmQ4Q3U1QXVkRkNVdGhxUlRxMUpzYk1NU2UwMkFXUkJfTFdBWkVYQnRrY21jRFBPdjhtQ3Q1UnIxWkwxdDNnVF9JcklJQlljSjh3eFhpYnE5cFZtdmFrem50SWNMUVQzVDVMUQ",
+   "publicado": "2026-12-30T19:15:34Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "7acc735ba8127654",
+   "titulo": "Tras exigencias del Gobierno, Anglo American dispone fondo de US$ 100 millones para afectados por emergencia de Los Bronces",
+   "medio": "Revista Digital Minera REDIMIN",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDE5LTEyd3I2NW9CNHZJZGpDS3VhZ2lvekppRFpXSzA2SzU0M3Jkb2FvTjhsYnFROFdxemVaU0l4dGtSOUdJQzcxU1ZZTVgzVkI1NURfamYzallXNW5wNndoNEw2bTNYaFZhSWlGbVUzSldpenhiOG5tc2xQWnlYcnJmNlBMS1V0enM1YUFJejRBckRDM0lLX1lKV0J2WEJqVHFucTRqVUU0Y0ZIOTdjTXdqS3F0RjdVa21fV3l5ZWRnMGJ4a3hMc3hEdlBOSDE0Z2g5aTlVRmxTcm9l",
+   "publicado": "2026-12-30T19:02:44Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2913828eb7aa55d9",
+   "titulo": "SNA responde al anuncio de US$100 millones de Anglo American por el río Mapocho y exige reparación integral",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelNmanptRWlGcXFoVzdpRTV0bmVXcVFyZ1padVZVMUN5Z0s1aENBeDIzb0w5VGZsNXAzYkJmSi1sOHFsRVpMV3Y3MU1TVzNscnVHdXI1VE1sMU9xVjZZZ3Q2REJvaFlQLUJQUzB4ekNva01IVloxYlpWcU9lY05DSkdhUldYclk3cUx5SjM4WG80VFFVQ25ZbFRFajJLdmROQXlOa2hCX0RPVUFkNHBlcGNpd1VqY29Xc0I3bVVWTzRPRi0tSTg4aUo0MDZyMGxBUnNLSWZLeFNUZ9IB7gFBVV95cUxOZl9yMVBEWERCYVhJV3JldXdBVkkwbUlERnA5X3N4SDNuZG92SmtsbzVfd0dlMzlRS0JaMGtfYzJNNFlNWjNxb2g0UzYxQjktZ2h6d2U3djhZV1hzQ0k5TVFxTEs0YUJTM1V0LXdCRG1qanQ0aW0teERoaGdjYTRlaUVWME80QzJFN3hDTk41clBialptOFQwVGQ0S1B2TEFaQ2k2eUlBRllTZGtXSzR0VDJYamIycXJOWV9JU3hsLWdGcjhpQUxzaWpKQjQwajVMLVZaZGlYTHRQS0t5dk5qNE1KV0poZzNCb05iMGR3",
+   "publicado": "2026-12-30T18:57:52Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "8de281d47be9ebd5",
+   "titulo": "Anglo American crea fondo de 100 millones de dólares por derrames tóxicos en Chile",
+   "medio": "eltiempomx.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzQyTWxGdVhrdm91MzlDY2Ytdk41VERKOTRnMmZUSHJqRXV1bC10dGZoeU8xb0tuaFV5MTgzcmwzZ0ZRalNlakdmeVBhcktrUlNiVE85d0t5WkZrOWdHb1FndEhoQ2xiTTZudFE1RGM4ejZMOWkxOHB0SnpyQ2U5N2pRdkFBWmVLd3hMLXZKdWbSAYQBQVVfeXFMTU5mV3ZxUFh5Tk1BTTNKTEhyZ3I5TVpvcmo5Tmd4WlFOdDN3SHFMSmhyTURmUTB2Ml9kdGswcXpKalBHcVNvMHJOeWw1NjdjaXVZOF8yTnphRGdkeUd4aGlOTGNVc1NhTFVHVWd6TVhqYzlUZmhQOFdSaVNkVkJFQXZOYi1h",
+   "publicado": "2026-12-30T18:53:30Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b6efd04482f5be5f",
+   "titulo": "Anglo American creates a fund of 94.3 million for those affected by leaks from Los Bronces",
+   "medio": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHktOFVXQlJfSnBOdDhiYXJmbTlydWZmZklfTWxtVVlXVDZiZ1ZDekU2REhmaGJVT0c2TnV3dzcwWExXcWI2dHJSSktESWQ0Q2RpeGdzWV9fd3FvQkRyWFM0X3NRUVF0cnBZZ2tySlJNR2tEZHFBYVF1OGEzaXJqdzI3aW85Mk9GdUc5R25FZVdzQTdGSmRmZ3lKMU9TSTRpVmxZN0pLNHZFQlBlZXl0UlZhUUpMYXVpM2VENGNSRDRtb1kzM1HSAcsBQVVfeXFMUFBRRVlrMThFSXZLUEtQSGZQSWptazF3eFcwWWlrSXpPdEY3bWY3bDFUa0JnVUZCdnpfWDBFb283Y085XzNRSENLSlFwZ0owWS1RRG9yODFhek9zQlYtRnQ4UkZQMjh2eTF3UzlhdmlYeWJVSDdPaFh6bm52MUpnZVlRZ2RIMU9FOENBdlVIZjdONjNOWGdWR1AzUHA5Y3ZrNm9lc1ZnY2QzN0tLOHpIaWlESHFGal9LMjRDTnFGS2E0LXdkQS1uUHE4R2M",
+   "publicado": "2026-12-30T18:46:30Z",
+   "sitio": "www.democrata.es",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "b638e4c4291765c6",
+   "titulo": "Anglo American crea fondo de 100 millones de dólares para afectados por vertimientos en el río Mapocho",
+   "medio": "teleSUR",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUY3Q3RTOHpRSHR6X0tKOFdYWEpnU1lpTFhBYjRFeDVxT01pSU5lV2E2dklUVkJZV1hyLTZNbjVxQnNLRjE0emtETG9acVlOaGFTbDAyMXlHclRWSEtFUTZ2VVAxWTdXb0R0dzVaWlhQTjlKY3pGRzRyWno3RVFfSU4xeE1meEZjX25TbENJYmI",
+   "publicado": "2026-12-30T18:46:11Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "608102d43b795a05",
+   "titulo": "Anglo American destina 100 millones de dólares a afectados por derrames tóxicos en Chile",
+   "medio": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQzhkRW8yQjMxR2hDa25qbGo5bkZEMmp5eVBraElzVzdtbU9BaWxsTzNYRTdJcnl2aUlRN240a0FURGFSbnM2c2Ztdzlnc18zSnV2clpmTWlIMmlyV1V3aGg3dmNWcFdRYjBBeGh3SDNhOGt0RzZ1VmR3NkxNQ2VSUTBSeUY4MmJuaGNVQWlrNzU5dm52ang2NU4yc2FzSzlSV2oycHo5MFdYd1k2QXljNFBsZXpOSTEwbTNOaWxvQlJYOWNVRVdYaHpEdkVUWHNiZW1KZlNzdmjSAfMBQVVfeXFMTV9aOXc4UlZiMlJmSnZmRlpJWHcwZlFnRW9mNUJ5SzU2ZF9mTmNiZElFX1VUa1FZZ3pLbU9qQ2xObnRJcEtQS0ZTQWpIV0NELXJqNkxRaTQyNllqLV9FN0RmbDFUMUZSX2FtM2lDTV91eUhEaHJGVjhCY3l0dkF2ZzFPQ2lJV1FfRWt5aU9jclZyWG94V0d5TmRRRURkVk4zUzVUUDZuS3ROem5pZG1SaGl1WnhNQ21HTnNTdTVZd0h4LUNtd01TQWRXNnRIZS1pMmcwclZWWjNkb0YtNVJaaFM5d3ZKc1hyczlEUVJJNTg5VEpV",
+   "publicado": "2026-12-30T18:46:00Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "0dcea46732aa14d4",
+   "titulo": "El derrame de Anglo American en Chile enciende alertas en la minería local y pone el foco en el RIGI",
+   "medio": "Letra P",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWjVYbXpwRFA4UEpDWm9xdXF3TXRSVnFSTF9DU3MzbW5jYVVLd0s2OUxLZGFpd1pNaUJrRkROYkdoMU9Kd1ZNeXdvTUx3ajAxbktvVzgtd1k0MHVmbzVFSm4wX0dlM05lbnFNSkh1ZU8xZFIwT2piUGNnNkJBSUliLWdPTkNVOVdpYXp0WnM5M0tENDlSaHJuRWpMTzEwOUJNa25sZXY3OFctMnpHQjkwQWpkMUF4c0pYZjRydnpyQ3IwRUw1bDFUcmZnUy1EQVBoWUNfaTVFREFDY20yRDU4",
+   "publicado": "2026-12-30T18:46:00Z",
+   "sitio": "www.letrap.com.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "c3c9482b7605baf9",
+   "titulo": "Contaminación del Mapocho: especialistas advierten sobre malformaciones en aves y mortandad de peces",
+   "medio": "VOXPOPULI - Noticias que entretienen",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUk5MHJTVWEta0JGN0p6UzMtV2VYdUYtODI1Q3NVQzJ1Z0tVSGR2NEcydjBpbEhFdS1FRVVyQ2w4ZS05TEx2MEZBTE9jQkZDRE0yam84bUNlTURsdi1lUW9vbngxa3NuTkRMZEIyajVfemVBSTJXRlA3SVJySVoyQ01EdXhQZUZRVG1RTHRvSTFFdE90eWhvcE9aZ0dLMEVzVERraU9kYTFXcEhreDdFb0pBWGVLTlNVNDRvS3ZLbnFyWHRFTklRYnZXb00xQkU4Vm1IX1FtdGY2ZWvSAdcBQVVfeXFMT0x5dkVrZkZueVpXRml2bENCQm9PRms0VTBiWGtkbFlaeFhEcnIwVnptWnJvTU1tT2dhSGllRnQxRjZsc1lvbzFFTVZFVXhzUFBVTTU3MWp0ZDJxek13UTB1Z29vTUd0dFJEdGZCWnBtM3lWTnlqaTBrTEY3cDR3VTdsSjh1aFd3N2Z4dWNVd0RPMkJ3U2RnVFZWMFdzMjQyamxDUFpqUjRiUGU0aTM2NDlYSWw3UEJnTXdhRE9PczBqZXhNWnp5QUZGdUg2eVkxajNQSUxwZ2s",
+   "publicado": "2026-12-30T18:44:57Z",
+   "sitio": "www.voxpopuli.net.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "044405149d6d3278",
+   "titulo": "Anglo American anuncia fondo de ayuda de 100 millones de dólares por derrame tóxico en Chile",
+   "medio": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEZfN1ZoWDR6LVg1MjRKODVyNHpXdk42aTVWZmNYM095WTM2VUhZZEpmdGJ0a1gtS3lDeUU2aXlxajdEMFlFNUFZSTZlUlRHbWlCNG5nUzloVUdoaHFpaUVXZnJ4OUpzckxXMmwtRDRZTDg0RkdkVzUwVXpPTmpodEVLeWdFX2tGWm5fQjlQMHhKd1JoV1VqRDgwZlBOUHNqV2Zaam1EVllnTE5R0gGsAUFVX3lxTE1Sd1QyTXBnWHlCNmZUSjFkOGppR2NsbVlXNzAwbk1HYUlaUS0yOEhNX0lpWkpodm9JX0diSmtwS0d5ckpvUHl5dlYwdEEycy1URENyQzg4cFZOUzhTVDVsNXdFNlRmdHNycTRMQXdHZ1UxY2ZST25sZjExY3FfdlluQWhXc3F2QkRZZE82YlVnOFl0TjAtcXU5M2x4aFFMVERndnRKdmVLS3F0OXM",
+   "publicado": "2026-12-30T18:42:17Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "380fc6f2c1ab4b17",
+   "titulo": "Anglo American dará 100 mill. de ayuda por derrame tóxico en Chile",
+   "medio": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaVdONHZXa1FDT2ZXdGNmajF3QmhfZGhQcE1naXhtVTQxbGt3OTFab0Zza053dFMteldkVWN4UWcyM0RCbTNHVmtmOHk4dlZXUjRta2xCVmdSN1RkVzVSdWFtT2pkSHdLU3A0OF9ZVlZVUGxNSFJiRWVBbGZBdFhvRjZ0dlA2TnNR",
+   "publicado": "2026-12-30T18:39:00Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "d4ac99599e4a40ee",
+   "titulo": "Situation Report: Environmental Emergency – Los Bronces Mine, Chile - N°3",
+   "medio": "ReliefWeb",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVQyRFRSV3VkTjJRY2V5Y2lCcWVYQzZlT0Yxbnl0WW56YkFOdjgwbjluZ2t6Q2xCc2lWdnkxdkdiU1pPdDlzLXRlREdsclBJRWU2ZUdCTGs5a1NCb3ZSYmQzcXdjczFZc1pNVjFzc3h4amx4UHdnOEJIVTI2azhLUnpZRERIM3M5NFczWDl2X0pweE9jNUlYTFVBcERSYnJwemhsSDc4VQ",
+   "publicado": "2026-12-30T18:15:05Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "03573a35cd526968",
+   "titulo": "Anglo American anuncia un fondo de ayuda de 100 millones de dólares para los afectados por la contaminación del río Mapocho",
+   "medio": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWVfQTlRQXpSUGx6eEZqd25QSUJuM1FXaWVtOVBzT0JUMnpobWo2Zk9ieElFQktmSkM4YXZzYnpyY2IzeE96YmJENU1yVEplNC1zRjJwTWhvQVJRdHdEdDhGZWtRenJRWVFkb0VCRkx1QkU4TXhfbFRoVFMtajl5b1NsTFBweGx4dFpTZ1hxaHRwQW8zT0k0YzV4MVZJZ2pxdHVuZ3l3OTZhcWFkSmlYSmJlV2tBamtFaWxVUHJfbTd4X2VYM0dRTFQxNnZtV21veXItYXJ0MjIxaVJuRFVGcjJOWElDTERVcXI4X3hPeTdHNmtacm930gGLAkFVX3lxTE1uYW5aUUdDbnloVUVvVXg4elU1QUUyVVY2YkhoZF90b1d1TkRpcXQxOU5sU2g5WmJCQl9kb3R3RkdXWnN6T1hxWExxTnBQbldWaU40UXVrc1ZVbHFXdk1kM2FoaUVFR2h2a0pWalkyaW9zVUtNU2Zya2tkMUdRS3pacWk3RXFaZzc1eHJUb3R3SHZOb0hjSGdKcDB1ZWZXdHZMMTdEMlB0ejNtc3gwUkg3WHNvbVZsS2k5WUNLam1vUndVYklBZzJ0WTlEZnhJN2pqYlFtX1RVa3NRRGlvdTdsTHdtLVRYYnJ4VVJPeFUteFU4a25MOHlBY1NYaTJZWkNNTmpjcnNfVVNhNA",
+   "publicado": "2026-12-30T17:51:40Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "fb2e51db28fcc80e",
+   "titulo": "Anglo America anuncia fondo de ayuda por derrame tóxico en rio Mapocho en Chile; destinará 100 millones de dólares",
+   "medio": "El Universal",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZzZLZW1DWjVjajNkWmQ2ZTZ1MTFmdGJ4dWNXR0IxYUFONnFwVkNuYlBYTnd1Q3ZETzlQQlltWVdRbV9oRUdXd3pldWRVVFlWMkRYVmNBcjR5U29xS08tbmVHR0E5a0JBRTFMQmtmeUtMc2tZSnRYQ3h3SUV2WG5iWlZXNFpDUE5WVWFpNWRXQ2tyc0hQZkFGQkszTFA4THdfQkNjVGRhODhGMnlsMExuOHY4U1V6MWFVd21nUFVxNW1Cd1Q3Qk43WGdtekFZeUlfZndKdXlCR1VRSVJ1a011TWtxN2VEUdIB-gFBVV95cUxOVnJMcjg5WEpIQnhIRzZXZlpjWDZLOE91THlmVDlFVFdkd29jckhLdGRPM0d1cHlrTHB1cUZ6UTRsT2swZGN1MFlYWVoyWERIanBTQXAzQ3dSSDVnck52c3E1c3lQS1ByMWNubW5nc1k4T19oUU1SRDl0OVJ1eV9wY2JmQ3JMWm1YMHhqME5TNF9CeXFnT09welVZRWJza3JFVlNyTXRFY1Y1UUYxVmVLUC0yOTVmeERMSVJtdlRvdGtwVDlOUHViTy04WW5YVlRMLUhrTTNhLTlDNlBXWGJ3dUtURTBvVjk4cDh1a3VrdTBmeUczQnhNM2VB",
+   "publicado": "2026-12-30T17:46:43Z",
+   "sitio": "www.eluniversal.com.mx",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "f829099dcf6e65d2",
+   "titulo": "Los Bronces: diputado Durán cuestiona al jefe de la SMA por justificar fallas de fiscalización con el presupuesto 2027",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOY0dzVnhISzZXWmxVbUdKN0tOTmNsNVJQeHplZlVsbUgzNERNOGttSlJ3cklUbmN0MGdEQmZEdkdtVEtWZG1jLXZEbnY4MUEzVXZJUjZ6UDhvSG5Xd2hXR2plbVZwZFJqZEJLZ041RjROVFdEX1VwT2lNNEIzOTE3Q21OcUdFbS1sNmdoSXB6eFUxYzhMSGVQUl9ZbnlZNjZ0LU5kVUZ6dXg0LTJLaG9YM1M5dzJOUGxvR2pZZTFLUWw3X29hS2VPR1lGN3ZXYWRUOUNUVE1RZUlGTXpvQThseXdGTG45bmw3UXd2enRFdV9GVjZ5YnZOSzMxUG9qbDU1MlJaVDlkVVQ",
+   "publicado": "2026-12-30T17:35:10Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "760f1105bedf4845",
+   "titulo": "Anglo American announces $100 million fund after Chilean mine spills",
+   "medio": "upi",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzhONVlRSENPWWE2dGdXUXJDeXFUbVdlZTZTcWpiaHMtS0JGM2pfNTlXejM2Q0xZdllYVHJNaHBNY0NhRmsyRkNFQVN6TUJoSnlxSktTaV9Bd0gtTldqTVBrS0U1THpDQi1rMjk5UnQyazh3RDBPRUpCR0NoSmlwajlzcVViLVBEeE9xNXZlMU5ic2pFTkEyTER4d0ktd9IBowFBVV95cUxQbm5QVHBLb0M5R2thcXpQb3pFRlYzbFZSdEF3S3ZmbmpkY3VJeVNLdVNzOG5PSUFwTjBhWllpOGxWYVduai1fdTRFUTJXSHo2X2pDNEY2bmcxeG9TcGJGUGlPVGZZQmJwbFI4eUV2LXVjNUZhaDE3NTN6RnkwVTZjMzQxTFlrVUs5M191LUs4UWdUMlNKYkVJUDdxWVU1RUxZSzQ4",
+   "publicado": "2026-12-30T17:33:09Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "ec66e5b38954b4e6",
+   "titulo": "Minsal realiza estudios para determinar los efectos de años de contaminación del Mapocho y evalúa hacer un barrido nacional de los ríos",
+   "medio": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZnhwV01CRjY3dWVfT2d3aXU5bnE0ckUtUlk1bFE3WVZVc3NhZVY3OFhuSS1wZXhOU1RzQS0weGFYNl90ZHZVSHN2WU9CUjhpOGVDUXZEVXQzS3J6aExNTzJCT3BYOXNfLW5Dcm1OOHdhWjE5RW5lVVF3VXVPaFlybXI0cWY5Y3ZJNWJwSUEtOEV1a0oxbFlLMEU1UkZqdXhkTUdlMUh0WnBNblJxT0hFYkVwcFVFcXVmcWV6SmRrc0RxU0dBeTR0d2x3dDc0amxtT3F6TmhyUlR5ZjV2ZDRoUUpOWUFteTJWdm5WaEF6UTY1Q1hnRDVpQXlOS1R4em10dVE",
+   "publicado": "2026-12-30T17:32:49Z",
+   "categorias": [
+    "cientificas",
+    "salud"
+   ]
+  },
+  {
+   "id": "b1353e1926122c44",
+   "titulo": "¿Cuánto vale contaminar el Mapocho? Anglo American pone sobre la mesa US$100 millones",
+   "medio": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0hGcHJJd1BaODJuYl9SYTZlendvdm16TGxXNVBtZ1ZyMTFYTHlwMmJPNEdlVWlLbUwzNEY2RUxSNTVGaUU3WERtUXE3cjJpOTJtN0dDQkhtdnlSTUE5SDNsYjluTkhvYUxxSGZRR3ZVNTdWRk5McTNPVWQ2cWxHUXNDczltQ3hMUkVUTVViZVlLaXBwLUdmSS1oOGswODVIN05wQlhFZktFb0Q0SVU3UHBKR3o5bWlBMjd1VFNzdU9jRVNudXJQamxXMTMyUjZj",
+   "publicado": "2026-12-30T17:32:20Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "663eb346622981ae",
+   "titulo": "Minsal realiza estudios para determinar los efectos de años de contaminación del Mapocho en la salud de Santiaguinos y evalúa hacer un barrido nacional de los ríos",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/30/minsal-realiza-estudios-para-determinar-los-efectos-de-anos-de-contaminacion-del-mapocho-y-evalua-hacer-un-barrido-nacional-de-los-rios/",
+   "publicado": "2026-12-30T17:30:29Z",
+   "categorias": [
+    "cientificas",
+    "salud"
+   ]
+  },
+  {
+   "id": "0c85ad0d8811510f",
+   "titulo": "Anglo American offers $100m support after Chile mine spills",
+   "medio": "The Times",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUpXWl9PSWF1UEN0eVpLUnV2S3JkVlB5WjJ4ei1MdEdvWU0wU2pLejA5UllYVVpnVjhGRUdrdlJJYmlCRnZtcGRGcXpNd3hEQzU5dWR1dVlXcFhnUGZnQ2ttaEFhZ3NQc080N2ZNWHdtdlBuY2Z0cHV6WmJxZEp5eWNWWWxKZERxWS1EQ09SeDBTOFR1U0Z4Q19RbTJkWUNZWDM4eEVaWF9HeTg4SEhDWXBURkNKY3BkNFA0Tg",
+   "publicado": "2026-12-30T17:30:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "eb432161c28332a8",
+   "titulo": "Anglo American to Provide $100 Million in Relief Funding After Chilean Mine Spill",
+   "medio": "www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2pIdWlkWDZGS1Q4TzdkalNybHJNSmtEeVZDTDNvRDVCRGVIRm9JSVpXSXJUd19kLVJSZkVELTJ3dlZVWngwLUR6elhaSXFfY2pVQ2dFWDdCaW1Mb01yMXo4N3VkWmtkeFhqY05vZmxpSVd6eGtNZ3lOV25Ea01rNFVITlQyQ0dvUDRSc05fSi1iaG1rLWZ6Y1BRbDRuTW1BbHdobkFFR0ZNOE9kd3R2dmZyZVY3ZUFXSVMtVDNleWlyNEVqdDk3bGtOWnRZUQ",
+   "publicado": "2026-12-30T17:22:51Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b595f9c4213e02ea",
+   "titulo": "Anglo American pledges $100m for ‘urgent relief’ after Chile acid spill",
+   "medio": "News24",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUVh4dnctMmFXVWgyZjVvMmphdTZaMkxmNzNqa1JGdWE4ZGdjWldkX2dOd0RxWEFoak1qTHVXOTNuVGhsLUVzRW5qVFd3NVB3VVpSY3VzQVUyNF9ZQk5RYWUxWDZ2NmU2ZmpkZUJJc0JMQjdzSFZvUDdiTEpRWkRHdTh1V3d2MnZzTi1pYkQ3T1hveWUyRW9RWmF3QlJDUF9tZGlqcmR6RXZsTjM5Y00wcDc4MDNWTlU4ck5zMQ",
+   "publicado": "2026-12-30T17:20:48Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "33b663cc94de4330",
+   "titulo": "Diputado Durán emplaza a superintendente de Medio Ambiente por Los Bronces y acusa que busca justificar deficiencias de fiscalización con el presupuesto de 2027",
+   "medio": "G5noticias",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxONzZhX1BRd1JvbTV5eU9KaE9vbjFHMEc2Y0swZ2MzaUkzekdKRXRfR0V0RkVrWmNMbzlDUWtmSTVvSWVoRVhBMnF0eDJ0U3J6WWJaLTVoaHdzWGc4Slk1ZE9RUTJ6Y1VTSm0yRHE2TmVPLTNXeGJ6ZzI3TklCWG9FUXRzeW5JUVhjbkl4M3IwUXlfejFvWlpSRVprU1NkUHhBVlJCaDFHb2M2U0VFVVlFLVc5QnVWaXVQLWdJYnlSVFJ5TEpuT2xNb0JQa2hGQXhlTHU5dmJaRHJOcXo3Q3JMLVlDY2hPVVM4Wk42YXJ3ZW1FQ0hlc0tJWXV6cTkzR0t6b29lV1lPdG52QnZnRm1qSGdra1BoNFQ0Q2VCeElRdw",
+   "publicado": "2026-12-30T17:17:34Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "78f85954a2e0d0c5",
+   "titulo": "With Chile mine halted, Anglo American offers US$100mn in discharge relief",
+   "medio": "BNamericas",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2lsLUtJTHBIemtaYndReUVyM1hOZUNGQjZtNW5sLVNzLV91VlJ1RFFPOXNyWk8xb0g0SGZkYjRXOTlGRnR5ekhSdDRhMnRDRlZRRFFLRzlCQ1V0TDh3YXcyQlJjSnk1cXVnbGExR1h4LWoxS05JOEswdmhidzVieTdVd2NMTHhvajk4TzJRZnhQd19iMmZ4NlFHdkRVdEM4UkUwMVc1MnFGNFE",
+   "publicado": "2026-12-30T17:03:45Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "6821f7814a1d0811",
+   "titulo": "Anglo American compromete US$100 millones para afectados por derrames en el Mapocho y Gobierno responde que es “lo mínimo”",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWV2NFhTMVhtMjZZSmJtRUtEczJrVTR5Tk5aNXl4akVfLVFvbmVzcDNaSFp5MjBob1ZYaS1MbEYxZF9UWmQycUNQelNYblFsYVN6dk42UUtPQTdiZHg3cVdCalhXWnNXZnluaU51Tmd3dXJYQ3NaeVhJRmcyMUNOdEtxS3dycGptelphZS0tZGxVNENpTzIydUhZSUk0a2lEQTNPVDFmRWxGdkhMaUlySDZzTTcwVERlZEJnRjN2MTdpX3hRems5OU9xWENyYWs5WDI1Q2JsN1ZzM19JMTZ3blBRdEc3RC1WVUJGYklIb1JvQQ",
+   "publicado": "2026-12-30T16:59:06Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b832f5e28336cca9",
+   "titulo": "Anglo American dispone fondo de US$100 millones para afectados por los derrames de Los Bronces al río Mapocho",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVm91TUZCb3l2MUpVMUlEazVNeGw1Uk1lSGg4OVVKNDNWVGZKazB1RGN6S05mdjVzX1hJNm9IR19xSFU1LXlZQ0FPUWYxTHoxUElva1JQMjJ4aXNrSzZKVjl0OXFNbi0xMFNvbjdYSjR0dHBpbXhscnZxWEROeE1XV3JBYXZXYnZsV3hGenVLM29wY1Z4blY5ZHJjTzZxUTd6QlBNZUp3a0RLdw",
+   "publicado": "2026-12-30T16:58:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "d672cce3a19abde2",
+   "titulo": "Anglo American destinará US$ 100 millones para atender a afectados por derrames en mina Los Bronces",
+   "medio": "Rumbo Minero",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWdLYlZtV0R4MmJMaHowX1Q1OU5TWFFaQ2xQNnVodk1wWWFNQmp5TWJKT0ktY3gxQzRSTkhTdDh3bmJVM3lqZTktSURxZExqcEc5dTVrc2pxVEkxOTBHM09HMkxRdmRLVkZLeHRKQlU4eWxqX2JXcFFBRlBhQzl2V0ZGTWRyWGN0bE5ZTTJsRjJzN05xSFY0SFRrSmJQWkRtUGE5NW9GTHBtbGVUNGI0VG9RWGJ5QTl3NU1CY2pJY0JwQWlyTi1BSGxHWW1uZw",
+   "publicado": "2026-12-30T16:45:21Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a0a6be108ea56f57",
+   "titulo": "Anglo American pledges $154.45 million in relief over Chile mine spills",
+   "medio": "Mining.com.au",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JOHFENTlIM0ZyYWJzSmtHZXhiNkhMcjloVFViVDlXUHV5dVVvendhUUFxRDJNUW5vZ0hfb05CMTFHWThsZWJSRUlITVFBOXpFTUR3RElYRXI3aWsyQXhoMmU5MzRoUDhQOTlyXzZHVWZmaC1yRkRHQklB",
+   "publicado": "2026-12-30T16:36:01Z",
+   "sitio": "mining.com.au",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "14dbe9e1bacdeea9",
+   "titulo": "Anglo American mapea dónde podrían quedar contaminantes del Mapocho, sin confirmar su presencia",
+   "medio": "Revista Digital Minera REDIMIN",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnRsdWtYYTFNVzBtQ202dF96V2wtRTJuczBBN2h1THAwT1BReW1kandOaHRBNkNFajE0d0VkaU8xeUd5LW9rMlhUWExlVDhQdFYzTmVUN0Y3SmM4ejFoX1hmNy1YRGsydkxLa3FIOVZlQnVNQnVRT0YyUzBETE0wa1F4Q29aYWJpa0FCRlMyN3c3Tk1vWGRsOEpaRENack41MVViVDYyVW55blRrRy0zUXlnYUpyUFRC",
+   "publicado": "2026-12-30T16:34:15Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f550d81dc0edd559",
+   "titulo": "Cómo La Moneda intentó contener el flanco que abrió el superintendete de Medio Ambiente por la fiscalización de Los Bronces",
+   "medio": "La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSENHdHNaMHJQNFNxdjBmSVlvQ0hEQTlVOWFYRGV3bE82SVM1S3k0WlZZS0h2OVhNSm9ub04xaHpIS3lGVzNMR1hzYTBoNHQ5cTZPV1d4TjMtVWhicWtOZHhvU3U2UjZkQy1WaE1FM2ZEUncwaURGeDZuODZpRDR6TzNRVnlHdGliN25VY1VsTHFPeExvSEtkRU8zM2tsNlUySi14TWVqNjFMbk5CaTZ5Z2FOUlk4M0RSSkVLckdvQWp2R3hMVmZvM3hYb2t5ZVFydzV1MEJnSFRzU2d2VmlqUVBVcGdJSE9JTnNhY1E3TnVJRnlNdXllRmRMSdIBnAJBVV95cUxQUXhtQkZPOWdZX1hyXzkySEw3bUh3cHZXZWhnLWdBNGpBcXRXNzc2VVBYYnVWblptUmFrWnMzbWhZNFdUZVlaU3ZCbmdGZWNEa1ZZdjIwa2Z0YUw2NTlXMm92WGp2MVRtRWVwZjFfc3dtRzVLQlhBWl9qd1NLa2I3QzNia0ktcmtTb0pUNU9YRjQzNkJ4QmszYmZNQ3gza3I0dGc4MlVSQVdQeWx0MU1HOWQyODFUamhUMGpodGNBR19BSUFpbTY1ZUdyR044a0JSYnNVWS1zZEZsYlJRM3JEbG5JSmZjMXFQZlpvNkVHWmVhU2g3VmdReTg3eGMzSmxaZTkzWTlYWkJ1ZVNfYk83bUtwWmZhOUR2TWllaQ",
+   "publicado": "2026-12-30T16:32:47Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "58706e24e05307b6",
+   "titulo": "Latife Soto explicó cómo anticipó contaminación del Mapocho en sus cartas: “Sacaba las cartas y aparecia…”",
+   "medio": "Chilevisión",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVmZOTmY1eW53Ry12X0l6TE9IMjVGVG9SZTlvajZVR2k0MTFnQlF5Z0g3a0FIenBGOUpqRmtJQmZHLWVKNFJLd2RTZ21TRXVqdGpOUzBEVlJHRXBqQkpuOFhlWkwtaUdjSnQyYWlPVUsweWtReGZJNHJFeDZITUFUMVlYWEpJOW8yVlBqdE85NFFYTjNRUDdhWUlfOVNLdDZEREVGTUZrVVo5ajFWTFVVaUN5ODVqTGQ2SWNpOURGTy1oQy1zMHh5MU5LYlBJbWtLV2FOalI0alliVG1xS3FibHI2dXFXSlA4N3R6eE1FOTJHczQ",
+   "publicado": "2026-12-30T16:31:38Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "ed08c5b878fc15d9",
    "titulo": "Los Bronces se diseñó para tratar más agua de la que podía bombear al embalse",
    "medio": "Revista Digital Minera REDIMIN",
@@ -58,6 +506,26 @@
    "publicado": "2026-12-30T16:05:02Z",
    "categorias": [
     "salud"
+   ]
+  },
+  {
+   "id": "4714ea9d87a49d60",
+   "titulo": "Anglo American Pledges $100 Million After Chile Mine Spill",
+   "medio": "Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdXU0OGZGYlg3QjhQeTdiYm9aWUw3RjhqOUdiYURBZWEzZlNSOTVPcGV6TVBRcjZSbHhpRzQ5SGJBZ2d6VWlhNU1BaUVHcEFUMC16YVlDZzRNTkJpYVd1eVRrbnI4Tk44OGxHZDNZbHYwQkdGaURab2ZRSnEyQTB4ZWF2QXFQdGxQZjlqd0tQbndmT2NtNWMtaGxpbW1IbzVaeXhj",
+   "publicado": "2026-12-30T16:01:41Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "fe4fbed1fc46a1df",
+   "titulo": "Anglo American desacredita la certificación de estándares internacionales de la minería con la contaminación en Chile",
+   "medio": "Minería & Desarrollo",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWUlzbkJfQ1hNQ0c2a2E3N2NwOFZRZ1NSdUNOZ1ZNN1kwSVNubEZrN1k2YWNCMHVnSWtHRGRIVk5NZWt6ZVNEclNCRGpVaHVEaHYwaXl1SFFQRHpmZWc2ODNybl9qN2h2Sm03M2U5Z21sNXlYNHBEQ3JZaHJOTTJmMWV0X3BhNFNlNUJ1RGxtc0R2Q2c1V0hHX0wtWm8ta2h2aFY4SzBVXy1Eci1ZeVRhSWlySGRnOTdhSzZwRkNLRm0zdmJtZ3pvUEhTY2o2ZWdIdk5DMkF1TXV2RDI5clZLTnJ3OFhHc0xxam1iODdxLVNJMWR3MUM0Uk9OcHdqNjd0YkZTRFg5Xzl4UdIBjwJBVV95cUxObVYzazFCeGRVYXdfcHdPeVo1czkxQ29vck9ZZU9fX0taN3FibXF0QnBzVHYxUk5NeWJQd3RPYVIzNzY2b2pQSkllaXNrdzNqZklRYml6ZmxtaGpKUzdyWmNtTUVFZUFYSmI1YVhZaEpUYks4VHJ6ZU5STjBEMUFlb1p3aDA3QlNRQXpEZGROejFlek9oUm9TZjBxZjF1SExvT1BwWFJPYXdKbkZhMmxWeHc1dHZiYW9wSDdVX0hlQTdqOVBHS3JQNE5URUtzc2hkV1ZFZzNkME5jOFVHUmpaM2V4WkxHY1kxRlRjM2tiVFBXdThqS21JT0o2am9SUjJTTkJybG5jUF96ZkVGcVgw",
+   "publicado": "2026-12-30T15:54:44Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -211,6 +679,16 @@
    ]
   },
   {
+   "id": "c5bf68bb8cd56d0a",
+   "titulo": "Anglo American anuncia fondo de US$100 mills. para afectados por contaminación del Mapocho",
+   "medio": "Nuevo Poder",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGtUNmRNQ3o4QkM0RVZKOWNTR0lvX1diN1JJUWgzUmt2WllQYTY5d3F3cmM2aDc5TS1vb2FkZHVrSWJMMzB1cWVvR1NFUldqeVJvRmtVTHJ6bDRFSnZybTdMZWU2cnlYc3huV2ZBZFBXbXNzVkIxYy1IY1FtanlmZm16cVRMTkRFZ2Fma194NDVSMDRGNGp2ejhzeEJXWnowWkd3N0trUUpfVzFkQW9IOHlMXzhSQQ",
+   "publicado": "2026-12-30T15:02:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "c4616b6a9f600516",
    "titulo": "Publican mapa interactivo que simula dispersión de metales pesados en el Mapocho",
    "medio": "Cooperativa.cl",
@@ -277,6 +755,16 @@
    "medio": "La Cuarta",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWWM3VkM4WUllbFA2N3NXa1F6cVh4S1JiMXhJWHhuT25tZW5CcFVZaWMzakpLb3hvdTZjbVFDakwyQW9BQWEzLXowUTFMY2ZwTU5abHV3SWZfbXctbU8xdkRycjE5WU90Z2N2MFREU2NzaVB5X1lTWHFpRlVBSFRBY2MxMUtrWmp4RW94Y1BHcnRmQmt2Sk9ROHR0SHh5R0ZtY1B1VzcteEdycDIzLU5zNkttbjU2TEdVRlBDa0lSY21fX3ZEY3dFNFE2ZndhaWtFa2pudHc0ajc5WFloVVHSAf8BQVVfeXFMTThMZ00zVEVUdFYybGVVWE12Nk96cUtaMTZudklvSTgyVEdFbTJKM18wRlJvXzJhSWxxd1NoaU15UmJmVVJzcEZLX2ZXLXN4M3VCMWYxUTd3Rk50RmRWRS1UMFR4VjA3bkNBNm9KelJUNlNyM3FEcXoxTzRUQnA3c1hZZGxQMkY2YURaWmxGQktIa2ZoOXQxU1NnVmp1Qm1BaFZSdGpZSzlNYVNEajhZaWYycUwyWDFHZnhTSGZHM3VUSjJqc3M4T1h3U1ZocnRtMGJjZnd0YzhLVVJ3RlpFbnBWamh6cVNzTmJTOTRNOEtvREVxdHFPdzM3MTJqZG5v",
    "publicado": "2026-12-30T14:50:42Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f7bb4ffb2e6f8594",
+   "titulo": "Pacto Global Chile le retiró a Anglo American el premio a la transparencia que recibió en plena emergencia ambiental",
+   "medio": "Minería & Desarrollo",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNllDT0Y3NEVRVzFqekRZUTFXLVU4TWhOQkdPSUZtMWl2cXRYTE9zQTE0QmNYNU04anBvUnc2TUJUVEh2ektiNngzUFJGdGNCdWpGd0pQRFVRWWFhTk5VZDFNZUdXeU5DblJ0SnRKYW9NMEJTM2MzMXdrUUI2UElRLXRXSkt4TXZhN2YxUTlnYjFsZmVTUHRONTRWVDZqQ2publRJXzFZcHRELXhDSDhwVjJHTWJPNnc3cTVHUXcyZmsxc1ZRc1ppVkR2bkZDRHlUc2d1QmJ1S1JYWThacjk0aEliZXZsMHdQdTlNSTE4NGN5aWp0c3FCeUdCcnJ4cjlfWFAtU2JZcFLSAY4CQVVfeXFMUHItam4tMHVCQjVrbmg5eGVwWkV0TnVGcmhYSUhXbXppNzIwV0FLelFMcWl3UDU1NkhsM3YtYnBPeUtha29rbWQ3M2NMd1BfTHhfTDk4ckpRUDdsX0hkdU1ubF9lNDF1MF9EVzBnM3M1ZzNPaXdsUno4MXZxU1ItVVB4ODBfWWZETlRtUGRFemE5bDNtZ1R4Q2swZ3YwcFF1NkRPRDVUSkdzeVk5RVAxVXFYOWlwX1RHbDhMOV85M21uVk5ZODF4MklkUUswNVBtTEk3OWVJVW5OLWZYWDkxM3g4UnVuTmp1RVNiT2tYdzJ6a25ZLXhCVjVlR2hSVTFlTjBkUThZOG90ZTdrSzdR",
+   "publicado": "2026-12-30T14:50:09Z",
    "categorias": [
     "otras"
    ]
@@ -443,6 +931,16 @@
    "publicado": "2026-12-30T13:35:25Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "e1742de6a748921d",
+   "titulo": "SNA conforma comité de expertos para evaluar efectos de la contaminación del río Mapocho",
+   "medio": "Portal Frutícola",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLXhYRXJPSjROaFotNXpGSjZTWTBLSUVIRjhfbGJWV2tqcmVkdTRrQ2tUN05jS0RSTkFsYUxtb3MtV0I0Y015c1NEbktEa3A5VjBBV3d3OGctTmdQSG1yQjVMVzlvZ1hpbmFrdHVXQ2YwXzJnc2U2Q25uX09qTHh0Vg",
+   "publicado": "2026-12-30T13:32:41Z",
+   "categorias": [
+    "cientificas"
    ]
   },
   {
