@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:32:00-03:00",
+ "actualizado": "2026-12-30T05:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2213,6 +2213,22 @@
      "medio": "24horas",
      "titulo": "Mas dice que Los Bronces no debería funcionar sin \"certezas de gestión\"",
      "url": "https://www.24horas.cl/actualidad/nacional/mas-los-bronces-deshielos"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-calendario-estabilizacion",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "Las medidas para estabilizar Los Bronces se extenderían hasta febrero",
+   "descripcion": "Según explica el subsecretario de Minería, Álvaro González, a Diario Financiero, 21 de las 22 medidas para estabilizar la faena se implementarían en enero y la restante, el cambio de una tubería, en febrero. Los problemas de fondo quedan para una etapa posterior.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Los Bronces: medidas para contener la emergencia concluirán en febrero y arreglo de fondo queda para otra etapa",
+     "url": "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
     }
    ]
   }

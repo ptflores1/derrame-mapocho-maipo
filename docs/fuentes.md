@@ -488,3 +488,19 @@ Pendiente de revisión:
   del agua y atribución del disparo del 28.
 
 No se pudo abrir (fuera de la red permitida de la sesión): elmostrador.cl y tiempodesanjuan.com.
+
+## Actualización del 30-12-2026 (05:32 de Chile)
+Agregado, con las notas abiertas: calendario de las medidas de estabilización de Los Bronces según el subsecretario de
+Minería (Diario Financiero; cronología) y dicho de la ministra de Salud sobre la falta de trazabilidad de los alimentos
+(BioBioChile y Meganoticias, 29-12; alimentos). Gráficos, línea de tiempo y portada sin cambios.
+
+Pendiente de revisión:
+- Grado de avance de esas medidas: Diario Financiero da 14 de 22 completas y Radio Pauta (solo titular visto) habla de 11
+  de 17; no se publicó.
+- Armada en la desembocadura del Maipo: el resumen de búsqueda de la nota de El Mostrador da una muestra con zinc sobre la
+  referencia (informe preliminar); la nota no abrió y no se publicó.
+- Recurso de protección de OLCA, análisis del INTA (miércoles 30), filtraciones confirmadas por SMA o Sernageomin,
+  plataforma de calidad del agua y atribución del disparo del 28.
+
+No se pudo abrir: elmostrador.cl y mch.cl (fuera de la red permitida de la sesión) y theclinic.cl (HTTP 403; la nota sobre
+registros de décadas de agua contaminada queda sin revisar).

@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-28T21:32:00-03:00",
+ "revisado": "2026-12-30T05:32:00-03:00",
  "general": [
   {
    "quien": "Ministro de Agricultura, Jaime Campos",
@@ -135,6 +135,24 @@
      "medio": "T13",
      "titulo": "Derrame en el río Mapocho: qué es verdad y qué no",
      "url": "https://www.t13.cl/noticia/nacional/derrame-rio-mapocho-verdad-no-emergencia-ambiental-afecta-santiago-23-12-2026"
+    }
+   ]
+  },
+  {
+   "quien": "May Chomali, ministra de Salud",
+   "fecha": "2026-12-29",
+   "zona": "Origen de los alimentos",
+   "texto": "Reconoció que Chile no tiene un sistema de trazabilidad de los alimentos, al ser consultada sobre lechugas contaminadas que se hubieran comercializado.",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Chomali y verduras potencialmente contaminadas: No tenemos \"un sistema de trazabilidad de alimentos\"",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/29/chomali-y-verduras-potencialmente-contaminadas-no-tenemos-un-sistema-de-trazabilidad-de-alimentos.shtml"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "¿Verduras contaminadas?: Minsal reconoce que Chile no tiene trazabilidad de alimentos tras 17 derrames en el Mapocho",
+     "url": "https://www.meganoticias.cl/nacional/539769-emergencia-rio-mapocho-17-derrames-trazabilidad-alimentos-agricultores-29-12-2026.html"
     }
    ]
   }
