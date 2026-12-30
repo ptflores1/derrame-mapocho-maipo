@@ -453,3 +453,23 @@ Pendiente de revisión:
   protección de OLCA, dirección de la plataforma de calidad del agua y atribución del disparo del 28.
 
 No se pudo abrir: mma.gob.cl (fuera de la red permitida de la sesión). La búsqueda no permite consultar adnradio.cl.
+
+## Actualización del 29-12-2026 (21:32 de Chile)
+Agregado, con las notas abiertas: dicho del ministro de Minería de que ya no hay filtraciones al estero, aviso sobre el
+deshielo y monitoreo del muro del tranque Pérez Caldera (La Tercera y 24horas; cronología y período de filtraciones), y
+balance de la marcha del 28 (La Tercera; cronología). Alimentos, gráficos y portada sin cambios: no se encontraron
+mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- Que no haya filtraciones es un dicho del ministro; falta confirmación de la SMA o Sernageomin.
+- Armada en la desembocadura del Maipo: en resultados de búsqueda, El Mostrador (29-12) informa niveles bajos de metales
+  salvo zinc, en un informe preliminar. La nota no abrió; no se publicó.
+  https://www.elmostrador.cl/aqui-valparaiso/2026/12/29/armada-detecta-bajos-niveles-de-metales-en-desembocadura-del-maipo-salvo-excedencia-de-zinc/
+- Recurso de protección de OLCA contra el Minsal y la DGA (Corte de Santiago, con orden de no innovar): varias notas en
+  resultados de búsqueda, ninguna abrió; sin admisibilidad informada. No se publicó.
+- Autodenuncia de Carabineros y estado de la mujer herida el 28: sin novedades comprobadas. La atribución del disparo sigue
+  sin confirmar.
+- Análisis del INTA (miércoles 30) y dirección de la plataforma de calidad del agua.
+
+No se pudo abrir (fuera de la red permitida de la sesión): radio.uchile.cl, americaeconomica.com, pressenza.com y
+elmostrador.cl.

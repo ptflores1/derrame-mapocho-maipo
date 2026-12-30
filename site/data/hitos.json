@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:32:00-03:00",
+ "actualizado": "2026-12-29T21:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -34,7 +34,7 @@
    "desde": "2026-12-23",
    "hasta": "2026-12-29",
    "hito": "v-23",
-   "detalle": "23 a 29 dic: filtraciones remanentes desde diques, según reportes de la empresa, el ministro de Minería, Sernageomin y la SMA.",
+   "detalle": "23 a 29 dic: filtraciones remanentes desde diques, según reportes de la empresa, el ministro de Minería, Sernageomin y la SMA. El 29, tras inspeccionar la mina, el ministro dijo que ya no había filtraciones.",
    "intermitente": true
   }
  ],

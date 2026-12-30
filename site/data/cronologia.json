@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:32:00-03:00",
+ "actualizado": "2026-12-29T21:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -1838,7 +1838,7 @@
    "fecha": "2026-12-28",
    "hora": null,
    "titulo": "Nueva marcha en Santiago por el agua y los ríos",
-   "descripcion": "Organizaciones sociales y ambientalistas marcharon contra la contaminación del Mapocho. Según La Tercera, se incendió un módulo de seguridad municipal junto al Mercado Central y se rayó la Fuente Alemana; la Municipalidad de Santiago anunció una querella contra los responsables de esos daños.",
+   "descripcion": "Organizaciones sociales y ambientalistas marcharon contra la contaminación del Mapocho. Según La Tercera, se incendió un módulo de seguridad municipal junto al Mercado Central y se rayó la Fuente Alemana; la Municipalidad de Santiago anunció una querella contra los responsables de esos daños. Según información policial y el ministro de Seguridad, Martín Arrau, la jornada dejó 29 detenidos y 25 carabineros lesionados.",
    "tipo": "ambiente",
    "estado": "confirmado",
    "fuentes": [
@@ -1846,6 +1846,11 @@
      "medio": "La Tercera",
      "titulo": "Municipalidad de Santiago anuncia querella por incendio de módulo de seguridad y rayados a Fuente Alemana durante manifestación",
      "url": "https://www.latercera.com/nacional/noticia/municipalidad-de-santiago-anuncia-querella-por-incendio-de-modulo-de-seguridad-y-rayados-a-fuente-alemana-durante-manifestacion/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Jornada de manifestaciones contra de Anglo American dejó 29 detenidos, 25 carabineros heridos y una manifestante grave",
+     "url": "https://www.latercera.com/nacional/noticia/jornada-de-manifestaciones-contra-de-anglo-american-dejo-29-detenidos-25-carabineros-heridos-y-una-manifestante-grave/"
     }
    ]
   },
@@ -2166,6 +2171,27 @@
      "medio": "BioBioChile",
      "titulo": "\"Se requiere estabilidad sostenida\": Aguas Andinas condiciona reabrir plantas por índices de manganeso",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/se-requiere-estabilidad-sostenida-aguas-andinas-condiciona-reabrir-plantas-por-indices-de-manganeso.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-mas-sin-filtraciones",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "El ministro de Minería dice que ya no hay filtraciones al estero",
+   "descripcion": "Tras una inspección en la mina, Daniel Mas sostuvo que la filtración informada en los días previos ya no existe. Advirtió que el deshielo superó un desvío y que el agua corre por el cauce antiguo, donde puede tocar restos de solución ácida. También dijo que la mina no debería funcionar mientras no haya certeza de que puede manejar los deshielos. Senapred anunció un monitoreo del muro del tranque Pérez Caldera, cuyo riesgo se considera bajo.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Tras fiscalización diaria en Los Bronces: Mas asegura que “ya no hay filtraciones” hacia el estero San Francisco",
+     "url": "https://www.latercera.com/nacional/noticia/tras-fiscalizacion-diaria-en-los-bronces-mas-asegura-que-ya-no-hay-filtraciones-hacia-el-estero-san-francisco/"
+    },
+    {
+     "medio": "24horas",
+     "titulo": "Mas dice que Los Bronces no debería funcionar sin \"certezas de gestión\"",
+     "url": "https://www.24horas.cl/actualidad/nacional/mas-los-bronces-deshielos"
     }
    ]
   }
