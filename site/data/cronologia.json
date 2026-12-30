@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T05:32:00-03:00",
+ "actualizado": "2026-12-30T09:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2184,7 +2184,7 @@
    "fecha": "2026-12-29",
    "hora": null,
    "titulo": "Aguas Andinas mantiene detenidas seis plantas del Mapocho",
-   "descripcion": "La empresa sanitaria dijo que no las reabrirá hasta que el manganeso se mantenga estable bajo los niveles aptos para potabilizar, y no dio fecha. Según la empresa, las últimas filtraciones no han afectado de forma sustancial la calidad del río y el suministro a Las Condes, Lo Barnechea y Vitacura sigue con agua del Maipo y subterránea.",
+   "descripcion": "La empresa sanitaria dijo que no las reabrirá hasta que el manganeso se mantenga estable bajo los niveles aptos para potabilizar, y no dio fecha. Según la empresa, las últimas filtraciones no han afectado de forma sustancial la calidad del río y el suministro a Las Condes, Lo Barnechea y Vitacura sigue con agua del Maipo y subterránea. También informó que el suministro en la región se mantiene sin alteraciones pese al calor y a las fiestas de fin de año.",
    "tipo": "agua",
    "estado": "confirmado",
    "fuentes": [
@@ -2192,6 +2192,11 @@
      "medio": "BioBioChile",
      "titulo": "\"Se requiere estabilidad sostenida\": Aguas Andinas condiciona reabrir plantas por índices de manganeso",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/se-requiere-estabilidad-sostenida-aguas-andinas-condiciona-reabrir-plantas-por-indices-de-manganeso.shtml"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Aguas Andinas informa que aún no pondrá en marcha la reapertura de 6 plantas detenidas hace un mes pese a evolución favorable del río Mapocho",
+     "url": "https://www.cnnchile.com/pais/aguas-andinas-informa-que-aun-no-pondra-en-marcha-la-reapertura-de-6-plantas-detenidas-hace-un-mes-pese-a-evolucion-favorable-del-rio-mapocho/"
     }
    ]
   },
@@ -2217,6 +2222,22 @@
    ]
   },
   {
+   "id": "2026-12-29-gore-financia-estudios",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "El Gobierno Regional anuncia que financiará estudios sobre el daño al Mapocho",
+   "descripcion": "El gobernador Claudio Orrego dijo, tras reunir a cerca de 100 especialistas, que se construirá una línea base del río al 24 de noviembre para cuantificar las alteraciones y proponer su recuperación. Agregó que buscará que Anglo American pague la reparación.",
+   "tipo": "ambiente",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Orrego compromete financiamiento para evaluar el daño en el Mapocho y advierte que perseguirá a Anglo American",
+     "url": "https://www.latercera.com/nacional/noticia/orrego-compromete-financiamiento-para-evaluar-el-dano-en-el-mapocho-y-advierte-que-perseguira-a-anglo-american/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-30-calendario-estabilizacion",
    "fecha": "2026-12-30",
    "hora": null,
@@ -2229,6 +2250,22 @@
      "medio": "Diario Financiero",
      "titulo": "Los Bronces: medidas para contener la emergencia concluirán en febrero y arreglo de fondo queda para otra etapa",
      "url": "https://www.df.cl/empresas/mineria/los-bronces-medidas-para-contener-la-emergencia-concluiran-en-febrero-y"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-agricultores-indap",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "Agricultura estima en menos de 40 los pequeños productores afectados",
+   "descripcion": "Según el ministro Jaime Campos, es el catastro preliminar de Indap sobre pequeños productores de hortalizas y la cifra podría subir. Sostuvo que Anglo American deberá pagar los daños que se acrediten, mediante un fondo que se conversa con la empresa, y que exigir un catastro definitivo al 15 de enero sería precipitado.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministro Campos descarta riesgo en verduras regadas por el Mapocho y dice que Anglo American “tendrá que pagar todos los daños”",
+     "url": "https://www.latercera.com/pulso/noticia/ministro-campos-descarta-riesgo-en-verduras-regadas-por-el-mapocho-y-dice-que-anglo-american-tendra-que-pagar-todos-los-danos/"
     }
    ]
   }

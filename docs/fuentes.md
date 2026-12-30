@@ -504,3 +504,21 @@ Pendiente de revisión:
 
 No se pudo abrir: elmostrador.cl y mch.cl (fuera de la red permitida de la sesión) y theclinic.cl (HTTP 403; la nota sobre
 registros de décadas de agua contaminada queda sin revisar).
+
+## Actualización del 30-12-2026 (09:32 de Chile)
+Agregado, con las notas abiertas: entrevista del ministro de Agricultura del 30 (La Tercera; cronología y alimentos),
+estudios que financiará el Gobierno Regional (La Tercera, 29-12; cronología) y suministro normal informado por Aguas
+Andinas (CNN Chile; complemento al hecho del 29). Gráficos, línea de tiempo y portada sin cambios: no se encontraron
+mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- "Se prohibió el riego en 35.000 hectáreas" (La Tercera, 30-12, atribuido al ministro): no se publicó; falta otra fuente.
+- Armada en la desembocadura del Maipo: en resultados de búsqueda, niveles bajos de metales salvo una muestra con zinc
+  sobre la referencia (preliminar). Ni elmostrador.cl ni armada.cl abrieron; no se publicó.
+- Gobernador Orrego: cifra de 83.000 litros diarios por filtración de 1 L/s; no calza con las otras cifras y no se publicó.
+- Análisis del INTA (esperados hoy, miércoles 30): sin resultados publicados. Al salir, actualizar alimentos y el aviso
+  del Colmed.
+- Recurso de protección de OLCA, filtraciones confirmadas por SMA o Sernageomin, plataforma de calidad del agua y
+  atribución del disparo del 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): elmostrador.cl, armada.cl y lacuarta.com.
