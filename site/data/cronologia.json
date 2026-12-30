@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:32:00-03:00",
+ "actualizado": "2026-12-30T17:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2234,6 +2234,38 @@
      "medio": "La Tercera",
      "titulo": "Orrego compromete financiamiento para evaluar el daño en el Mapocho y advierte que perseguirá a Anglo American",
      "url": "https://www.latercera.com/nacional/noticia/orrego-compromete-financiamiento-para-evaluar-el-dano-en-el-mapocho-y-advierte-que-perseguira-a-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-catastro-sedimentos",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "Anglo American entrega un catastro de zonas que podrían haber recibido agua del Mapocho",
+   "descripcion": "Según BioBioChile, el informe, encargado por la empresa y presentado al Tribunal Ambiental, delimita 62.064 hectáreas de zonas de riego y 889,3 de riberas donde los sedimentos podrían ser una fuente posterior de contaminación. La cifra no equivale a superficie contaminada: falta verificarlo con muestreos en terreno.",
+   "tipo": "ambiente",
+   "estado": "en_investigacion",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "Anglo advierte que sedimentos podrían reactivar contaminación en el Mapocho y mapea 62 mil hectáreas",
+     "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/anglo-advierte-que-sedimentos-podrian-reactivar-contaminacion-en-el-mapocho-y-mapea-62-mil-hectareas.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-querellas-violencia-protestas",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "El Presidente anuncia querellas por agresiones a carabineros en las protestas",
+   "descripcion": "José Antonio Kast dijo que el Gobierno se querellará por cada ataque a carabineros en las manifestaciones y pidió a los tribunales que los detenidos no queden libres al día siguiente.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Kast critica hechos de violencia durante protestas: “Aprovechan instancias terribles para nuestra nación, como situaciones medioambientales”",
+     "url": "https://www.latercera.com/politica/noticia/kast-critica-hechos-de-violencia-durante-protestas-aprovechan-instancias-terribles-para-nuestra-nacion-como-situaciones-medioambientales/"
     }
    ]
   },

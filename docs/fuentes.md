@@ -542,3 +542,21 @@ Pendiente de revisión:
 
 No se pudo abrir (fuera de la red permitida de la sesión): portalagrochile.cl, elpinguino.com, infobae.com,
 radio.uchile.cl, canal9.cl, elperiodista.cl y enfoquedigital.cl.
+
+## Actualización del 30-12-2026 (17:32 de Chile)
+Agregado a la cronología, con las notas abiertas: catastro de zonas de riego y riberas que Anglo American entregó al
+Tribunal Ambiental (BioBioChile, 30-12) y anuncio del Presidente de querellas por agresiones a carabineros en las protestas
+(La Tercera, 30-12). Alimentos, gráficos, línea de tiempo y portada sin cambios: no se encontraron mediciones ni avisos
+sanitarios nuevos.
+
+Pendiente de revisión:
+- Corte de San Miguel: inadmisibilidad (29-12) del recurso que pedía que la empresa financiara ayudas. Solo en El
+  Desconcierto, que no abrió. No se publicó.
+- Fiscalía: notas de BioBioChile y ADN (30-12) sobre líneas de investigación contra la cúpula de la empresa (dolo, demora
+  en avisar). Acusaciones contra personas; no se publicaron.
+- Análisis del INTA: sin resultados encontrados.
+- Siguen pendientes: Armada en la desembocadura del Maipo, recurso de OLCA, "35.000 hectáreas" con riego prohibido,
+  plataforma de calidad del agua y atribución del disparo del 28.
+
+No se pudo abrir: eldesconcierto.cl y puranoticia.pnt.cl (fuera de la red permitida de la sesión) y gob.cl/reportemapocho
+(HTTP 403).
