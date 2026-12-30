@@ -1,6 +1,86 @@
 {
  "noticias": [
   {
+   "id": "9b95f3f9a8ccfb35",
+   "titulo": "Anglo American envenena el río Mapocho de Chile: un crimen contra la sociedad",
+   "medio": "World Socialist Web Site",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VSUhoeFMzOEtYV2Ywamk2REYxWm9TNW9JX2hMLWNxdUNYWElKemdyb3VmQ1VJY3ZPT180TmhzT3cteFEwM3IzZDQ2U00xaUh1VV80S0JmWDBhUVpPczdYaHQ5WXB4YzVm",
+   "publicado": "2026-12-30T04:12:10Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ada645da6f15d9b6",
+   "titulo": "“Es imposible”: SMA reconoce que no tiene capacidad para fiscalizar proyectos como Los Bronces tras recortes de presupuesto",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU2JkNFowSy1Cbl8wX2JOVHMtd3JkM2VYNjZoYVBtQ3NfQ3NuRTExbHRIN0czc3JOR3ZvX2Fma3Q0MTAxaW9vOXVuUi1tT2xLZjY4V3pQeXFtbElmcUZqV2tUaVNCSUdoc3dyY3hCZllsLXRnLTlXcEpLdEN0WTg2VllKUEJCU2NHZi1GazVFVnp5aFMyTkl5WnVCbHVCdlJhaVd0UG5vZHhrdkRvZVl1aUVTMzRZaFF1ZF83NVZiSWpXNDE4SWNTU3FoV3c",
+   "publicado": "2026-12-30T02:09:58Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "66dd620267785600",
+   "titulo": "Los Bronces sigue sin nuevos derrames pese a deshielos",
+   "medio": "veredictum.cl",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUpOSXE2VWlsWjNiU2EwOURlMnBHZ1JSSXlzdVRnNXRtYmdqODJwaUlNcHpvUDExcWpUQ2VfeW5hNE16RmFmeWRmdmFpZnpQSjdRNGtGQXVzS1BXRlh3ajlLZThrUzNXS01fYnREaTRaQmdGZ3ZicnI1M3llVWozRG5Gaw",
+   "publicado": "2026-12-30T02:02:29Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "19cd801e344ba5a8",
+   "titulo": "“No debieran haber circunstancias anormales”: Pavez no prevé nuevos episodio de contaminación en el Mapocho ante aumento del caudal por deshielos",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/29/no-debieran-haber-circunstancias-anormales-pavez-no-preve-nuevos-episodio-de-contaminacion-en-el-mapocho-ante-aumento-del-caudal-por-deshielos/",
+   "publicado": "2026-12-30T01:56:07Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b71deef1965c92ee",
+   "titulo": "Crisis de Los Bronces: Orrego apunta a transformar el río Mapocho en un “ecosistema protegido”",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllZm1fRHpsNmt5X2VQY2JSRzdkRENTVkNpU2xkYTU5WC1VSVVYR1Q3TjJtTDFMem5sbnlYN2R1Ym9jZnhKYjRKclNxcjdwbEVIRzhtUWtUWTNxSzQ3TEhmZmp6MDZNOWFFUnV6dXVlaHJKa2FESDZCNDRkS3JaMGxHblBuNlNsNld3T3E3M0FMN0FWZmVCNF85WnRlQ04ySEl2U3hkN1lFY3BLVVNDR2NXQU9KTGNuMHNadWpwa1lXbjBFT3dCU1VEdi1yWFkzM0Y2Qi1lblBLRzduMnE3RzBFMDJ2UQ",
+   "publicado": "2026-12-30T01:45:14Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "3520357b18814af0",
+   "titulo": "Orrego compromete financiamiento para evaluar el daño en el Mapocho y advierte que perseguirá a Anglo American",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/orrego-compromete-financiamiento-para-evaluar-el-dano-en-el-mapocho-y-advierte-que-perseguira-a-anglo-american/",
+   "publicado": "2026-12-30T01:43:53Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "bf265026109d1f5b",
+   "titulo": "Filtraciones en Los Bronces y aumento de manganeso mantienen paralizadas seis plantas de agua potable",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTJJSTNVZVlLUTlBdlI3cFE5MTltUW1yWHp4MGJPUWg0R2JITHZnQzlwam1VR1lUekN0R3pzZFZVVFBjUDdPX28tS3hnM2FjQUh2RU81THlkSl82VjB6MndzVDdJOVE3Q1lONmRGbkNycEhVV2k3MkZDdVJsRm1IVldsaVVYZ2xTbGd0YWJUQkstYjBUMmhDajVzZUN6MnNNRTN4Vjl4ZDAyamg2WWh6YXJ1ZlpKS0ozWUlQbjBtMWpXWDMtajZn",
+   "publicado": "2026-12-30T01:43:00Z",
+   "categorias": [
+    "salud"
+   ]
+  },
+  {
+   "id": "aa7041fab4b0b58f",
+   "titulo": "\"No vamos a aceptar que se nos trate que venimos a mentir\": los fuertes cruces que marcaron comisión investigadora por contaminación en el Mapocho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMGt3U0tlc2Uzc3hkWUNGTy1GRkw4XzVyYnQteDZTZDlab0o0Z3NpSTFlMWg4akVKM092T0NCaWlnT0hxXzBDQl9Lc0E3SVBoVUZIOG1hU0kxektNc00zVUt2dmtlWG1paTBUSVluaGtXSndoaUZjQUg4ZlpYaTl1RllGS2lkaHN2cUJwOFdCX0NOc1g4b0F1RGZ1cXFRQm5iT1diNTdhNFNQUl9tZ3JPQzRGUWRqbjh6Z084ZlI3WmVMd2k3N3d1Y09RUXpXeDQ",
+   "publicado": "2026-12-30T01:13:25Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
    "id": "4dd61b8955a8b1bc",
    "titulo": "Las razones de La Moneda para no decretar estado de catástrofe por la emergencia en Los Bronces",
    "medio": "La Tercera",
@@ -181,10 +261,30 @@
    ]
   },
   {
+   "id": "01688c3351a68510",
+   "titulo": "Gobierno evalúa desalojar campamentos por contaminación del Mapocho",
+   "medio": "Nuevo Poder",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVhVcUlGRjhac3pVdlExRHg0SHZyY0Z2V0VuOVpsYndIbTExR2U0aXZNRFhXR1VZdjEyNThBZmJtNTlRblMwTHNRMnF2Q1pJRVJrLWpwTzNDZFN6b2ZMWnNJRkdXYXJITWJHeTF5bTZ2YkVsZHZUS3VtdWdKT0h4aHA5TlliRFpYR0xaZS1qOWQ0Z00tQlYxaUNB",
+   "publicado": "2026-12-29T21:48:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "d75ccbd9e54379ce",
    "titulo": "Superintendencia establece que episodio de contaminación del río Mapocho en 2025 también provino de Anglo American",
    "medio": "CIPER Chile",
    "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-episodio-de-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/",
+   "publicado": "2026-12-29T21:39:41Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "47c6cc205101cb72",
+   "titulo": "Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
+   "medio": "CIPER Chile",
+   "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/",
    "publicado": "2026-12-29T21:39:41Z",
    "categorias": [
     "otras"
@@ -266,6 +366,16 @@
    "medio": "BioBioChile",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2RkSDFMUkdON0p6VHJhbEdhdGFNUGxIcXpOX0ZEcm5acGxsejFyN2Z4dW5hSVU2cjd0SHlVU25YbmthNlhDdmRvVmZqUHZvVTgwc3ltYVRIME1yRjZHMkVKeGVHTDVtQjFYUzJfWjhFNWxKVExhakdHM3M3MnRYYXVrRk1uQXpWRld1YTRMa0hHWWJLeXdNZ3I0Yk54RVk0SHVCcVVpMjdFOXkzSzZCbUhTRGJ1cjMxdEJjZmlTbEVJbVRQcmQ3cVUzNHE3VHBGTVZmNndvRWkyUmdENDFXdEhJMU1xTDREY3FnNW05LW9ZSVhZNEE",
    "publicado": "2026-12-29T21:02:52Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ee78304fb1866764",
+   "titulo": "Tras nueva visita a Los Bronces, ministro Mas asegura que ya no hay filtraciones y descartó que falta de recursos impida realizar una buena fiscalización",
+   "medio": "Diario Financiero",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU01iLXhseEt2am1PRk1rb2g4cHN1c2NwXzdtcWFLNV95V0E3TFp4Z0tUdUJlaFdXc1hPOTJSN19NYlQtVjdqRThDc0dpMDhYVUpsMXFjak9scGdVYVhKUEVyTkxLeGtyMm1yaGx6N0laSVo1UUJmMmJLRmJuc28tOVA1WXhLM2Q5am00UEI1X1p2QW5fMFM5TTgyaUMwTktBbm84OFc0V3pCbTJK",
+   "publicado": "2026-12-29T20:55:00Z",
    "categorias": [
     "otras"
    ]
@@ -907,6 +1017,16 @@
    ]
   },
   {
+   "id": "8d80ab43ed1edeb4",
+   "titulo": "Municipalidad de Santiago presenta querella por atentado contra módulo de seguridad y rayados a la Fuente Alemana durante marcha por la contaminación del Mapocho",
+   "medio": "Municipalidad de Santiago",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVTA1czhMaG00YWgyb3FoR1ZTX3J3d1Nua2RQdC0xWkhUS2xnbzZ1SWxGQTk4WUg1dXlsNTZ6LTFQZUpsWFB5cUJHOTVRZnJoeVNibUwyRXVWOWlYNndSa1psWE5JTXFieDc3eUFDSG54dml1NFNnbEdfZmR2dzdmM25WNFNnUnNXNkNhNURaRTlfYkNCTzhiV05SMlRqaERPU2FLWkh2RUlLNWpuUkFyMV9Rc0RSY2Q0OGJ0VS0zbE9nRDVIcWk4clVKM3FXZlJRRjB2dnF1VVhfcUxDWjBEYVh3d1RLdkJ0a0wwLXZ6d1ZSeGpQX0RGUnNEOVlXYTVqdUdTTTNWNDJvQWFTNExvR25uNGc",
+   "publicado": "2026-12-29T15:38:41Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "92aa9c25327f3422",
    "titulo": "Los Bronces: persisten filtraciones y manganeso sube 49%, pero Mas dice que aumenta “un poquito”",
    "medio": "El Mostrador",
@@ -1086,6 +1206,16 @@
    "publicado": "2026-12-29T14:50:07Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "bb855b3aea680585",
+   "titulo": "Las punzantes preguntas de Mulet en comisión investigadora de la Cámara Baja por contaminación del río Mapocho",
+   "medio": "Crónica Digital",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM3FCeGpGMHhHazNnYmY3ZEJvUERkYVNMQlQ1S19qMm45bXg4cV9hOFdYdjRpOTM5cmdkeVk0Z1ZTVDJFY0JaYVRYYjhXOEo0enJQdVhMdnBXejBicTMtUnpSTk1FRHkxYzJVWEZIdVpnR0V4ZE1seWd4Xzc1ZmlONC1PeDVmUXFKanRGWGdfdVBhTTIxSGZxUnhoOW53dFBMNUdLSjJWTEZRQXBwUFlLcWZyMXVxSzQ0STRj",
+   "publicado": "2026-12-29T14:47:17Z",
+   "categorias": [
+    "cientificas"
    ]
   },
   {
