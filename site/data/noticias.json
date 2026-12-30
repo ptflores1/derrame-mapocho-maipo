@@ -1,6 +1,148 @@
 {
  "noticias": [
   {
+   "id": "4804dc5d0110fbaa",
+   "titulo": "Mina Los Bronces: ¿porqué Codelco está en silencio?",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2026/12/30/mina-los-bronces-porque-codelco-esta-en-silencio/",
+   "publicado": "2026-12-30T22:06:07Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2109d5c24851f828",
+   "titulo": "Chile: Anglo American creará fondo de $us 100 millones por derrame",
+   "medio": "La Razón Digital Bolivia",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbW5jS0F3c0dBV1FweHU4elo5RFo0ZTJGN0UwQWFYX1lCRE1pdzh3VTYwMExpcFdfS0tUNkRSVkkzNGxKclhtNm80S3VCUEVsaXp6UVNoTnJMUmZsX3loSVgzN0JfdjVMNVhMNG5UcDk3SGZMUWhSVlZvRHY1M0xNaEo0UFluclNSeUJzemNqSENGcjZOd0pRcmJfUFliRjVMVDcw",
+   "publicado": "2026-12-30T21:49:47Z",
+   "sitio": "larazon.bo",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "f40a2b163408e9fd",
+   "titulo": "Anglo American destinó U$S100 millones para asistir a los afectados por el derrame en Chile",
+   "medio": "Diario UNO",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeG5SQnhTRkdyaTRxU1MtNW5sck80NHcxSXh0OHQwOEN0NUgtU2Y0Rjl2OTVZVGVsazJnay0zWGctakZHOTZfZU5PaVY3UWFnNFV2UldpYzVQY2R4dXcxMEVOSmtwc3hGOEcwa0c1YmVlZldvTW9weW4tanhqaURfcWNiTlg5aHJrUTY3MEh2eW5Ld3pnQlctd2tTbVZ1SllkSWhJQnVtUTFjSVc4ZlBMcFpQRmdqTnY2cHNmVtIBwgFBVV95cUxQTDh1TG9sNXZBYU0zd0tvaG1QRy1tMUtzVWxEXzRqQnJUM3JBWVBLV1BNUWZScmpJcUxVRmppV09IWWRsUnBTTUEzb1pTUENTZllqN3d6WkdxektabjNDYklUSkltSXNpVDdSdTBHclhpSDB0ZlBhdDZLY3AxYzRDcElPNEhJVGJxdUFsS25CRDRtRzlNMTd4Q3lyVWZwbXNuN05JUWlHbFRZRnFDbzl6enY3UWV4YWlOOXItVmk0bzhFQQ",
+   "publicado": "2026-12-30T21:43:00Z",
+   "sitio": "www.diariouno.com.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "ac5decd730d65ff7",
+   "titulo": "Crisis en el río Mapocho: Anglo American designa a René Aguilar como nuevo vicepresidente de Recuperación Ambiental y Social",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckdYVXc4ZS1rakpYN3ZfR1lrNV9xTkpoWE11ZFhqdVpkTXhydUZlOXFleXhCTHNVTHROTHZ6NmV2cS1fTXVYb0Z2TjlYcUlGbE1kR1JKMHozaGlmYm9FOFhHN3ZNNWNZU0t0SUtLVXVERXg4cC1ZZlhsZU9KMGlGUjBNNGd1RDM2ZzFxTVU2S1hOS3Bnb1c1YkhmUVRkUXBKWk53",
+   "publicado": "2026-12-30T21:33:22Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "264334a215d4eb97",
+   "titulo": "Diputados investigarán contaminación del Mapocho vinculada a Los Bronces durante el gobierno de Boric",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZFpFaWNiRG8tbHZnekdiVkFjaFkwcndBZnZ4UmRZV2k5elpXeXVyVTZiTFVNYWgyU3g4TV9QTldJZXVvd2Y3Um40c2pkSE45M3ZBdy1PTDZZSzVxSllYYjhfQmdCdzhqWVVOcnJRUHRscEFRbnJLQ0M3cnNabnJtejR1bmltZFZ6TW1vSFF5dWd5Y1RmZ3VZeGhMZjg1RVd5aGdmOF9xU1BPU1Z3VThsb0k0QUtTa2ZiWjdSb0k5VG8yYXVnYTFRdW5vTHFZa1pma0V2Yw",
+   "publicado": "2026-12-30T21:30:59Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ff19161575e2937b",
+   "titulo": "Ministro Campos tilda de “alarmista y extremista” la cobertura sobre la contaminación del Mapocho",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdXc3Qy13M3A2WkdPWVBDYVFiV0JfX0lLT1lfSmk0cTZQdHhYMTJwWUVVUWxhdXVZQ2hJWHNEcTI3eTMyR2hiMTkyaVhUaXlldGVIbDFYbWduYldlN3pFYmVNby01dmViNFVORk5BRG1PeHhSdTdNck1aUS0yZXBWYXh1UWVockhjMlFwcHo4eEtLUm5GeDBUWVgtMEpZQXR5VmNPdWwtcktXcUtmcWlRdzVlcnlRdWw4aGZDVll0cldfS2lyXzVGYjFZONIB3wFBVV95cUxOSzFSTGVmTlBKaWI1R1VTNXVZVEp6Z1hHQnR3MXl2bWFiNEQwclMxZk9VdUlWdjNKWXp6eDI1bmRGX2FkQWtWdFNKcXBtVlJhYlJPbWhhdDVxSGxYZUQ2a3ZNcHBPYk9TWUt4NlZ3amY3NzBMVzhra1dxa05WLVhYV2V4dTNSd2k2bVA5NXNROUx4NmFuYXRtTkNJdkw3OW0tbnl1OU14ZGFkY0dlWUZRY3dreEZpZUdFUzBseTM3TjM4bXZhYzBwVlNzWnNiVzdUUFI4MnFTM2RiNFl0Y2lN",
+   "publicado": "2026-12-30T21:30:34Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "bc559c98fd50abb8",
+   "titulo": "SNA, tras derrames de Los Bronces: “Todos nuestros alimentos son sanos, incluso los de la cuenca del Mapocho”",
+   "medio": "Radio Agricultura",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1FUeHhyRVdoQ05GSHRQdGUzYU1xeEE2c1hOaEpPV250bFE2aUpTbmMyNTdLUkl5RUpBekNMOEI4MlJNU0xaOUdTRmVhN3FyZHNvN2ZuZGRGcEppTlFjeDkzYXhtOGxSbXNoa1RaaGd2MElMVGpxem1fYTNONktzNkx6VW1OQVIyVXpnZFZ2RlloaVQ0WVdxdnk2SzVqRHliZHdQZlZJRUtGeXlGdmhIQ3NYZ05UZlNIUEYtOVF0VGFfemt1RnpZVzRQOWN3bXJ1RGNYUmd4Y3M1X290SlBMaXQ1d1FWd29FOXYzMVJyTzF5REM3UFAw",
+   "publicado": "2026-12-30T21:26:57Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "b3c1853ae402845f",
+   "titulo": "Salvados por la campana: quiénes son Juan Pablo Schaeffer y Juan Somavia, los ejecutivos que dejaron Anglo American a días del primer derrame pero antes que estallara la crisis del Mapocho",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/30/salvados-por-la-campana-quienes-son-juan-pablo-schaeffer-y-juan-somavia-los-ejecutivos-que-dejaron-anglo-american-a-dias-del-primer-derrame-pero-antes-que-estallara-la-crisis-del-mapocho/",
+   "publicado": "2026-12-30T21:22:12Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f3969ed20588ebf0",
+   "titulo": "Los Bronces: diputados indagarán episodio de contaminación del Mapocho durante gobierno de Boric",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON0xPbzdCbTZ5NHRyMGVLdVNlNERIS3hIYVJaTXJEZ2k0OVhUaU96NklUMFplbHVfbGoyS3U0SG41ZHhVd1gzT2JmWlItMmZzbDNNazVGNjRJX2lHelU3ck96MkNCYjdncTRlTlJhWW1jNFJMckkzMFdqZ3ZIR2xpZUxRcXd5cVJqbHYwR0ZfZllCV0pMa2pNcDlncXRnVjF3eVI4YlNITVhkWTJYcHNkVkk1aFZ4bzZIQ2pVOTN6bGFIZ1RONDJROGJCMThRNFUxV2YtN3RzaWZhN2VpT3RYR2FOZTF1c1BXRGJMWFFnd29hYTAtbjF0djJWeC1jWFVXZ19nMHk3TGs4dw",
+   "publicado": "2026-12-30T21:21:40Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2f5484f0f009789b",
+   "titulo": "Anglo American nombra a René Aguilar: se encargará de liderar respuesta ante emergencia ambiental en el Mapocho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdEFiTWpDTVIyd29mUzBRa0sxcWIyZVhfSWNYeHpMVGtXRXlydDJHbGhkZklSNlIxcXF2Uy1LVXJveFFKZlNSVXctcTlEUEE1a2dOdnBHd29iTE15d1hQeFg5bWswWDRHeWNZNHBib0NWMzZyUk1HU1d6bVZQUHJPNjl1OXl3N3IzSmV5NTlpbG9WX0hUQm1DazZjcGVhWUtucDRmb09aMV9HZEVQVEtvY0VoYUFlLVNo",
+   "publicado": "2026-12-30T21:09:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "559d7dd82557423a",
+   "titulo": "Organizaciones de la sociedad civil exigen transparencia y rendición de cuentas ante la emergencia socioambiental de Los Bronces.",
+   "medio": "Crónica Digital",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSVhOQ1otMzh4NHgwSHh2MzlyaHMyejRjQmUzaEZMeW1uUUdKT3hYUFlMNEtHUklrUW9hRUt1enJrRTBieDhJZVBQQ2llaXdXZGJIQWRMMlFBVEh5eXk5S0ZHYnhRZVRNMHlOY2E1NkdLWmxrWUFoRWdfMDJGRnRERnNHdFRZYldweUVIa1E3dXpOTEtzNXlGNUdLTUxsX0tWZHc4WFBodW9LZjU5YTZDUWI3LTluc0JnRzVXbzFaVUxnVUEtbnowckpJZ25HUXZwTl9pWWRXbU9FRENneWJfdUI5YzFtWUx1MTRj",
+   "publicado": "2026-12-30T20:59:01Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "bc47e8872b97490b",
+   "titulo": "Anglo American's $100m Chile spill fund: mining's hidden cost",
+   "medio": "B2B News",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDNlRFFTSHRSUXhPcU1FcUUybkt4R09SdHpRUjIyR0hFTnV6dnMzNERmM0l0TG5vTEcyVldvTWJKUFBYenVMZzNsWXVSdExmS2xhVlVXbURucjA1X3g4ZmR1VmZVLVZ0UXRDOHBSdHliQkFaWXpVMXNUNG96Uk1JS3d1R1QtaUZ1RzY5czBn",
+   "publicado": "2026-12-30T20:42:47Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a915c34687296af3",
+   "titulo": "Anglo American destinará 100 millones de dólares a afectados por derrame tóxico en Chile",
+   "medio": "Potosinoticias.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOalVCWDBEaWxDTHlwTk9aZFhjOHFYa0F4WWRhdDc5eUY5d0VzRlUwanFrREFGUTFFNV95U2gxYUFDRGoxQUJhRHhEMG9Zci1uRlZra25vbk96SGVvYndpMmNzbklzc2dXcmlhVTNZa0hpbVVxelNqWjRKUFRWVjdOMDlvSHdncVdJNjRLMXRxUk9sRkNhYmNvanphaXBCbE9qTXZEZzhWM010SFlxS2c1b1NsTWhRZm4xcG9jQmozTENkZTJaeEE",
+   "publicado": "2026-12-30T20:39:56Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "52845c9357dae51b",
+   "titulo": "Crisis del Mapocho: ferias libres advierten pérdida de confianza por contaminación vinculada a Los Bronces",
+   "medio": "Canal ViaX",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb013ZDlHVkRlQW8wMXoxZ01veTdyeXZqaDduMG52X2gtNHZvRFExMVowVVlOWXd1ZlVjaFFyQVBOVExacHZpNFlaTnBwUlhCYjFhNHlGVFZLSmlDbGVVbjZ4OFdiTGVsYmtiejZ0NUdkOEpvVnRSRm5KTjVtUG9rRjZudVBUaXpGTnFMbFo0WTdwdXotTTVyX1dId3N3cllPOFpyVHBUQkNXSV82TnFkY2p4ejZZM3VLUWJPWlAyanFNbEhKempjY1NTMXZ3WVg3RFow",
+   "publicado": "2026-12-30T20:35:41Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
    "id": "85e53165cbee4992",
    "titulo": "Ministra Toledo admite que Gobierno desconoce alcance de contaminación en el Mapocho",
    "medio": "El Periodista",
@@ -13,6 +155,16 @@
   {
    "id": "55f755ad3f05f051",
    "titulo": "Anglo American suma a René Aguilar para abordar los impactos ambientales del derrame de Los Bronces",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/anglo-american-suma-a-rene-aguilar-para-abordar-los-impactos-ambientales-del-derrame-de-los-bronces/",
+   "publicado": "2026-12-30T20:27:19Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "55f755ad3f05f051",
+   "titulo": "Anglo American suma a René Aguilar para abordar los impactos ambientales de los derrames de Los Bronces",
    "medio": "La Tercera",
    "url": "https://www.latercera.com/pulso/noticia/anglo-american-suma-a-rene-aguilar-para-abordar-los-impactos-ambientales-del-derrame-de-los-bronces/",
    "publicado": "2026-12-30T20:27:19Z",
@@ -38,6 +190,16 @@
    "publicado": "2026-12-30T20:11:43Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "a3edf1a18bc3d204",
+   "titulo": "Indagan filtración de datos personales de Kast y Boric: también involucran a Anglo American y policías",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTDJ1Tkk2cWotMUFEUER6V0lrYUdoVnU1NG1JN0NxZUhrRDhKdnB2OXFwT0NTZzY3SmtSdW5yNENJbjctOU1fVGpNVERERjQ3U2RJQl9XVkk3Z3pvVWwxZUd5dGF1YTVHSzhQUlcwLUQ5d01rWU5hMzdvUDRYeHRrNGZTSGtQVmVpVEV4Y1d0YjdIdm9wVlhEVlYtTTdNZXRMMFhMdVY1aHZxTWg3d19JTWdKaVdJTE12V0loRThkbDZadnd3Nk1fQXN6UkZObkFGckR6eE5Ud1VYMm1ISllqZ2tTYThOeGxkYUpIUVBKM21oQTBiazB6elc3REhnUQ",
+   "publicado": "2026-12-30T20:10:33Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -142,11 +304,31 @@
    ]
   },
   {
+   "id": "43ebc2eff5e05ebe",
+   "titulo": "Los Bronces: Ministro Mas descarta filtraciones y pide pagos para enero",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjAtV2VGNkd3QXkxcW9DN1BHU3JCd2xHMm5aR3JqcmFZLVVCMFBlQjYwT0FkMzY2RFpYUUt0VGFUYWhRWktCQ3poM1pnaTZUelpMSDU0MzdaWlhiUnl5czFQWTB6eldFZGV4LVhjQm4tT2NJYmQ3Ym15aWZCMWx0Z0lGQzhuOW05TVRrVUxMaFYzYzJnaWNUV2NXdHBKb0dZZGpDT09RSVBOUEhXd2tzRmRZWW81SFV2aWtiS1BVS1ZsQmZr",
+   "publicado": "2026-12-30T19:09:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "7acc735ba8127654",
    "titulo": "Tras exigencias del Gobierno, Anglo American dispone fondo de US$ 100 millones para afectados por emergencia de Los Bronces",
    "medio": "Revista Digital Minera REDIMIN",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDE5LTEyd3I2NW9CNHZJZGpDS3VhZ2lvekppRFpXSzA2SzU0M3Jkb2FvTjhsYnFROFdxemVaU0l4dGtSOUdJQzcxU1ZZTVgzVkI1NURfamYzallXNW5wNndoNEw2bTNYaFZhSWlGbVUzSldpenhiOG5tc2xQWnlYcnJmNlBMS1V0enM1YUFJejRBckRDM0lLX1lKV0J2WEJqVHFucTRqVUU0Y0ZIOTdjTXdqS3F0RjdVa21fV3l5ZWRnMGJ4a3hMc3hEdlBOSDE0Z2g5aTlVRmxTcm9l",
    "publicado": "2026-12-30T19:02:44Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "1cfd1ec10ec4e430",
+   "titulo": "La CUT presentará reclamación ante la OCDE contra Anglo American por emergencia ambiental en Los Bronces",
+   "medio": "Central Unitaria de Trabajadores de Chile (CUT)",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGFJNDNZRnNuWHdNTXo0eS1UcHNzN25KYzFTYWlfVXpFb1FQYlFIT3ozTlB6aFNpQWJZelczbXpYOGQwbGZKRlRUNDRxRTkzenItMC1zWHdaeVVCUW52RTBrd0xTTGxtTnhScTFEaExobndRdndrRU5HekltNUFYMHNzakpCTG1LY2o2MklJaUVQeml1STJ1ZFVNdi1UODFsVFlsd084MlJRYm1CelJIZ0IxcFJNZjVSMUh3dVplTVVaZw",
+   "publicado": "2026-12-30T19:01:50Z",
    "categorias": [
     "otras"
    ]
@@ -368,6 +550,16 @@
    ]
   },
   {
+   "id": "73267f51efd43fea",
+   "titulo": "Fiscalía investiga ocultamiento de información de derrames en Los Bronces: 45 hrs. de demora",
+   "medio": "Nuevo Poder",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVVlaTVfVTBJSm9jSVRzOHRHeU1xekc1c1VCTnJhTnBYVDNKT2pYS0tDblhQRVAzU0FOTGVSRnRsZFJqeEl4NXVLRUpsOVRtMDZaOV96QXlVaXgteEdWYWt6aXlDRUpsQ3hqRzVBeUdmSzd5UnU4aG8tejU4cDFCZHg2NEtLQjJxSXNxaFZyc19KWmRQYWRiN1dhdTgyN2xSOG5lVnc2akEyUnVDTWlCaTI5ajBfSS1x",
+   "publicado": "2026-12-30T17:05:00Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "78f85954a2e0d0c5",
    "titulo": "With Chile mine halted, Anglo American offers US$100mn in discharge relief",
    "medio": "BNamericas",
@@ -408,6 +600,16 @@
    ]
   },
   {
+   "id": "727ddd6401991f09",
+   "titulo": "Anglo American Ordered to Clean Up Toxic Spills That Polluted River in Chile",
+   "medio": "Democracy Now!",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUpKQndwZVQ3WHZfTE5TQ05sb0t1ajc2dHNTVElBNzZJeDY3NFZfUXhadG1scVFDTnk0SXkydFRsVlhfTlhYdmFXZ0czdndmZndRcTFLaEstd0VXaVFwWUczajd2TGtzNkI5ZHdTSHBlOF9Wb0VyV09rOFlUYUt0N0poUl95UnpHQ3NSUUxjUE9yRDdMLU85eWdUdDFZQ0NtS3dqZ3VxcG5jTXJ3SG1aN2tYa0E0N2hZeDJSeEV6dy02a2ct",
+   "publicado": "2026-12-30T16:36:50Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "a0a6be108ea56f57",
    "titulo": "Anglo American pledges $154.45 million in relief over Chile mine spills",
    "medio": "Mining.com.au",
@@ -433,6 +635,16 @@
    "titulo": "Cómo La Moneda intentó contener el flanco que abrió el superintendete de Medio Ambiente por la fiscalización de Los Bronces",
    "medio": "La Tercera",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSENHdHNaMHJQNFNxdjBmSVlvQ0hEQTlVOWFYRGV3bE82SVM1S3k0WlZZS0h2OVhNSm9ub04xaHpIS3lGVzNMR1hzYTBoNHQ5cTZPV1d4TjMtVWhicWtOZHhvU3U2UjZkQy1WaE1FM2ZEUncwaURGeDZuODZpRDR6TzNRVnlHdGliN25VY1VsTHFPeExvSEtkRU8zM2tsNlUySi14TWVqNjFMbk5CaTZ5Z2FOUlk4M0RSSkVLckdvQWp2R3hMVmZvM3hYb2t5ZVFydzV1MEJnSFRzU2d2VmlqUVBVcGdJSE9JTnNhY1E3TnVJRnlNdXllRmRMSdIBnAJBVV95cUxQUXhtQkZPOWdZX1hyXzkySEw3bUh3cHZXZWhnLWdBNGpBcXRXNzc2VVBYYnVWblptUmFrWnMzbWhZNFdUZVlaU3ZCbmdGZWNEa1ZZdjIwa2Z0YUw2NTlXMm92WGp2MVRtRWVwZjFfc3dtRzVLQlhBWl9qd1NLa2I3QzNia0ktcmtTb0pUNU9YRjQzNkJ4QmszYmZNQ3gza3I0dGc4MlVSQVdQeWx0MU1HOWQyODFUamhUMGpodGNBR19BSUFpbTY1ZUdyR044a0JSYnNVWS1zZEZsYlJRM3JEbG5JSmZjMXFQZlpvNkVHWmVhU2g3VmdReTg3eGMzSmxaZTkzWTlYWkJ1ZVNfYk83bUtwWmZhOUR2TWllaQ",
+   "publicado": "2026-12-30T16:32:47Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "c123e80c1a4cc934",
+   "titulo": "Los Bronces: Ministros intentan contener flanco que abrió superintendente y evitar cuestionamientos a la gestión de La Moneda",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/como-la-moneda-intento-contener-el-flanco-que-abrio-el-superintendete-de-medio-ambiente-por-la-fiscalizacion-de-los-bronces/",
    "publicado": "2026-12-30T16:32:47Z",
    "categorias": [
     "otras"
@@ -544,6 +756,16 @@
    "medio": "Diario El Ranco",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3RybjhyMmM4eUVOQnlqTy1DajlxN2JOOW1NTi1tMjVjSDJGYWtoam95U3A5NGdvWEZBRzFITDd4OFIzLXpMYk93cF84OUxsNHJnMzF4XzNLakVaMmNYVUpJUUZmRl92cVprQUdITnFQejVxblZadnl5dVNIMXYyUzlaZHN6MF8xX0FFenZPTk1GY2hHbWZzdS1vS2lYcWg2ZlVhZXRzZHd4YmxveHA3RVlHZFdqaVd3eFJfZThvdlNBZnQ5NXlR",
    "publicado": "2026-12-30T15:44:33Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "b38e12b90f07518f",
+   "titulo": "INDH de Valparaíso ofició a autoridades regionales: solicita información sobre calidad del agua y medidas preventivas por derrame de Los Bronces",
+   "medio": "Instituto Nacional de Derechos Humanos",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01X3NmMVk5NWVpWWloeXM4bGI0VElncUJRZlFxSlI1eE1qWmo5Q0lwelpYOXVqZUpQalpqRlNTX3hLcENjVTFpZjAteF83MEgzWi1yZlR5STFveUhCV0ZyS3c0dHhQSVBVN2RUeFBhTzc3bXB3",
+   "publicado": "2026-12-30T15:42:37Z",
    "categorias": [
     "otras"
    ]
