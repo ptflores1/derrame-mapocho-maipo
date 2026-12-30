@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:32:00-03:00",
+ "actualizado": "2026-12-30T13:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -928,6 +928,20 @@
      "medio": "La Tercera",
      "titulo": "Anglo American descarta nuevas descargas hacia el estero San Francisco en Los Bronces y reporta avances en obras de contención",
      "url": "https://www.latercera.com/nacional/noticia/anglo-american-descarta-nuevas-descargas-hacia-el-estero-san-francisco-en-los-bronces-y-reporta-avances-en-obras-de-contencion/"
+    }
+   ]
+  },
+  {
+   "id": "c-alessandri30",
+   "fecha": "2026-12-30",
+   "quien": "Felipe Alessandri, alcalde de Lo Barnechea",
+   "titulo": "Insiste en declarar zona de catástrofe la cuenca del Mapocho",
+   "descripcion": "Plantea que permitiría recursos extraordinarios y más intervención del Estado ante los deshielos, y critica la fiscalización de la SMA. El Gobierno había señalado el 28 que no creía que fuera el momento de decretar estado de catástrofe.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Alcalde Alessandri insiste en que se debe declarar zona de catástrofe en la cuenca del Mapocho por emergencia ambiental",
+     "url": "https://www.latercera.com/nacional/noticia/alcalde-alessandri-insiste-en-que-se-debe-declarar-zona-de-catastrofe-en-la-cuenca-del-mapocho-por-emergencia-ambiental/"
     }
    ]
   }

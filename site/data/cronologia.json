@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T09:32:00-03:00",
+ "actualizado": "2026-12-30T13:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2266,6 +2266,75 @@
      "medio": "La Tercera",
      "titulo": "Ministro Campos descarta riesgo en verduras regadas por el Mapocho y dice que Anglo American “tendrá que pagar todos los daños”",
      "url": "https://www.latercera.com/pulso/noticia/ministro-campos-descarta-riesgo-en-verduras-regadas-por-el-mapocho-y-dice-que-anglo-american-tendra-que-pagar-todos-los-danos/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-alcance-dano",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "La ministra del Medio Ambiente dice que aún no se conoce la magnitud del daño",
+   "descripcion": "Francisca Toledo señaló que el alcance del daño por metales pesados sigue en evaluación: “desconocemos en este momento la profundidad del impacto y la extensión territorial de esto”. Anunció un comité técnico que definirá el monitoreo inicial.",
+   "tipo": "ambiente",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Ministra Toledo y situación del Mapocho por Los Bronces: “Desconocemos en este momento la profundidad del impacto”",
+     "url": "https://www.latercera.com/nacional/noticia/ministra-toledo-y-situacion-del-mapocho-por-los-bronces-desconocemos-en-este-momento-la-profundidad-del-impacto/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-fiscal-nacional",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "El fiscal nacional dice que la investigación penal no debe apresurarse",
+   "descripcion": "Ángel Valencia explicó que hay un equipo de fiscales con diligencias pendientes y que, cuando los hechos estén establecidos, se decidirá si se formulan cargos o se pide formalizar a personas o empresas. Calificó la causa como compleja y dijo que sus efectos deben determinarse con estudios científicos.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Valencia dice que “no es una buena idea apresurarse” en la investigación por descargas de Los Bronces al Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/valencia-advierte-que-no-es-una-buena-idea-apresurarse-en-la-investigacion-por-los-bronces/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-balance-manganeso",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "El Gobierno informa 0,485 mg/L de manganeso y descarta racionamiento por ahora",
+   "descripcion": "El ministro de Minería, Daniel Mas, dio la medición de las 7:00 en la bocatoma San Enrique y dijo que el manganeso lleva cuatro días bajo la norma. Informó un deshielo de 4.660 m³ por hora, piscinas de la mina al 52 % y las 19 bocatomas de riego abiertas.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Meganoticias",
+     "titulo": "Gobierno descarta racionamiento de agua por emergencia en el río Mapocho: Manganeso se mantiene bajo la norma",
+     "url": "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-fondo-anglo",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "Anglo American anuncia un fondo de US$100 millones para los afectados",
+   "descripcion": "Es una primera fase de apoyo a agricultores, empresas y personas afectadas directamente. La empresa dice que no implica reconocer responsabilidad legal y no detalló plazos ni cómo se entregará. El ministro Mas lo llamó “el comienzo de lo mínimo”.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Anglo American anuncia fondo de US$100 millones para los afectados por el derrame de Los Bronces",
+     "url": "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-el-derrame-de-los-bronces/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Anglo anuncia fondo de ayuda de US$100 millones, Minería enfatiza que es una \"exigencia\"",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-anuncia-fondo-de-ayuda-de-us-100-millones-mineria-enfatiza-que-es/2026-12-30/122301.html"
     }
    ]
   }

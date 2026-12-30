@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "metales": {
   "norma": "NCh 1333/1987, requisitos para aguas de riego",
   "ph_minimo": 5.5,
@@ -307,6 +307,18 @@
    "texto": "Es unas 2,9 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). Subió respecto de los 0,391 informados el día anterior.",
    "url": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/",
    "medio": "La Tercera"
+  },
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.485,
+   "unidad": "mg/L",
+   "fecha": "2026-12-30",
+   "fecha_es": "medida",
+   "punto": "Río Mapocho, captación de San Enrique, 7:00",
+   "quien": "Gobierno (ministro de Minería)",
+   "texto": "Es unas 2,4 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,582.",
+   "url": "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html",
+   "medio": "Meganoticias"
   }
  ],
  "reporte_oficial": {

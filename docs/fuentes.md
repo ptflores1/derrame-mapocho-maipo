@@ -522,3 +522,23 @@ Pendiente de revisión:
   atribución del disparo del 28.
 
 No se pudo abrir (fuera de la red permitida de la sesión): elmostrador.cl, armada.cl y lacuarta.com.
+
+## Actualización del 30-12-2026 (13:32 de Chile)
+Agregado, con las notas abiertas: fondo de US$100 millones de Anglo American (La Tercera y Cooperativa; cronología),
+manganeso de 0,485 mg/L y balance del ministro de Minería (Meganoticias; cronología y gráficos; la nota no indica la
+unidad, se usó mg/L como en toda la serie), dichos del fiscal nacional y de la ministra del Medio Ambiente (La Tercera;
+cronología) y pedido de zona de catástrofe del alcalde de Lo Barnechea (La Tercera; línea de tiempo). Alimentos sin
+cambios: no hay resultados del INTA ni avisos sanitarios nuevos. Portada revisada, sin cambios de texto.
+
+Pendiente de revisión:
+- Corte de San Miguel: habría declarado inadmisible el 29 el recurso de parlamentarios y feriantes (El Desconcierto, solo
+  visto en resultados de búsqueda). No se publicó.
+- Flora y fauna y 38 agricultores (vocería de Agricultura del 29): las fuentes del 29 no abrieron; la nota de 24horas que sí
+  abrió es del 24. No se publicó.
+- Informe de la empresa sobre sedimentos y 62.064 hectáreas posiblemente regadas: fuente sin abrir. No se publicó.
+- "Se prohibió el riego en 35.000 hectáreas": sigue solo en La Tercera.
+- Siguen pendientes: análisis del INTA (se esperaban hoy), Armada en la desembocadura del Maipo, recurso de OLCA,
+  plataforma de calidad del agua y atribución del disparo del 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): portalagrochile.cl, elpinguino.com, infobae.com,
+radio.uchile.cl, canal9.cl, elperiodista.cl y enfoquedigital.cl.
