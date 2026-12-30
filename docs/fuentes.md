@@ -473,3 +473,18 @@ Pendiente de revisión:
 
 No se pudo abrir (fuera de la red permitida de la sesión): radio.uchile.cl, americaeconomica.com, pressenza.com y
 elmostrador.cl.
+
+## Actualización del 30-12-2026 (01:32 de Chile)
+Agregado, con las notas abiertas (Cooperativa y CIPER, 29-12): la SMA cerró la indagación del episodio de 2025 en el
+Mapocho y anunció cargos, sin nombrar responsable (cronología y antecedente en la línea de tiempo). Alimentos, gráficos y
+portada sin cambios: no se encontraron mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- CIPER informa, según funcionarios de la SMA sin nombre, que la conclusión es que el origen del episodio de 2025 fue Los
+  Bronces. Acusación sin confirmación oficial; no se publicó. Revisar cuando salga la formulación de cargos.
+- Armada en la desembocadura del Maipo (zinc sobre la referencia, informe preliminar): sigue sin poder abrirse la fuente.
+- Recurso de protección de OLCA contra el Minsal y la DGA: sin admisibilidad informada; no se publicó.
+- Análisis del INTA (miércoles 30), filtraciones confirmadas por SMA o Sernageomin, dirección de la plataforma de calidad
+  del agua y atribución del disparo del 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): elmostrador.cl y tiempodesanjuan.com.

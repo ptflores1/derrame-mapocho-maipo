@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:32:00-03:00",
+ "actualizado": "2026-12-30T01:32:00-03:00",
  "inicio": "2026-11-25",
  "periodos": [
   {
@@ -116,12 +116,22 @@
    "fecha": "2026-03-11",
    "administracion": "Gobiernos de Boric y Kast (desde el 11 de marzo)",
    "titulo": "El caso de 2025 sigue sin cargos",
-   "descripcion": "La SMA confirmó en diciembre de 2026 que lo investiga de forma reservada, “en una fase final”. Hasta entonces no había formulado cargos, según CIPER. El cambio de gobierno ocurrió con esa investigación pendiente.",
+   "descripcion": "La SMA confirmó en diciembre de 2026 que lo investigaba de forma reservada. El 29 de diciembre cerró esa indagación, la pasó a su división de sanción y el superintendente anunció cargos contra un responsable que no nombró. El cambio de gobierno ocurrió con la investigación pendiente.",
    "fuentes": [
     {
      "medio": "CIPER",
      "titulo": "SMA confirma que investiga a Anglo American por contaminación de agua con arsénico y manganeso en 2025",
      "url": "https://www.ciperchile.cl/2026/12/23/sma-confirma-que-investiga-a-anglo-american-por-contaminacion-de-agua-con-arsenico-y-manganeso-en-2025/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "SMA formulará cargos por contaminación del Río Mapocho ocurrido en 2025",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-formulara-cargos-por-contaminacion-del-rio-mapocho-ocurrido-en-2025/2026-12-29/142451.html"
+    },
+    {
+     "medio": "CIPER",
+     "titulo": "Superintendencia establece que episodio de contaminación del río Mapocho en 2025 también provino de Anglo American",
+     "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-episodio-de-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/"
     }
    ],
    "fecha_texto": "De 2025 a diciembre de 2026"

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:32:00-03:00",
+ "actualizado": "2026-12-30T01:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2155,6 +2155,27 @@
      "medio": "La Tercera",
      "titulo": "Gobierno reporta leve alza de niveles de manganeso en bocatoma San Enrique tras continuación de filtraciones ácidas",
      "url": "https://www.latercera.com/nacional/noticia/gobierno-reporta-leve-alza-de-niveles-de-manganeso-en-bocatoma-san-enrique-tras-continuacion-de-filtraciones-acidas/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-sma-caso-2025",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "La SMA cierra la indagación sobre el episodio de 2025 y anuncia cargos",
+   "descripcion": "Se refiere a la contaminación del Mapocho detectada en 2025, anterior a la emergencia actual. El superintendente dijo ante la comisión de la Cámara que se atribuirá a un responsable, sin nombrarlo porque el expediente es reservado. La SMA confirmó a CIPER que el caso pasó a su división de sanción, con una fiscal instructora, como un proceso aparte del abierto por las descargas de este año.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Cooperativa",
+     "titulo": "SMA formulará cargos por contaminación del Río Mapocho ocurrido en 2025",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sma-formulara-cargos-por-contaminacion-del-rio-mapocho-ocurrido-en-2025/2026-12-29/142451.html"
+    },
+    {
+     "medio": "CIPER",
+     "titulo": "Superintendencia establece que episodio de contaminación del río Mapocho en 2025 también provino de Anglo American",
+     "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-episodio-de-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/"
     }
    ]
   },
