@@ -1,6 +1,67 @@
 {
  "noticias": [
   {
+   "id": "1abc5c77cfdefd2a",
+   "titulo": "Contaminación del río Maipo: presentan recurso de protección",
+   "medio": "El Martutino",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRndpdVptNzVTMFBUTm5FZEc1S0FnT1dLanpodnh6NFhlZGFhZURVTUJ6bTF1VVU0ODdlT0taNVR5aTFGeTRoVUhjTEtOcEtoSE5GRlhBUWxoVWtxeVFkaXgwRmN4c3ZUTTdid3RIb3JuLU5vZzV4Qm56ajFSejF4aVRfT20zWDIzVlMxYXNsQjJwQWsxeHBxbVF1dnQtS2dWWFJ4bWl0SU5jOHdfb1c0YXBHazU0ZkFkd0V1ajRRQ0lqMHRVRHprVzJHczg4STNOZGhXODhILUV5ZWs",
+   "publicado": "2026-12-31T10:47:43Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "d2a275d8d52aec5b",
+   "titulo": "Nuevos reportes por animales muertos se suman a investigación por contaminación del río Mapocho",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMHk2aGNDZUtLRkY0QUNYdGNjeTAtajk1YUYzcWx4Yy1ERG5MWUMtb0htM0pNYzZaSXRwNHNFeENvcmRHNzVHZlhPNngwZmRRd2hUUGpzZmplTHVTbk95d1NpRnNWaGwzTk9WbGhZdzFiTkYtQmZGd3lLX0hLbTVnOUFvUnNhZzFDc051NXM4SjVNZWFVbW5QSzhDbUlDa3dFeTQzbHBPR1dzSE1FQ2lXTWp4bm9YV2VpcWJVaGtmR1RYOTdpbVN5UlNhZDh3N3pubkRNclcwX2JMZkl4ODUybmxjVVNPaXFfM01kczNFSEk1ekhMeTg3R2FMNU45aGNlNTZkTWF6YzBWZw",
+   "publicado": "2026-12-31T10:43:23Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2a106d45d4e4c73e",
+   "titulo": "Anglo American anuncia un fondo de ayuda de 100 millones de dólares por el derrame tóxico en Chile",
+   "medio": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUFVVN2ZXSEg4RWtYakhLMEtrT0w3UXRtYTN6aVdsR05KbEMwM3pXRUozMFpoTVVvM2NzUkd4VkFOeVNWQ3lmTzJ2ZjJwN1puY3Q2cFY3U2VsN3NoeFUtVDBfWnJieXVtVWMzRzhUNXRIbGFIUEM3RnlfWmt4c1dBa2kyVXFkZFlDVngydThjMFdxdm85Tzd1MF8wSVpqM0hPVTVXbDNpSU1oWkpOcUxMSmx6MUZwZG96QnR6ME5kampvaVI5UUI5aS1iTEFlclJDNUk0MkVLdE1PcGF6dTZYMkdsRDVUekprWGJGbFpB",
+   "publicado": "2026-12-31T09:48:30Z",
+   "sitio": "www.rfi.fr",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "79432089a473df70",
+   "titulo": "Hallan más animales muertos mientras investigan contaminación del río Mapocho",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRVczTVlsRzNLRm5ITWFqaVFNcXphZW5PVWhVWnJtTk9WZ3NvbFhCdGxjamhqdkd2elA3am9LSVVKZGZTOTRQM1NtMnIwOUh3R1plaXBtenhKbFpVeFpvVFdVWHk4dGRUc2owMEcxSXBNUWNoY2lyUVZkSTFicnI0ZWVVSEVwQkxpVFM2bDRSZUtTTnBDX0xLVlFYN0dRWUhjc0ZFX3RWeEVnUUJVbDlEUUVmdGVYWHFzZk0wN1NaRzJzWHJEVG5paU9PWU94ckhsdXpHMg",
+   "publicado": "2026-12-31T09:30:40Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "595d06b91a323439",
+   "titulo": "Contaminación en el Mapocho: “Esta situación ha afectado la reputación y la confianza en la minería chilena”",
+   "medio": "EL PAÍS",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbW5OTkR0MVJuc2Y2a0k2Ql81eFhwbHFEVkZoYXY4a0NuNWlxaVlGU1kta243X0FzTG10Q3hBTmc2cWZmNmExc2xDT0l0aFJ6RTVBOHJTd2lNeHZRc1o0WVZrSk15cGhxNTJ1bWJQNFpFY2lCV1YtUUl5WnlVa2FEQzhmckNUWUNld1VOSk1RdmFMQS1LZUlzdGJpaExWMUZvVUx2MHVWRmhSMjZVcVo5SzJnSVNrX2JfMHNRd0MzbThYLWFac0prN05rUjRSbDQ5VHVpM3ctclREdE9hQllB0gHzAUFVX3lxTE5xZjN6Q3JyTnJ2YW1XT09WM2puSVBUNkNYRlNFUDZ1eTRIdlpBN2h5d2V4ZlkxVjdvbEJGc0xXV2hob25kNDNiMXdteEhNSEgzd3M1aldWT0dqaEZUMzVjRlFWMWZPSTRzelJwSFlxaEF5b0k4S0ttZlNTaExCcU8tckpuSnRhRFpBQm8yMWt2Njkwa1I1cWRHY0RqSEYweVU4el80RmlRSjdzZlFIWTRaS0Y3YWRkOHd5NzRyNGlZMmdZS2xhdUFEYmc0S3g3LS1VTWg5TW5KcXVCWjAxdHpKTWJETnFMUWlKNlVYbmc0VjRZSQ",
+   "publicado": "2026-12-31T09:30:00Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "3577b70f368f23c5",
+   "titulo": "Anglo American concentra 73 derechos de aprovechamiento de aguas en las regiones Metropolitana y de Valparaíso",
+   "medio": "Resumen.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWjVNRzVLa1hXTGJfSTBjcU1wSUhlZG9iYi1TYUxla2pwOWFXN3hYQzNtYXF6OEt3Q19kUU1VTzQ2OFBXbTlOSVZEN1dDSlZqX2J1WWMxQXlGdXJUY1U0YmhWVGctUXNNR29ISGVjQzBrWXV0ZEtkNkt4cjNHUkZkSzJXMFNtZ3JnTlRId1I2WDFWOEZKRTd4VEZDR1VvUGR1Uk80eHhqMDVSR0d2ZmJyb2lmOV95eU9CUjQ2VThWWWVZaVNFR2pDd1N6MkJtY1VtOHNzN3d3",
+   "publicado": "2026-12-31T08:27:47Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "862cd2a8fb16de37",
    "titulo": "Anglo American pledges nearly R2bn for Chile river relief",
    "medio": "Business Day",
