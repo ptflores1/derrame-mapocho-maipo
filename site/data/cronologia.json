@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:32:00-03:00",
+ "actualizado": "2026-12-31T09:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -732,7 +732,7 @@
    "fecha": "2026-12-22",
    "hora": null,
    "titulo": "Reportan muerte de cisnes, patos y peces en laguna de Las Condes",
-   "descripcion": "El Club de Golf Los Leones, cuya laguna se alimentaba del Mapocho, informó la mortandad. No había resultados de laboratorio que establecieran la causa.",
+   "descripcion": "El Club de Golf Los Leones, cuya laguna se alimentaba del Mapocho, informó la mortandad. No había resultados de laboratorio que establecieran la causa. El subsecretario de Agricultura explicó después que el SAG no pudo analizar esos animales porque ya estaban enterrados, y tomó muestras de otros y del agua de la laguna. El 31, la fiscal regional Oriente, Lorena Parra, dijo que se revisan nuevos reportes de animales muertos y que faltan peritajes para saber si se deben a la contaminación.",
    "tipo": "ambiente",
    "estado": "en_investigacion",
    "fuentes": [
@@ -745,6 +745,16 @@
      "medio": "Radio Universidad de Chile",
      "titulo": "Mueren cisnes, patos y peces en Club de Golf Los Leones tras derrames de Anglo American",
      "url": "https://radio.uchile.cl/2026/12/23/mueren-cisnes-patos-y-peces-en-club-de-golf-los-leones-tras-derrames-de-anglo-american/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Gobierno por muerte de animales en el Club de Golf Los Leones: Revela que no se pudieron realizar análisis porque “ya estaban enterrados”",
+     "url": "https://www.cnnchile.com/pais/gobierno-por-muerte-de-animales-en-el-club-de-golf-los-leones-revela-que-no-se-pudieron-realizar-analisis-porque-ya-estaban-enterrados/"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Nuevos reportes por animales muertos se suman a investigación por contaminación del río Mapocho",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/nuevos-reportes-por-animales-muertos-se-suman-a-investigacion-por-contaminacion-del-rio-mapocho.shtml"
     }
    ]
   },

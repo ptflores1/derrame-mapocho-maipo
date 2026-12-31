@@ -612,3 +612,17 @@ Pendiente de revisión:
 
 No se pudo abrir (fuera de la red permitida de la sesión): www.ex-ante.cl, cpichile.org, eldesconcierto.cl, reportea.cl y
 www.radioagricultura.cl.
+
+## Actualización del 31-12-2026 (09:32 de Chile)
+Sin hechos nuevos separados. Se complementó el hecho del 22 sobre la muerte de animales en el Club de Golf Los Leones: el
+SAG no pudo analizarlos porque ya estaban enterrados (CNN Chile) y la Fiscalía dijo el 31 que revisa nuevos reportes y
+que faltan peritajes (BioBioChile). Ambas notas abiertas. Alimentos, gráficos, línea de tiempo y portada sin cambios.
+
+Pendiente de revisión:
+- Recurso de protección de la senadora Cariola y organizaciones de San Antonio (Corte de Valparaíso): visto solo en
+  resultados de búsqueda; no se publicó.
+- Siguen pendientes: análisis del INTA, Armada en la desembocadura del Maipo, medidas implementadas (11 de 17 frente a 14
+  de 22), riesgo del tranque Pérez Caldera según minuta del 24, SAG y la indagación de 2024 (Reportea), inadmisibilidad en
+  la Corte de San Miguel, "35.000 hectáreas" con riego prohibido y atribución del disparo del 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): www.soychile.cl.
