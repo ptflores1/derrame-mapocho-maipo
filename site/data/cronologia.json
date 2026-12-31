@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:32:00-03:00",
+ "actualizado": "2026-12-30T21:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -948,7 +948,7 @@
    "fecha": "2026-12-23",
    "hora": null,
    "titulo": "Se constituye la comisión investigadora de la Cámara",
-   "descripcion": "Aprobada el 21 por unanimidad, reúne a 13 diputados que tienen 60 días para revisar cómo actuó el Estado ante los derrames, desde el 11 de marzo de 2026. La preside Cristián Araya (Republicanos).",
+   "descripcion": "Aprobada el 21 por unanimidad, reúne a 13 diputados que tienen 60 días para revisar cómo actuó el Estado ante los derrames, desde el 11 de marzo de 2026; el 29 amplió el período hacia atrás, hasta marzo de 2022. La preside Cristián Araya (Republicanos).",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -961,6 +961,11 @@
      "medio": "BioBioChile",
      "titulo": "Cámara aprueba por unanimidad crear comisión investigadora por derrames tóxicos de Los Bronces",
      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/camara-aprueba-por-unanimidad-crear-comision-investigadora-por-derrames-toxicos-de-los-bronces.shtml"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Los Bronces: diputados indagarán episodio de contaminación del Mapocho durante gobierno de Boric",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/30/los-bronces-diputados-indagaran-episodio-de-contaminacion-del-mapocho-durante-gobierno-de-boric.shtml"
     }
    ]
   },
@@ -1818,6 +1823,27 @@
    ]
   },
   {
+   "id": "2026-12-28-incautacion-correos",
+   "fecha": "2026-12-28",
+   "hora": null,
+   "titulo": "Un juzgado autoriza incautar correos de ejecutivos de Anglo American",
+   "descripcion": "A pedido de la Fiscalía Oriente, el Cuarto Juzgado de Garantía de Santiago autorizó incautar un año de correos electrónicos de 15 cargos de la empresa y de la faena; se conoció el 30. La investigación por eventuales delitos económicos está en curso y no hay responsabilidades establecidas.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "45 horas sin avisar de la fuga: las pistas de la fiscalía que apuntan a la cúpula de Anglo American",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/30/45-horas-sin-avisar-de-la-fuga-las-pistas-de-la-fiscalia-que-apuntan-a-la-cupula-de-anglo-american.shtml"
+    },
+    {
+     "medio": "Meganoticias",
+     "titulo": "\"Obstaculización significativa de la fiscalización\": Graves cargos que expuso la Fiscalía para incautar correos de Anglo American",
+     "url": "https://www.meganoticias.cl/nacional/539846-obstaculizacion-significativa-de-la-fiscalizacion-graves-cargos-que-expuso-la-fiscalia-para-incautar-correos-de-anglo-american-30-12-2026.html"
+    }
+   ]
+  },
+  {
    "id": "2026-12-28-recuento-causas",
    "fecha": "2026-12-28",
    "hora": null,
@@ -2250,6 +2276,22 @@
      "medio": "BioBioChile",
      "titulo": "Anglo advierte que sedimentos podrían reactivar contaminación en el Mapocho y mapea 62 mil hectáreas",
      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/anglo-advierte-que-sedimentos-podrian-reactivar-contaminacion-en-el-mapocho-y-mapea-62-mil-hectareas.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-vicepresidente-recuperacion",
+   "fecha": "2026-12-30",
+   "hora": null,
+   "titulo": "Anglo American nombra un vicepresidente para la recuperación ambiental y social",
+   "descripcion": "René Aguilar estará a cargo de la respuesta a los derrames: coordinar las ayudas a los afectados, entre ellos agricultores, y la remediación del Mapocho. Según T13, su primera tarea es diseñar con el Ministerio de Minería un mecanismo de ayuda urgente.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "T13",
+     "titulo": "Anglo American nombra a René Aguilar: se encargará de liderar respuesta ante emergencia ambiental en el Mapocho",
+     "url": "https://www.t13.cl/noticia/nacional/anglo-american-nombra-rene-aguilar-encargara-liderar-respuesta-emergencia-mapocho"
     }
    ]
   },

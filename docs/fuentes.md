@@ -560,3 +560,21 @@ Pendiente de revisión:
 
 No se pudo abrir: eldesconcierto.cl y puranoticia.pnt.cl (fuera de la red permitida de la sesión) y gob.cl/reportemapocho
 (HTTP 403).
+
+## Actualización del 30-12-2026 (21:32 de Chile)
+Agregado, con las notas abiertas: autorización judicial (28-12) para incautar correos de la empresa (BioBioChile y
+Meganoticias; cronología y línea de tiempo), ampliación hasta 2022 del período que revisa la comisión de la Cámara
+(BioBioChile; corrige el hecho del 23) y nombramiento de un vicepresidente de Recuperación Ambiental y Social (T13;
+cronología). Alimentos, gráficos y portada sin cambios: no se encontraron mediciones ni avisos sanitarios nuevos.
+
+Pendiente de revisión:
+- Fiscalía: hipótesis sobre personas y la conducta de la empresa (demora en avisar, reportes incompletos). Acusaciones no
+  resueltas; no se publicó el detalle.
+- CUT: anuncio de una reclamación ante la OCDE; radio.uchile.cl no abrió. No se publicó.
+- Minsal: estudios sobre efectos de años de exposición (The Clinic, HTTP 403). No se publicó.
+- Universidades (PUCV y UPLA) sobre metales en el Maipo y resultados preliminares de la Armada: elmostrador.cl no abre en
+  esta sesión. No se publicó.
+- Siguen pendientes: análisis del INTA, recurso de OLCA, inadmisibilidad en la Corte de San Miguel, "35.000 hectáreas" con
+  riego prohibido, plataforma de calidad del agua y atribución del disparo del 28.
+
+No se pudo abrir: www.eldinamo.cl y radio.uchile.cl (fuera de la red permitida de la sesión) y theclinic.cl (HTTP 403).
