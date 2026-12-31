@@ -596,3 +596,19 @@ Pendiente de revisión:
   disparo del 28.
 
 No se pudo abrir (fuera de la red permitida de la sesión): g5noticias.cl, puranoticia.pnt.cl y www.beloud.com.
+
+## Actualización del 31-12-2026 (05:32 de Chile)
+Sin hechos nuevos. Se complementó el hecho del 29 sobre la plataforma de calidad del agua: ya está disponible en el sitio
+del Minsal y en Reporte Mapocho (BioBioChile, 29-12, nota abierta). Alimentos, gráficos, línea de tiempo y portada sin
+cambios.
+
+Pendiente de revisión:
+- Minuta del Gobierno del 24-12 sobre riesgo de desborde del tranque Pérez Caldera desde el 31 (Ex-Ante y CPI): material
+  interno de origen único y notas sin abrir. No se publicó. El ministro había dicho el 23 que no había riesgo inmediato.
+- Reportea (31-12): el SAG habría cerrado sin medir el agua una indagación de 2024 por muerte de animales. Sin abrir.
+- Recurso de la senadora Cariola y organizaciones de San Antonio: las notas siguen sin abrir.
+- Siguen pendientes: análisis del INTA, Armada en la desembocadura del Maipo, medidas implementadas (11 de 17 frente a 14
+  de 22), inadmisibilidad en la Corte de San Miguel, "35.000 hectáreas" con riego prohibido y atribución del disparo del 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): www.ex-ante.cl, cpichile.org, eldesconcierto.cl, reportea.cl y
+www.radioagricultura.cl.

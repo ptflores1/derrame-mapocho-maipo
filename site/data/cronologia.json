@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:32:00-03:00",
+ "actualizado": "2026-12-31T05:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2098,8 +2098,8 @@
    "id": "2026-12-29-plataforma-agua",
    "fecha": "2026-12-29",
    "hora": null,
-   "titulo": "Salud anuncia una plataforma sobre la calidad del agua del Mapocho",
-   "descripcion": "La ministra May Chomali informó que reunirá las mediciones de distintos organismos, de forma gradual y partiendo por las de la Dirección General de Aguas. Según la ministra, las últimas mediciones no muestran alzas de cobre ni de manganeso y otros canales entregan más agua al Mapocho para diluir los metales.",
+   "titulo": "Salud habilita una plataforma sobre la calidad del agua del Mapocho",
+   "descripcion": "La ministra May Chomali informó que reunirá las mediciones de distintos organismos, de forma gradual y partiendo por las de la Dirección General de Aguas. Según la ministra, las últimas mediciones no muestran alzas de cobre ni de manganeso y otros canales entregan más agua al Mapocho para diluir los metales. Según BioBioChile, ya se puede consultar en el sitio del Minsal (\"Datos Calidad de Agua\") y en Reporte Mapocho, por ahora con datos de la Seremi de Salud Metropolitana y de la DGA.",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -2107,6 +2107,11 @@
      "medio": "La Tercera",
      "titulo": "Ministra Chomali anuncia plataforma para monitorear la calidad del agua de la cuenca del Mapocho",
      "url": "https://www.latercera.com/nacional/noticia/ministra-chomali-anuncia-plataforma-para-monitorear-la-calidad-del-agua-de-la-cuenca-del-mapocho/"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml"
     }
    ]
   },
