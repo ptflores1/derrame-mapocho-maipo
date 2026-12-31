@@ -1,6 +1,167 @@
 {
  "noticias": [
   {
+   "id": "08f98bb2a1cf2989",
+   "titulo": "Los Bronces: gobierno asegura que obras resisten el aumento de los deshielos y pide a la empresa iniciar compensaciones en enero",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/",
+   "publicado": "2026-12-31T00:05:55Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "bb02423cb9f27be5",
+   "titulo": "Chile: 26 heridos en protestas por contaminar el Mapocho",
+   "medio": "EcoAvant.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWhWUUk4VXZXVnZ5REtJYUZkRTFIVXU4ZXdsMGVlcGpncDNBVmxheHhoaVJBeGQ5MTRqdnBTWlRkcWwySGdWZDRCa0dSWjRVekp2enZTZDhOUXk1eVIxZTNIVTJtRmJyNUhldlpoM05jRm5Ea3E5aWE5VThwa1lfb0lCdUhRYzkzanRNOFBZNDRtenAyc1lMcXdyUldVMkdmQlNDSEt3eTRjZzNUTGxjc3Vma09sV2JYS3RjSU5tV3J4cDZaOWNwbHp5b29RYmNZWEhLd29XNmZuZw",
+   "publicado": "2026-12-31T00:04:20Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "94c6faab9befb606",
+   "titulo": "Derrames en Chile: Anglo American creó un fondo de 100 millones de dólares para los afectados",
+   "medio": "Diario Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSFVjX3Rlb0VCNFBHN0lkalFsaDVwNXpJZy1iRFlnUFBfZDhIclR6NWhjSVAta25JaUZjRjdfMEdXZjdlUlVYWkN6azRIaHpjSkNNZExndFZmUDRjZUN4NVc3cUd5M2l0cDBUX3VEXzJ1cHhJM3pqX3hOWnlUV3N6V2Q0ZWtkd0ltV1B0OE95dHdxZjQ4SHAyN25ZX1RLUUcwU1pzQm9oSGxlWDNqVHBtV21OWndzdkdXeDJCaGNB0gHDAUFVX3lxTE9KOFppX1dvTnFSVnNEdFE0a2h5bVJzMW5CSjNxQ1dCWkVIczJQZDZaaV9XS0w4amNtQ0h6V1liWVo2UXJuS1NzU0t1b3BrcTBiSWZXV2FDaldrY2lxdjhUa3hqNWVXWHAwNU4wVzR1T012Y0ltazh3d0htbGgybTdRVXo5ODBIckxBM19zUTJBZkt1Tk1aUVV3QjQ1TXZ3emtnMGQzbDVfNGZja1Z3eDktVnpzV2V1SEhYSUlNTDlGX2RCWQ",
+   "publicado": "2026-12-31T00:01:00Z",
+   "sitio": "www.diariomendoza.com.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "2eeb09ab77fbc290",
+   "titulo": "Enrique Bassaletti: “Hay un aprovechamiento de la extrema izquierda. ¿Por qué en los cuatro años del presidente Boric no vimos ninguna manifestación?\"",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/enrique-bassaletti-hay-un-aprovechamiento-de-la-extrema-izquierda-por-que-en-los-cuatro-anos-del-presidente-boric-no-vimos-ninguna-manifestacion/",
+   "publicado": "2026-12-31T00:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f8b511c201b67f73",
+   "titulo": "Exigen el cierre de Los Bronces: Masiva protesta frente a Anglo American por contaminación del río Mapocho",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOHFEdGJEWEJTNmJWbDVvengydld5eWl2RkkyRnlfVm9VTVZjSmE0WTVpRWdpQjJHNjhZREowNk5yUVFpbUlpNXA0dmxuNUhCTkMxVUtuOEQzNEhib0lXYjZwMnl1eWRZcVcwUTY4X1VPdllhcVVpRVJjTXJ4TUR0ajl2WG5Mc0ZsNkd1WlE3Sko4OGlVcnppTC04bFJRdEF3MVUzaV96SkRIT2pXN1BIOVdXMGN1eE5QajJoZUpnc21rNUlpSFRfdHdMOU93V1M2V3NFV1EzcXLSAewBQVVfeXFMTmlYV29rMTVDSENNRktrVk9hb2Z3X1FUVGt0Z3RBS1dxZ2pvMXViUmd6QW9fR3JmMnhVTExJbExxTXIxakg5ZkdjUmlNMUoxQ1lMQ2VwSVpuVjVoN044am9NTldvdGM2dkN5V3NubjN3cHl1RExKaEtxdWRRZS1QMzdfUTZ6dUVsNENZVlVmc2wzRm45eERfQTN5dEJiaHVkWTV6U1BYbk9MZk9EMVk4OWVSeXNTX0VXc3FtYURXV3dpTm5wdnh3aVJRbC13SHprV1FjbHRSZjcyWDlNZlk4T1N0TDU2QlNDdGZ5b3M",
+   "publicado": "2026-12-30T23:57:37Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f21ec8b84851f9e7",
+   "titulo": "Presentan recurso judicial por contaminación del río Maipo y exigen frenar vertimientos",
+   "medio": "SoyChile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVWVOT2hIVElXODdLY0pSWE0yTkZqR1V3bE5ONkowR3YycVNJSzJobEN1NmhSYU5yWDFidl9aLWdDUVVlN0xmdkdacHdtZk80QXpKQnNua2lBaHVmWDBGcXdIWmpPRG1rS0Q1VzB1dHlLNHozM2xyaDMxUVNQSy01UGNjN3RwSU40VTE1Yy1JSHlkNHpWMnJjOTJUd0kyMU9EclVSWHpKQWlJbDQ",
+   "publicado": "2026-12-30T23:49:23Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "7c4f880dade46fc7",
+   "titulo": "Supermercados refuerzan controles de inocuidad por contingencia en río Mapocho y buscan abastecimiento en otras regiones",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/supermercados-refuerzan-controles-de-inocuidad-por-contingencia-en-rio-mapocho-y-buscan-abastecimiento-en-otras-regiones/",
+   "publicado": "2026-12-30T23:40:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "4800fce08c81f7fb",
+   "titulo": "Senadora Cariola presenta recurso de protección por contaminación del río Maipo en San Antonio",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXFiSk1scmdWNmtVaFg1Qlg4UHpEdmdOQXA1VHJ3TVVoODZWRU1uQmhpNlBpMEhrMEo3Z0VFcy1fSEJOd3I0Y1c4OC1WdUFTSEdNU045T0RVeFRid19IaktUTU5xQ3REeXVmdW5qMG1tNUY4NjVzWko2WjlZNEM4M2FLZ0tWeS02NHFtZExpbUtUNkc3VEU1VmlOOXNoRkg5cXFfb2paS0R5anU3cndaSzZYVFR3VGdHdnc",
+   "publicado": "2026-12-30T23:28:00Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "b5e98418d2953071",
+   "titulo": "Alerta ambiental en el río Mapocho: Anglo American advierte que sedimentos podrían reactivar contaminación",
+   "medio": "Publimetro",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYnltYkNZdHZ2cm1hMkhLU3I4T0pzTGh6UFFfNG9kZ0ZXaURYckE5bDJFRXo1eHZUYjJoSXFEcEFhTzI3ZUhMSXpnT0N3MEJjY3Zvb0VqXzk2R0FMOV9RMllseXluQW5ySFg5SDlEbzhkeExBcUttMG4zcHg5RGZTb2lTTHFYV20zTllEd001bXhMTmdRUUctc29FbVFkbmN3Q1dPdUw0S0hWYnRPYVVKZHVQdVk2QmhHcFNFZUU3UnhSbi1MVjhoZ05uM3hNQlMydU14S0lQQ3IxMkMxM0hkMHRfSUplRms",
+   "publicado": "2026-12-30T23:22:25Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "816e7416d45892c0",
+   "titulo": "Alerta en río Mapocho: sedimentos podrían reactivar contaminación",
+   "medio": "FM Plus",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlUyVy13VDZDVDgzaThUdU0xXy1PVkZ2N19OcFNkVExjdFA1N0hSanpPUnhSYXZnQTIxQmRrelg1OFN1WXpQbWdlRjhUSlZDaDFCbXIxUC1ISDBaVDBOankyV0lfdUtGY0JTWnkwbjFPNXk5X3NaV1dBUkRlZTM0OEU3Q19WUnp1MklVVzRUVmprY2V2ZDJMRVNB",
+   "publicado": "2026-12-30T23:22:25Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "9975b604f380834c",
+   "titulo": "Codelco guarda silencio ante querella por Los Bronces",
+   "medio": "veredictum.cl",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVdnQk1pb3paajVzVGFmOVR3eEpBRmNjQW1lcWxzdWRxTzN6bWZPcDhOc1RMM3NEQU1pSFJGRnk4WGdLSWI5VlBjLWFobEJsSlVUbGt3TUNyUjdPQTlfMTdObVM4Y3l6ZGpsZ2NKYXlVMDloZlkxRGw5M01wNWFWNEt3",
+   "publicado": "2026-12-30T23:13:03Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "e4485a93dd812f85",
+   "titulo": "Anglo American anuncia fondo de US$100 millones para los afectados por derrames; desempleo bajó a 9,7%, y Contraloría ordena sumario por cóctel del cambio de mando presidencial",
+   "medio": "CIPER Chile",
+   "url": "https://www.ciperchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-us100-millones-para-los-afectados-por-derrames-desempleo-bajo-a-97-y-contraloria-ordena-sumario-por-coctel-del-cambio-de-mando-presidencial/",
+   "publicado": "2026-12-30T23:09:19Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e3011f18ae3482ac",
+   "titulo": "Anglo American destinará US$100 millones para afectados por los derrames en Chile",
+   "medio": "Bloomberg Línea",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWDY3NWxUbTZRM0poZ2lsbVhPRUEyaS1CSTJncXlQYzlNTHhKbHV4Umk3b1hvcW5tRFlKczIybnhLYTNrMU5PVTVqUHI3MkJRbm42RV9XckFTYkk0ZzU1ejhJNGx2Tzg3RV9vckczSm1lRVBDaFE2Ukx5RFVVRDY3YUhhSzN3NnRCek85QWN5dXh1b2FBMVRSS1VsbUJwM1FJSmhvX0JlOVhyUUVWd0VtZVZ6bGtfRVc4Nk5DaGpVMDZtRmRoVkt0b014dm_SAeABQVVfeXFMT3lwNU5Vbk5qaGo1azJWc21rMHVLOF9KWFotVVZVbl9tM3YtbTJoajg1YWoyM2FRSlltSU9SVW1HbnVWVHE3MS1kMGFJVUkyRUk3UnFiZjQ2V1Y5M2Y3UHd1cmhEQlpMYkhCNWFndGtKc3RCMVd6YjJlN1UwLUdNekxyTGNGaF92RG5ZNHVSZmlkZ1VCOHRBZG1OemFUbTZINkRYeUtfZ3g4N2FUOUVRRGs0NXJzSXh1Y1ZkQ3FxQlA0WlBwSEhpWlo5b19RRUp1WElMZzhqX0o4STRLclFMdWo",
+   "publicado": "2026-12-30T23:01:50Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "60fd24d7e5887317",
+   "titulo": "Anglo American creará fondo de ayuda por derrame tóxico",
+   "medio": "El Diario - Bolivia",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdG4zZTZpNkYtc0ZXRWJRQzl4b0RlMmJ2dE9OcTlWcXhPZjAzVzE1R01yLWJNM1JON1E2ZUhCdDQzYThsRDBwQUhCRmNrdmNBb25CR1Q3dDduN0N2c1lFRHpHbGhUWFRtbnN0QUhHbXA0NERnMDZVSy1MTFZNSFJteFJsWW0teFl6cVAzRTUzMFdieDMwUy0zWG5XcjBabWRm",
+   "publicado": "2026-12-30T22:18:20Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "4000e3e52d637e63",
+   "titulo": "“Gravísimo e inaceptable”: COFEUC condena la contaminación del Río Mapocho por Anglo American y exige medidas",
+   "medio": "El PUClítico",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMjBoeGRDT2tMek80aTNCLWdKb2E2VGJGbnRvZkNRS1JzQldTeFNvUXR0c0U3YXRXWmZZYjVvcF8tcmp3QzNWQzVWczFENkh1Wkl1U0g5T0xmTWdkWG9OaVBTUVc4UFZsY2EtLWY3TmduLVZHUTU2NFhoa19BN0NJWTJpTFl6OEZsZ0xkT1V1TjhKUU5VQmVfZUFRUGlzcldSZ0ZGVVp2S3ZDeDBldWNuSktDODF1ZEpIRlg0SmQwVEZhOWU1UmZVSjREaDJlemhUWDBaVnVsWmQzd3FwdHVYY2gwV3pIQQ",
+   "publicado": "2026-12-30T22:17:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "36e16ea9083e5a92",
+   "titulo": "Contaminación del Mapocho: CIP pide al Gobierno rechazar oferta de embajador israelí de cooperación hídrica",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRmFCaENuaksyQURINklEaElFekNHZEhST2djb2x5NXdXbnZ5UFhQMWNWc3NnQ29SN1JwUnRSUkp1MVgxdDZFWFNNSnBxdGgzYnhOWnh6dkxvdlVZRnBsQ3FVLU5id2w5MVdWdHRCN0NuT0NqTmVQdG5MUWVmS0NUUUtOZzlKSEVnTTdHMVlwUG4xTUxoUmpKWTVnYVdDU0FfWDlwVDFfRTZHc1BxSXJFZmlOVkhBQ3NKd0ROc0FFR0JieUJGVFVCWXNJMi1iZzdQTEZiM3NPUEg5bUd6MnpV",
+   "publicado": "2026-12-30T22:10:53Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "4804dc5d0110fbaa",
    "titulo": "Mina Los Bronces: ¿porqué Codelco está en silencio?",
    "medio": "Diario y Radio Universidad de Chile",
@@ -424,6 +585,16 @@
    "publicado": "2026-12-30T18:39:00Z",
    "categorias": [
     "internacionales"
+   ]
+  },
+  {
+   "id": "b418447f9b8afa95",
+   "titulo": "Ordenan a la minera Anglo American limpiar los derrames tóxicos que contaminaron un río en Chile",
+   "medio": "Democracy Now!",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0xlZXN5ekNSdGthMmR1VERPRi1lbFBxcklGRVpvSFNQZG5YV25jQTBmeW8zckVxd0dOTmJjem5mUkdjbUJNM3hfcjdOOHhEUkZsS01lTWVyVUVEbm9LOTFhT2l6aUluUFFlMXF6dWhGdXFPX1JDV3dOM2xOZ2hleEhaWURsaTNfM0YyeS1INk1lWmdsMVNKYlJZX3d3aGZvOGEzdWgtMlhnVnNKRGFOUDRCZ0xlTENxaEZFd3dhNmdPSWFpbHdqRg",
+   "publicado": "2026-12-30T18:25:06Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -1098,6 +1269,16 @@
    "medio": "https://estapasando.cl/",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFV1YjhNa3M1ZThvSmlwTlVpUTZNdDZTdnZSZzdwQWFmWVRCMklXQUYxTzVGcVVXWnNkaUE3Mko0LV9tYTBEMVg4NkdFWnNyLVp1bGYwNWpmVzNDdTJicExWVFJRQlJ1Zk9ZSU1aT2J0ZnVGZFhCNkUwaHlqUEhJZGtOSm1XVzRQc0JyZHI2TUZIZzd2YTh0Ymo3aWxQZ1pOLXZFWEdoQV9ESUdwN0lzeA",
    "publicado": "2026-12-30T14:29:03Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0b2badd74ea9576f",
+   "titulo": "[Ciper] Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
+   "medio": "Fundación Terram",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaE9Sd2pCdmxvenFkMC1zM1JoNnBELVpmVmtiUGJrZ2NHa0NIbnRtU3ZZbWRMbG9NOGl0c0xTcUdHMG42cGRGdmZPXzRtNXlvZFJsdnFCSWxMMWU3SjRLc2w2UXBxTWxYdHdWalF2YXdzcG5ZZEI3a1BNYkJURnJUMnltOHRuYTRocm04d0Q5UVI1bTU5MzlyMG9tOWtpQmVqajlKeEVoOTBsM184b1lMN05lZHlIOGhtRFJ4a2FQVUUyRzd5Rzk3UUFoaw",
+   "publicado": "2026-12-30T14:15:24Z",
    "categorias": [
     "otras"
    ]
