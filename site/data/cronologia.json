@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:32:00-03:00",
+ "actualizado": "2026-12-31T17:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2453,11 +2453,27 @@
    ]
   },
   {
+   "id": "2026-12-31-mesa-deshielos",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "titulo": "Senapred no prevé nuevos desbordes en Los Bronces con los deshielos actuales",
+   "descripcion": "Una mesa técnica convocada por el calor concluyó que, con el escenario actual de deshielos, los organismos técnicos descartan nuevos desbordes que afecten la faena. La directora de Senapred, Alicia Cebrián, advirtió que se basa en pronósticos que pueden cambiar. La alerta por altas temperaturas rige hasta el domingo.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Nueva mesa técnica: autoridades descartan eventuales desbordes en Los Bronces por deshielos tras ola de calor",
+     "url": "https://www.latercera.com/nacional/noticia/nueva-mesa-tecnica-autoridades-descartan-eventuales-desbordes-en-los-bronces-por-deshielos-tras-ola-de-calor/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-31-analisis-inta",
    "fecha": "2026-12-31",
    "hora": null,
    "titulo": "Salud informa que 11 muestras de vegetales cumplen la norma",
-   "descripcion": "La subsecretaria de Salud Pública, Alejandra Pizarro, dijo que las muestras analizadas por el INTA y la Seremi de Salud están bajo los límites del Reglamento Sanitario de Alimentos. Se seguirán tomando y analizando nuevas muestras.",
+   "descripcion": "La subsecretaria de Salud Pública, Alejandra Pizarro, dijo que las muestras analizadas por el INTA y la Seremi de Salud están bajo los límites del Reglamento Sanitario de Alimentos. Se seguirán tomando y analizando nuevas muestras. Según BioBioChile, las 11 muestras eran lechugas de predios de Curacaví y María Pinto, tomadas el 21, antes de la reapertura de las bocatomas.",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -2470,6 +2486,11 @@
      "medio": "Chilevisión",
      "titulo": "Catástrofe del Mapocho: Gobierno anunció para enero las primeras compensaciones de Anglo American",
      "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+    },
+    {
+     "medio": "BioBioChile",
+     "titulo": "INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
     }
    ]
   },
@@ -2491,6 +2512,22 @@
      "medio": "La Tercera",
      "titulo": "Gobierno descarta nuevas filtraciones en Los Bronces y afirma que aún no se determina causa de muerte de aves en laguna de club de golf",
      "url": "https://www.latercera.com/nacional/noticia/gobierno-descarta-nuevas-filtraciones-en-los-bronces-y-afirma-que-aun-no-se-determina-causa-de-muerte-de-aves-en-laguna-de-club-de-golf/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-inta-agua-curacavi",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "titulo": "El INTA halla manganeso 12,6 veces sobre la norma de riego en agua de Curacaví",
+   "descripcion": "En muestras del 21 de diciembre, antes de reabrir las bocatomas, el agua de riego de Curacaví tenía 2.526 µg/L de manganeso, frente a un límite de 200; en María Pinto estaba bajo el límite. Los suelos regados de Curacaví mostraron más manganeso y cobre que los suelos sin riego de María Pinto. Las lechugas no superaron la norma de cobre ni de zinc. El INTA pide más muestras y recomienda una conducta preventiva, sobre todo en embarazadas y menores de cinco años.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
     }
    ]
   }

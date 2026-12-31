@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T13:32:00-03:00",
+ "revisado": "2026-12-31T17:32:00-03:00",
  "general": [
   {
    "quien": "Ministro de Agricultura, Jaime Campos",
@@ -188,8 +188,21 @@
    "id": "lechugas-surco",
    "grupo": "reparos",
    "nombre": "Lechugas regadas por surcos con agua del Mapocho",
-   "resumen": "El 26 de diciembre Salud levantó la restricción de venta, salvo en el predio donde halló una muestra contaminada. El Colegio Médico había advertido que faltan datos sobre hortalizas.",
+   "resumen": "El 26 de diciembre Salud levantó la restricción de venta, salvo en el predio donde halló una muestra contaminada. El 31, el INTA recomendó una conducta preventiva, sobre todo en embarazadas y menores de cinco años.",
    "dichos": [
+    {
+     "quien": "INTA (U. de Chile), directora (s) María Luisa Garmendia",
+     "fecha": "2026-12-31",
+     "zona": "Curacaví y María Pinto; muestras del 21 de diciembre",
+     "texto": "Las 11 lechugas analizadas no superaron la norma de cobre ni de zinc, pero el agua de riego de Curacaví tenía manganeso 12,6 veces sobre el límite de riego. Las muestras son de antes de reabrir las bocatomas; el INTA pide más análisis y recomienda una conducta preventiva, sobre todo en embarazadas y menores de cinco años.",
+     "fuentes": [
+      {
+       "medio": "BioBioChile",
+       "titulo": "INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví",
+       "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
+      }
+     ]
+    },
     {
      "quien": "Ministerio de Salud (ministra May Chomali)",
      "fecha": "2026-12-26",
@@ -428,13 +441,26 @@
    "id": "hortalizas",
    "grupo": "reparos",
    "nombre": "Otras verduras y hortalizas a la venta",
-   "resumen": "El Gobierno dice que son seguras y el 31 de diciembre informó 11 muestras de vegetales conformes. El Colegio Médico había advertido que faltaban mediciones.",
+   "resumen": "El Gobierno dice que son seguras. Las 11 muestras conformes informadas el 31 de diciembre eran lechugas tomadas antes de reabrir las bocatomas; el INTA pide más análisis.",
    "dichos": [
+    {
+     "quien": "INTA (U. de Chile), directora (s) María Luisa Garmendia",
+     "fecha": "2026-12-31",
+     "zona": "Curacaví y María Pinto; muestras del 21 de diciembre",
+     "texto": "Las 11 lechugas analizadas no superaron la norma de cobre ni de zinc, pero el agua de riego de Curacaví tenía manganeso 12,6 veces sobre el límite de riego. Las muestras son de antes de reabrir las bocatomas; el INTA pide más análisis y recomienda una conducta preventiva, sobre todo en embarazadas y menores de cinco años.",
+     "fuentes": [
+      {
+       "medio": "BioBioChile",
+       "titulo": "INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví",
+       "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
+      }
+     ]
+    },
     {
      "quien": "Subsecretaria de Salud Pública, Alejandra Pizarro",
      "fecha": "2026-12-31",
      "zona": "Vegetales analizados",
-     "texto": "Informó que las 11 muestras analizadas por el INTA y la Seremi de Salud cumplen la norma chilena, bajo los límites establecidos. Se seguirán analizando nuevas muestras.",
+     "texto": "Informó que las 11 muestras analizadas por el INTA y la Seremi de Salud cumplen la norma chilena, bajo los límites establecidos. Se seguirán analizando nuevas muestras. Según BioBioChile, eran lechugas de Curacaví y María Pinto.",
      "fuentes": [
       {
        "medio": "24horas",
@@ -445,6 +471,11 @@
        "medio": "Chilevisión",
        "titulo": "Catástrofe del Mapocho: Gobierno anunció para enero las primeras compensaciones de Anglo American",
        "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+      },
+      {
+       "medio": "BioBioChile",
+       "titulo": "INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví",
+       "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
       }
      ]
     },

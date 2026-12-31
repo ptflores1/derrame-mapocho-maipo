@@ -641,3 +641,23 @@ Pendiente de revisión:
 - Siguen pendientes: Armada en la desembocadura del Maipo, riesgo del tranque Pérez Caldera según minuta del 24, SAG y la
   indagación de 2024, recurso de la senadora Cariola, inadmisibilidad en la Corte de San Miguel, "35.000 hectáreas" con
   riego prohibido y atribución del disparo del 28.
+
+## Actualización del 31-12-2026 (17:32 de Chile)
+Agregado, con las notas abiertas: resultados del INTA sobre agua, suelo y lechugas de Curacaví y María Pinto (BioBioChile;
+cronología, alimentos y portada; precisa que las 11 muestras informadas antes eran lechugas del 21-12) y evaluación de la
+mesa técnica de Senapred sobre deshielos (La Tercera; cronología). Gráficos sin cambios (el dato de Curacaví es otro punto
+y no entra en la serie) y línea de tiempo sin cambios.
+
+Pendiente de revisión:
+- PNL pide la salida del superintendente del Medio Ambiente por una gestión previa para Collahuasi (ligada en parte a Anglo
+  American); la SMA descarta conflicto de interés (T13/Ex-Ante y La Tercera, abiertas). Cuestionamiento contra una persona:
+  no se publicó.
+- Pacto Global Chile habría revocado un reconocimiento a Anglo American y dejado en revisión su participación: visto solo
+  en resultados de búsqueda; pactoglobal.cl y duplos.cl no abren. No se publicó.
+- Mujer herida en la marcha del 28: notas del 31 ponen en duda la versión del disparo (explosión en una barricada). Sin
+  conclusión de la Fiscalía; la entrada actual ya dice que la causa no está establecida.
+- Fiscalía y el teléfono del director ejecutivo de Anglo American (T13, 31): diligencia contra una persona; no se publicó.
+- Recursos de protección por el Maipo (senadora Cariola, San Antonio): siguen sin una nota que abra.
+
+No se pudo abrir: www.pactoglobal.cl, www.pauta.cl y duplos.cl (fuera de la red permitida de la sesión) y
+gob.cl/reportemapocho (HTTP 403).
