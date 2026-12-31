@@ -1,6 +1,97 @@
 {
  "noticias": [
   {
+   "id": "940bc1cb4dbe3dad",
+   "titulo": "¿Se puede comer lechuga tras la contaminación del río Mapocho? Minsal aclara si es seguro consumirla",
+   "medio": "Meganoticias",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVWJFZEJaT2RxSUdJUEh4anV2eHFQWms2cWF5d3F2UkpaSi02NkNqa2txaUR6andvVTIxM3Z3Q3hnYUhUYWZGZjJmNTlqQ3Voc2lQRC01TUV5N1E4YjFVcTA1UU4zbUZ3OHRueVEzTlN2OVVYWExlUDZueDRrRXE5dVlKREhzTjRmX2MyV0wyU1FkZF91NWwtQzRCdmFEeFdSdFM5alVRSUsyVmdBLTR2OU5aR3EyY3ZrRXhGT0NR0gHDAUFVX3lxTE41NjdmVHdzdE5PemZVdDh2Y3IxZWl0Ni1qcE56VWRaNWEtbWgzN0JyWkR1YV9EenZWNDRsSm1SWjZadm9XYW9YZkNKM2VIVGc0WnVrTV81bW5EamI1QUV1Ynl0ajdMRHZNaGtlNEtOV25pVG0xcDdpLXRtSUlWdlUyUG1XV3Z4bl9LNzRHY2cxNWR4RDNTcXNuWlZiM3ZpWFNnc1N2LXF4LUUwXzk4X1BkVW90Qlh6Q1JiTG41Y3dhMnRmWQ",
+   "publicado": "2026-12-31T18:36:00Z",
+   "categorias": [
+    "salud",
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "8976ba6a44c91e12",
+   "titulo": "Superintendente a cargo de indagar los derrames de Los Bronces representó a una minera vinculada a Anglo American",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjI5cDd5aHA2YzhndVZjaFllSzdWcHE4QWtEbVRqSHJjd1JrQTlmY3FEX0dabXBxdkNhSFNlLTZSaXgxZ0dRaHJGRFhEYUxSRm5ITmdINmtvT3ZEOHdRblE1YmVIRWVIUkJLaFg1N2swLU9CNklVU25KVG90LUh2eXF1X1JSMWhteVVQSzBWNTZaYVRRMXNPQjh3cVN5ODBBSUt2WDdrUmxIVE1OMXJqbDVoRVhjRGJJdVFEYXhOXzRWQTNuOGZrdDVFc3drTG9DMldOM3lQcw",
+   "publicado": "2026-12-31T18:09:33Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "c0a452ad44f46d5b",
+   "titulo": "Los Bronces: el reporte de Anglo American que muestra que tardaron casi 45 horas en informar del derrame",
+   "medio": "Ex-ante",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkxXQkdJeURVdEhGcWZ1VFpzVmtTZGNKSVJLSnNZT3J6cG9OY0ZYclhwVW4wazlEWWxEMHZzNlkzd0t6dXRONTdrRFlMNlROMF9JaDhrZWoxellTeTRoajhsLUpqc0d0S0drZ2ZtNDRWcXp0TVluS1pkSkhsVkYwSQ",
+   "publicado": "2026-12-31T17:56:48Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "a5fea13983d64f65",
+   "titulo": "Gobierno afirma que no hay nuevos derrames desde Los Bronces y reporta indicios de gripe aviar en aves de club de golf de Las Condes",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYW1JU3VsY05lakh0OXVkeXpnZ1RkTnNURHI1R2ZlbzRCQkFxSTc0ZmVmamI5VHI0cWwwRms3MmZMcVpiY0piR3oxUDVRb3BHM2ZOYUdqajlmNkowQlJfdVZNME5XSTBMVUJzUjdjVjh6TWdqdUlVb0VzcTF2cjAzS3Z2WFFER2Z0ZkZrLVFDZ1pNVjE1dHNXcVFrckl3b1RYWEd5bWFKcnBhZw",
+   "publicado": "2026-12-31T17:34:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "c642a1eb2d021733",
+   "titulo": "Gobierno descarta nuevas filtraciones desde Los Bronces y destaca avance en cumplimiento de exigencias",
+   "medio": "Induambiente",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOazlZMXZZa3hEQkUyLURhb0V0SVJvT0kydW5KZWhVTm0wQXJHLUZnWmx0MkFmQ2lDN3lZTTNwVWtpZ1A2WTJyVVpwNjR1YjBLb0Z5X2plb1pyZFhTaVR6WVlwSFdMeXZYR0NtVmNlQ2x5dmstMjBoSDU1X09vRnVTTHFhY0o3djlwMm1sX1JYWlFsaTdORTUwdkFWZEpUNFd0c2RWZHA2TU5WTTY0N2pNeEVQQXhnbXZUdTRtQkRiUHhURHI4UUVpNTg1cw",
+   "publicado": "2026-12-31T17:33:18Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a8e9eba0eac69287",
+   "titulo": "Nueva mesa técnica: autoridades descartan eventuales desbordes en Los Bronces por deshielos tras ola de calor",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/nueva-mesa-tecnica-autoridades-descartan-eventuales-desbordes-en-los-bronces-por-deshielos-tras-ola-de-calor/",
+   "publicado": "2026-12-31T17:31:23Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "3b9b9f2583a74a3b",
+   "titulo": "Superintendente que investiga derrames de Los Bronces representó a minera ligada a Anglo American",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMkpDdVp6RE1MWDFKX2tJVWVtOGdfakkxalZhVEVwV1BfRklLSTdiTFpzZVcybkpmRXFMSWdSWEJEeWtwbWZZUUQycTZrRHVYUjFnbUo2cldaVDc1RzhwaXNiMVNISWJyQ3ItNkE2Mi04SDhhUUM2bFZBWjM5SVdpcmxQUExvN3BGRTNCNUFrMzB0SVVPMDN1YV9UMmJ6WjItRnZTOENkQnBPVjJaOWxYZmRfNV82Ty1vZE5VMVVraUt2TGtvY1ZtQzZCeXlNVEx3azNoVlBpanVrdnFFd2Z1WlVabllkSVlXYXlxOEUybjcyS1lidFZGOQ",
+   "publicado": "2026-12-31T17:24:46Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "94056d0c96187152",
+   "titulo": "Gobierno descarta nuevos derrames desde Los Bronces al río Mapocho",
+   "medio": "Chicureo Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWF8zelU1TXMtUnNEWW1hdVFHMkhSWlJ5RUxhb3VMTERSbDNDQlFQQWpMWFQ4MG9yRVhmNEh2a3Y0NnZvRHhrdVBsdHVDSnN0MExzZnp1UU42ODRuN1hub1R2X21WTUtBaHNvVGE3SGtSc1diMnpPaXlZVnVJX3RtLXM3QVRiWHRXZElLNUVlLUl6NEFfdFJ0NGp5eklFVWRYdFN0aWcxSXg",
+   "publicado": "2026-12-31T17:22:37Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "9bb1cd4a15def998",
+   "titulo": "Provoste exige fiscalizar Pascua Lama por deshielos y evitar un caso como Los Bronces en el río Huasco",
+   "medio": "El Desconcierto",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQekY4N0ZJS3JReFRsR0NiUXJlWHUxY20yS3lidGZSN0FYSXA0Y1hfRWlvV3FBRldFWkNJNEg3V0xYRFVCdXFvM2N2N18zYTJvU1F2dXFLREREbFpSY0k4THFiZmVacjFuYmZ0M3d3RTZMMVZjMFZSd1k4OS1TaFQzbjRhZzlQVmU0eXFJR090R1VZYmN3bmtiSTI3OGVMNHhSX1VQbFlFVUgtbjJWcGV3TmdXdFJOcFRQWXNQbHZaUnRabmJoZUFhZ19hWHV6aWZyZlFncVhndEI",
+   "publicado": "2026-12-31T17:19:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "1986fa85f5df67b8",
    "titulo": "Santiago bajo alerta por vertimientos de Los Bronces en el río Mapocho: ¿Qué lecciones deja para Perú?",
    "medio": "Infobae",
@@ -16,6 +107,16 @@
    "medio": "Teletrece",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWJhLWFubDFGNzhJTzNBZ1lRZk1wdmtJMVpseXJTY19vcVJWMjhIcndReUt5VHR2VWZlcGhfbXhMd0xhSDFiemVfYThueXFiQVFPOUp0bG1fd3IzQkgyUXFscGVLODBpdUZQZ0REYXRjRFhqMW5CME5pREl5bVlJLUJIQnZKdUstUWtXV2ZDZUJCX0NPRXlhdFRLdFNJNGpsNm1nLUVOUWhrNTZxMmZWR21QMlgxY2JmdVJxZEdR",
    "publicado": "2026-12-31T16:19:40Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "67956f72166539c8",
+   "titulo": "Mas insiste en que la emergencia ambiental por Los Bronces está controlada, aunque enfatiza que se mantienen las alertas",
+   "medio": "Diario Financiero",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOFI3aF81R3NoeERqanJUdHV0UU9zU1N4WFpuRzNpZUlzLVBXRFJMaGtDRzhmb1BFMDN5MU1ZdUotaC1oeFpFeTZCeUNSNDVsbF9NM2JNMThJS3ZmSGwzUG5UY2liR1BOWkJHZkp1ZXdpSVYxYnJvN1lVY3hVWXJiYjJFZ3ZLTTRWb0hrNjhDQ1ZRVWlOYW1jcGd3ZlIxMUhzaV9FRGl6XzhBRWl0TWFaZWlCeFgxOE1W",
+   "publicado": "2026-12-31T16:04:00Z",
    "categorias": [
     "otras"
    ]
@@ -7421,6 +7522,16 @@
    "publicado": "2026-12-26T23:35:13Z",
    "categorias": [
     "legales"
+   ]
+  },
+  {
+   "id": "423a6cb11aadd867",
+   "titulo": "What to know about the toxic spills in Chile's Mapocho River | Pro Sports | bdtonline.com",
+   "medio": "Bluefield Daily Telegraph",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM2xvTDN1TE4wUzJlOFVwZElGRnpyVWVSenlQb0FNVGdfSVFra1FsU1A1dlZXajcxbGRHMHRXZ01tOVp4MnQwUzFudDZqNjc1OVZRNlpvV19ERWIwUXlfVmRxbnJ4Q2dwSWx2M1N2RUJlVHZ1c0NRUFIzRFFCWE1vVDZHdGNpQlNXQjBWQ3dkN28wSUZjV2NsZklndmtSY0N5MVdWWGgzRmxiMmxqLTY5VFcycWFNUm11YU1TOGVkRWxRTXZvX0dERnlxVkt5ME04emxGZUdVeWJKUQ",
+   "publicado": "2026-12-26T23:33:18Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
