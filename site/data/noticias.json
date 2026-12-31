@@ -1,6 +1,58 @@
 {
  "noticias": [
   {
+   "id": "e749c053165c85a3",
+   "titulo": "Caso Los Bronces: Fiscalía suma apoyo científico de la Universidad de Chile para investigar contaminación",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2pwMjlkQWxDcWdMSzl4d21TVjBTRVFYRG9hUnEwVUhyVWw2X0RLU2RQYTEtTWE4SmhCVjhDbVhEaC1TeTVTSU9pcGdGRVZLNUh6NEg4N2U1WnIydy1icG95Q0ZyN05OaUdVcUNnMTRJMnNobEdmZEJwNUJaY3JjY2ZBaTdUV0QxY1Q5ZW1xdGYxa3JkZXc4U1NjVjk3SThVWjkyanU4TkRoQW03bEE3eDIzRV9lSktCemwzN0xUd0FxamNESm9GaTlFZDdEVlpIUHZCTlFaaGhVN2ZxWmc",
+   "publicado": "2026-12-31T20:12:39Z",
+   "categorias": [
+    "legales",
+    "cientificas"
+   ]
+  },
+  {
+   "id": "64d958d2782ea1ef",
+   "titulo": "Los Bronces: las responsabilidades ambientales, penales y civiles tras derrame en el Mapocho",
+   "medio": "Cooperativa Ciencia",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEZsdTVVVTRuNUc1UlMwbzBVbUNZVDd5d2J1b2o4cHY5aS1vd3d4RC1xRDF0RmMxNEwzZWpMM3NvNHpreTZGRS1zUVZJZ3lKbnZ3X3FBQ2FjZG5xb0N1MDFxTHFEclZlOVBFNzloZHc3UXZEN3lCZnFUVndiOTdKdE81djNuUG43T2ZvLUFpMFpsZ3FrbFpHbktIa2Z0YVloSGFrd1hkdGNsb0hVVExJRFJOLUt5RXdGandBUE9yZUVIOG9sSlBRN2xDd3Q3Z0JKdjZnN1dCOER1N2NjWGl2eUt3VQ",
+   "publicado": "2026-12-31T19:52:15Z",
+   "categorias": [
+    "legales",
+    "cientificas"
+   ]
+  },
+  {
+   "id": "1ba1b744f585b7b8",
+   "titulo": "Presentan recurso de protección contra Anglo American por descargas de Los Bronces y contaminación del Río Maipo",
+   "medio": "San Antonio Fotos",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQUpVT28xTnpfZllKUmFIcFB5YWRWcFh1Y0RHUnFZQ243RTA1WDJsMTVnLTY4aEkyQ2dUWjdBRG10NDBFNFlhMXNaVkJtTFRHVkNMa3VoUU9oVHNaM1QtYzlRZ2U5TDMzOUxqX0U1am95NlNtRHhEaDBZMG83bzhRLU5GS0ROYnl5T2c4WXVIQkpURENCcjZ0dS1xeTl1WDZUcURfWWdhODdBRExRWXUtSmMwTmJRNWRrM1lFaTdKa1NacGxVdmllZ3pmYVRXTEc1b1FCYzZHMA",
+   "publicado": "2026-12-31T19:41:15Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
+   "id": "efbf4d583026816e",
+   "titulo": "Emergencia por contaminación del Mapocho: qué muestran los datos preliminares de agua, suelo y lechugas en Curacaví y María Pinto",
+   "medio": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLTlvRVpxWUlLeVJVWjY4RUU5ZzRvdTA4dC1BbVVoWlJSRHg3X2szUjc0LTJVdTFTaGo2MG5NOUtfV29NX0E3Q2xtWUJlbG9SNEt4V1dEdUh5MlJzTFpraGtNdmVBaC1FUlNIWDEyZ0ExZEl6ajJUZDN1UVV1T19jTW11Rms5cWUxLWVxSVBrNTk4Qk9yR2xlODRDeUFsYTlvaHdmQXV5Nl82dHpyUWNmZzVWaHhQenlsWDZwZHB0MHpkb2I3SWpqa202YVQ3ZHF5b0VDSzE4bk5RMnpRYXE3U2V3b29LTE9LcHE1bU5BN0JGQi0zdVhn",
+   "publicado": "2026-12-31T18:58:14Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "e77fc827b0f2c044",
+   "titulo": "Los Bronces: PNL pide a Kast remover al superintendente del Medio Ambiente",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVlycHNlcDBwVHBUdmtsRkl2bk9uaHJxLTI2UllveU1QQnMxUlE3LUFlVndtVHJjWWlHUUZ6eDZYS3RNMlRJWmwtZ3gxMGRXQ05ES05hUmtMRUZIMUpuVWxIeWNLaWFKempIb1cwZFVhN3BGVWQ5TVVsc1k2UTlBb0QwWDdjaDZrbXlMalg5bm1tWF9fT2MyYXVEUEo2akZTQ2c3T0hVNXlnM1VSQl9LZlVzZk4xZmxmaHV0aGFR",
+   "publicado": "2026-12-31T18:52:57Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "940bc1cb4dbe3dad",
    "titulo": "¿Se puede comer lechuga tras la contaminación del río Mapocho? Minsal aclara si es seguro consumirla",
    "medio": "Meganoticias",
