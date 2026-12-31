@@ -1,6 +1,57 @@
 {
  "noticias": [
   {
+   "id": "e1d355071f588fb2",
+   "titulo": "Ante contaminación del río Mapocho: revisa las medidas que adoptó cada supermercado para proteger las frutas y verduras",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUGhyUWdLYXE3S21XYnF4ckF2QVN4WS1qWmJJUU9FcFdlLXZhaE5tdmJqWWJBeHFpTHdLTS1QUXM0RHdleHFJaHQyVFBnQlJSSXRYLTlxbnBKQTNfTzcxWGhSWC1TLUpxdUZzcElOLXJSWnBqOVRFUW9mS0JZUXhfUzd2akVZZ05HTENKZXpKWmRSVTZQUjNVLUk5SnBuY2dpYTJnbFlCcDA5VU1wX2E3QTdieEZkWDZHX0t0LXFISFNJd3NiS0pMMXRucGM4UmFXalZfeGJ6S3dRVHZrS0FFbmRWNnRrVHZMdWfSAf4BQVVfeXFMT2ZkVGpTV01sSkktSXNKNnBWYkpNYWw1ZG9aTGUwelFhcmlMY3VBZHFqZm4xX3owNUtiTXpYOV81RGZjLWpTamlHZHUtTDFoYUJzcXIxQkRTV0tVSEZOalFlQzhnOXpFNmFLNEdJeHlCVWM5QlNqSGFwMlUweHJhTlIwNjJmdGtRZkI4WTlQRUdxSjZSNWhudE5aOTAwZ2pGZmZEbS1hN295MHlhLXEyNlAtY3YzZDNOVDFsZU5YNGlUR2NwUm9taEMyVWtNaDU4UEQ0V0ZheFBRSDJDS1RiSTBfYmpRd1dNWll0R0F4VzhtY2RTekIxZGZOcHFMRnc",
+   "publicado": "2026-12-31T02:01:32Z",
+   "categorias": [
+    "alimentacion"
+   ]
+  },
+  {
+   "id": "ea1239dcc85b8102",
+   "titulo": "Comisión investigadora por derrame en el Mapocho: SMA advierte falta de fiscalizadores tras recortes presupuestarios",
+   "medio": "G5noticias",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON1BqM015WTVYeHZwaGh1OEU1bzRNQXN0MmZOcWpzeXZ5SGJNLWZtT2Z4TDRvOG9XbmFDLUE2bGFlaWF0RmJtR1hDTG1kQm9SWmVXMmw3WTNTTFg2Qm9EbTRsUFpFZnZUWUdScDhab3pza3IxeHU0dVQtMnR6M2JVVmc3enJFbS05aFMyQXZSWlpYb1c2VjdjaE9WN2JLOVU3eWlOVkVrcThsbGRBMm15eVBnZy1VRFFEMjliaUxjc0czTDZLODhQdDc3SVlqNk80TmoxZlo1WW1XV29iOEJFdThnRQ",
+   "publicado": "2026-12-31T01:41:56Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "f59eccfbe6c76eab",
+   "titulo": "SMA destapa nueva crisis tras derrame en el río Mapocho: \"Fiscalizar es imposible\"",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnVGc1JoWEhnZnh5SjRKYjRPczBZS1BCY0kxVDJieUFfbzBldXQwVWtrRHplblVqWEJrS093YzJCY2haRGI4Y2tuWDFMcUE4TFF1YktvYWRySmlWWnpfVll1YldoRWR4dE9pOTk0b1gyQkJfb2paaHJVci1sRzlaMEt0bEwySnRHXzNadklUOHZKYmFTdUszT1FBUFlUeHdDUWlPWFltOUVCLTQ3QXMyT0M0S1FxNVE",
+   "publicado": "2026-12-31T01:28:22Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "d762b74513949a67",
+   "titulo": "Anglo American Pledges $100M for Chile Spill",
+   "medio": "Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW5oU21HeDhadWYyWTR3NnpEWWg4TkFrcWxuRXlPZVduSDFNdWpNTjJGaWJfVHVXa0dHRUh2bjl1N1kzOFVzRTlNZS1Eem5lN0dDdllyZXMzNmZmYUZWMXF6U0FqQkJIei1tUUdwbXhvREs4TGNZd3VndnZlLWtQYklYMm1yUGYyWjJLNDJIeWtxZw",
+   "publicado": "2026-12-31T01:15:00Z",
+   "sitio": "www.briefs.co",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "788d919d54b0ca6e",
+   "titulo": "Caso Anglo American: Fiscalía advierte posibles nuevos focos de contaminación y apunta a muerte de animales",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ3Iyam5HdlNqSm1SMFpQWWFFX0F0MnB3bDJQdEhQSjBzbkc3NlpuYnpQQ19yMlpabnZHNzU2cW1RRklsZ2VUQ3BJRzF5YURXdmxRaXp6V3F0bUszUUhtemJOV0NjenRYQTdqek1YY1FPN29tZ1JHMjU1Q3RLOERhUXdDMktrZmFnNVZSekw0U0hSR2pmem4yNjVlcG5qSzBxVDZnX1A3c2dpYWRlb291LUdJT2RDdS1JWHdVWUdoU2VzUjFCZGZ5YU1BUlRyU2dlYUxtWEQxQ2ZWN3J3dVBfZg",
+   "publicado": "2026-12-31T01:12:36Z",
+   "categorias": [
+    "legales"
+   ]
+  },
+  {
    "id": "08f98bb2a1cf2989",
    "titulo": "Los Bronces: gobierno asegura que obras resisten el aumento de los deshielos y pide a la empresa iniciar compensaciones en enero",
    "medio": "La Tercera",
@@ -72,6 +123,16 @@
    ]
   },
   {
+   "id": "f5e367722ed14a60",
+   "titulo": "Salvados por la campana: quiénes son Juan Pablo Schaeffer y Juan Somavia, los ejecutivos que dejaron Los Bronces a días del primer derrame pero antes que estallara la crisis del Mapocho",
+   "medio": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPR2daSlloX3BKRm9tUnhyLWJJNW5hVDNuQkpQVlVWM2I1QURBUFc4bXZSeHhYR1dtbHU1OHVNLU5TVlRic2JBTmg3aHdsN2JCNUZWVmlzSklqbVA2OFB6UWpoUGxBZHEyRUZfNjJHTGQ1WFp0X3FYMzVBYnZhUi1Kd1dpR25YSUpNX2hYSlZOa0NVbW5LMGowZjVPRVF4bUphZzdNVl9FQVNzVE1iNjNLVG5wS2xLc2ZCZi1salh6R0lKMUFHN09nVGFJdkFuSW81RmxuQkpjQ0pMcTdnQ2lBc1RmVXQxRFBGZzRQb0xIMHJreTVOUnVtaERtRWFXQzdaUlBDcVpwS0xHWGRqXzJTaWFZQ1VRM0kyOHV2MnA0VlBDZi1haWZSaVBUdmROeEE3eWNOVFRIVG5rczRSTTRwVEZJSzRsdw",
+   "publicado": "2026-12-30T23:31:35Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "4800fce08c81f7fb",
    "titulo": "Senadora Cariola presenta recurso de protección por contaminación del río Maipo en San Antonio",
    "medio": "Puranoticia",
@@ -119,6 +180,17 @@
    "publicado": "2026-12-30T23:09:19Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "85e90c4f1fb3c5ff",
+   "titulo": "Anglo American creó un fondo de US$100 millones para afectados por los derrames en Chile",
+   "medio": "Diario Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXUyb21jUk9ObExFMjBGUHhiM214bldibXZCVTZGVXJONVNHNHl3cUtsTVJoOEZQUmEtUDNsd21HUm82RUthUm9MMFNWSzY1eXVka2QtNjFPZGxQRkVRR1VjUkJZMHowVmkyN216NVlYVUt4U0JlUzhFVXdHa1RJZHBqbEpWRkRZYTdzdEZ6bUd0M05laG5pc2d2SHR6cE5oc0Z6cnc0TWxaam9feHVpWFRzN1Nod9IBuwFBVV95cUxNUGwwVUtzbDhRMnVSUUl5ZzZkc09ScGVmaHdNMnZvRVdLY0hnTjU0bEhvNmVYNkVGV0xnZ2p2UjMwTldQMktJaXhycm4yREpBeTVjMmFqemliX0JmVmZUS3ozenJpOUtaZjhOU1pEWmVOMjJmTm9rV0l1bzBQOU5IX2lWcGRwUlAxa2dVZWVsTnkwU2NGc1ROSFpTbGRoX09DX3dQNmRLTnE5TktwZEdKVEdfdl9fc0FOV25r",
+   "publicado": "2026-12-30T23:03:00Z",
+   "sitio": "www.diariomendoza.com.ar",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -997,6 +1069,16 @@
    "medio": "La Tercera",
    "url": "https://www.latercera.com/pulso/noticia/ministro-mas-por-fondo-de-us-100-millones-de-anglo-american-es-el-comienzo-de-lo-minimo/",
    "publicado": "2026-12-30T15:16:25Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "ff8b0ca848bbbd71",
+   "titulo": "El Mapocho se tiñó de verde: lo que se sabe del derrame de Anglo American en Chile",
+   "medio": "Bioguia",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDJGVGlRM2xvX2dnQm9fTHVsRVM4STBVUENLWGdnRl8xZTlEY081eTZlUnVJLXkyTzZyQ1FKdm1JMmVnejhyREJhLU5aV3p2dUx0YWRrNWxRdXZ4OEZtT0duX2JlQ1hrY0RtSWdjVG9yX3UtdUFMTE5JdkthZzZsSXI2czU3V1ZPZ0E3MFNyRFNZblhVaVJQR2tzdzNRZmNwbk80bVlrUEFvNGxnSXdYMnR1eGR4XzdGNEtBZkYtY2JKU2RLdExTVNIBzgFBVV95cUxQUmZBQkdxYlRGZXRkMkpoTU80V0UzYzRtZUNpaVRoYmtNNHhTMW90WXVXSVBUdU4zaXJBZGV6a29ueFg2aHNpbFotT3JVUFlxLU45RzBOaEhFXzhRTmFfSF81MW9ISGxTLXhyRUxYbFJTWGFSWVdBSlhWcUpFSndmMWQ1ZV9seGJsUTlJaVU1U25FRUJRUUw2WDN1cG1Rc3IyOWdkOS1JdV94ZEp1R09acWVKZ1JUNmlRbHBZY19JZ1JFYXM2NUVnS1BmNWhNZw",
+   "publicado": "2026-12-30T15:15:37Z",
    "categorias": [
     "otras"
    ]
@@ -1915,6 +1997,17 @@
    "publicado": "2026-12-29T21:23:42Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "2a54016fb51a4e48",
+   "titulo": "Chile ya identificó 17 derrames de la minera Los Bronces que alcanzaron la cuenca del Mapocho",
+   "medio": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YR096SWFielhITlV1aFlpTXk1cG14OHFMZDFqNGpMcUhmT3R6VU0zWkR6Q19qOVNKalVQc2hBUHAtXzcwN3FPbEw0azYybGdCTWMzbnAzSG5fQzdnZ3c",
+   "publicado": "2026-12-29T21:19:33Z",
+   "sitio": "www.examedia.com.ar",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
