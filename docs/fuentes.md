@@ -626,3 +626,18 @@ Pendiente de revisión:
   la Corte de San Miguel, "35.000 hectáreas" con riego prohibido y atribución del disparo del 28.
 
 No se pudo abrir (fuera de la red permitida de la sesión): www.soychile.cl.
+
+## Actualización del 31-12-2026 (13:32 de Chile)
+Agregado, con las notas abiertas: resultados de 11 muestras de vegetales del INTA y la Seremi (24horas y Chilevisión;
+cronología, alimentos y portada), balance del Gobierno (Chilevisión y La Tercera; cronología y gráficos; la nota no dice la
+hora de la medición de 0,400 mg/L), seis cisnes y resultado menor de influenza aviar (La Tercera y CNN Chile) y 46
+agricultores afectados (Chilevisión). Línea de tiempo sin cambios.
+
+Pendiente de revisión:
+- Informe de las 11 muestras: no se encontró; no se sabe qué especies incluyen (si hay lechugas u hojas) ni de cuándo son.
+- Medidas implementadas: 16 de 22 (Chilevisión, 31); antes, La Tercera daba 11 de 17 y Diario Financiero 14 de 22.
+- 46 agricultores solo en Chilevisión; el ministro Campos estimaba menos de 40 el 30.
+- Críticas de Mañalich por no declarar catástrofe (BioBioChile, 31, solo visto el titular). No se publicó.
+- Siguen pendientes: Armada en la desembocadura del Maipo, riesgo del tranque Pérez Caldera según minuta del 24, SAG y la
+  indagación de 2024, recurso de la senadora Cariola, inadmisibilidad en la Corte de San Miguel, "35.000 hectáreas" con
+  riego prohibido y atribución del disparo del 28.

@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T01:32:00-03:00",
+ "revisado": "2026-12-31T13:32:00-03:00",
  "general": [
   {
    "quien": "Ministro de Agricultura, Jaime Campos",
@@ -428,8 +428,26 @@
    "id": "hortalizas",
    "grupo": "reparos",
    "nombre": "Otras verduras y hortalizas a la venta",
-   "resumen": "El Gobierno dice que son seguras. El Colegio Médico advierte que faltan mediciones.",
+   "resumen": "El Gobierno dice que son seguras y el 31 de diciembre informó 11 muestras de vegetales conformes. El Colegio Médico había advertido que faltaban mediciones.",
    "dichos": [
+    {
+     "quien": "Subsecretaria de Salud Pública, Alejandra Pizarro",
+     "fecha": "2026-12-31",
+     "zona": "Vegetales analizados",
+     "texto": "Informó que las 11 muestras analizadas por el INTA y la Seremi de Salud cumplen la norma chilena, bajo los límites establecidos. Se seguirán analizando nuevas muestras.",
+     "fuentes": [
+      {
+       "medio": "24horas",
+       "titulo": "Gobierno descarta contaminación de alimentos tras análisis del Mapocho",
+       "url": "https://www.24horas.cl/actualidad/nacional/gobierno-contaminacion-alimentos"
+      },
+      {
+       "medio": "Chilevisión",
+       "titulo": "Catástrofe del Mapocho: Gobierno anunció para enero las primeras compensaciones de Anglo American",
+       "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+      }
+     ]
+    },
     {
      "quien": "Colegio Médico de la Región Metropolitana (presidenta, Francisca Crispi)",
      "fecha": "2026-12-28",

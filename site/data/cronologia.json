@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:32:00-03:00",
+ "actualizado": "2026-12-31T13:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -732,7 +732,7 @@
    "fecha": "2026-12-22",
    "hora": null,
    "titulo": "Reportan muerte de cisnes, patos y peces en laguna de Las Condes",
-   "descripcion": "El Club de Golf Los Leones, cuya laguna se alimentaba del Mapocho, informó la mortandad. No había resultados de laboratorio que establecieran la causa. El subsecretario de Agricultura explicó después que el SAG no pudo analizar esos animales porque ya estaban enterrados, y tomó muestras de otros y del agua de la laguna. El 31, la fiscal regional Oriente, Lorena Parra, dijo que se revisan nuevos reportes de animales muertos y que faltan peritajes para saber si se deben a la contaminación.",
+   "descripcion": "El Club de Golf Los Leones, cuya laguna se alimentaba del Mapocho, informó la mortandad. No había resultados de laboratorio que establecieran la causa. El subsecretario de Agricultura explicó después que el SAG no pudo analizar esos animales porque ya estaban enterrados, y tomó muestras de otros y del agua de la laguna. El 31, la fiscal regional Oriente, Lorena Parra, dijo que se revisan nuevos reportes de animales muertos y que faltan peritajes para saber si se deben a la contaminación. Ese mismo día, el subsecretario informó que de seis cisnes muertos tres habían sido enterrados sin muestras, y que hay un resultado positivo menor a influenza aviar; la causa sigue sin determinarse.",
    "tipo": "ambiente",
    "estado": "en_investigacion",
    "fuentes": [
@@ -755,6 +755,16 @@
      "medio": "BioBioChile",
      "titulo": "Nuevos reportes por animales muertos se suman a investigación por contaminación del río Mapocho",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/nuevos-reportes-por-animales-muertos-se-suman-a-investigacion-por-contaminacion-del-rio-mapocho.shtml"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Gobierno descarta nuevas filtraciones en Los Bronces y afirma que aún no se determina causa de muerte de aves en laguna de club de golf",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-descarta-nuevas-filtraciones-en-los-bronces-y-afirma-que-aun-no-se-determina-causa-de-muerte-de-aves-en-laguna-de-club-de-golf/"
+    },
+    {
+     "medio": "CNN Chile",
+     "titulo": "Gobierno asegura que no hay nuevas filtraciones en Los Bronces y reporta indicios de gripe aviar en aves del Club de Golf Los Leones",
+     "url": "https://www.cnnchile.com/pais/los-bronces-gobierno-descarta-filtraciones-muerte-cisnes-club-golf-los-leones/"
     }
    ]
   },
@@ -2346,8 +2356,8 @@
    "id": "2026-12-30-agricultores-indap",
    "fecha": "2026-12-30",
    "hora": null,
-   "titulo": "Agricultura estima en menos de 40 los pequeños productores afectados",
-   "descripcion": "Según el ministro Jaime Campos, es el catastro preliminar de Indap sobre pequeños productores de hortalizas y la cifra podría subir. Sostuvo que Anglo American deberá pagar los daños que se acrediten, mediante un fondo que se conversa con la empresa, y que exigir un catastro definitivo al 15 de enero sería precipitado.",
+   "titulo": "Agricultura hace un catastro de los pequeños productores afectados",
+   "descripcion": "Según el ministro Jaime Campos, es el catastro preliminar de Indap sobre pequeños productores de hortalizas y la cifra podría subir. Sostuvo que Anglo American deberá pagar los daños que se acrediten, mediante un fondo que se conversa con la empresa, y que exigir un catastro definitivo al 15 de enero sería precipitado. El 31, Agricultura contabilizaba 46 pequeños agricultores afectados, según Chilevisión.",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -2355,6 +2365,11 @@
      "medio": "La Tercera",
      "titulo": "Ministro Campos descarta riesgo en verduras regadas por el Mapocho y dice que Anglo American “tendrá que pagar todos los daños”",
      "url": "https://www.latercera.com/pulso/noticia/ministro-campos-descarta-riesgo-en-verduras-regadas-por-el-mapocho-y-dice-que-anglo-american-tendra-que-pagar-todos-los-danos/"
+    },
+    {
+     "medio": "Chilevisión",
+     "titulo": "Catástrofe del Mapocho: Gobierno anunció para enero las primeras compensaciones de Anglo American",
+     "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
     }
    ]
   },
@@ -2434,6 +2449,48 @@
      "medio": "La Tercera",
      "titulo": "Los Bronces: gobierno asegura que obras resisten el aumento de los deshielos y pide a la empresa iniciar compensaciones en enero",
      "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-analisis-inta",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "titulo": "Salud informa que 11 muestras de vegetales cumplen la norma",
+   "descripcion": "La subsecretaria de Salud Pública, Alejandra Pizarro, dijo que las muestras analizadas por el INTA y la Seremi de Salud están bajo los límites del Reglamento Sanitario de Alimentos. Se seguirán tomando y analizando nuevas muestras.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "24horas",
+     "titulo": "Gobierno descarta contaminación de alimentos tras análisis del Mapocho",
+     "url": "https://www.24horas.cl/actualidad/nacional/gobierno-contaminacion-alimentos"
+    },
+    {
+     "medio": "Chilevisión",
+     "titulo": "Catástrofe del Mapocho: Gobierno anunció para enero las primeras compensaciones de Anglo American",
+     "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-balance",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "titulo": "El Gobierno descarta nuevos derrames y reporta 0,400 mg/L en San Enrique",
+   "descripcion": "El ministro Daniel Mas dijo que no hay nuevos derrames ni filtraciones ni racionamiento de agua. Según el balance, la bocatoma San Enrique lleva cuatro días bajo el umbral de 0,6 mg/L, las 19 bocatomas de riego siguen abiertas y están implementadas 16 de las 22 medidas exigidas a la empresa.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Chilevisión",
+     "titulo": "Catástrofe del Mapocho: Gobierno anunció para enero las primeras compensaciones de Anglo American",
+     "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Gobierno descarta nuevas filtraciones en Los Bronces y afirma que aún no se determina causa de muerte de aves en laguna de club de golf",
+     "url": "https://www.latercera.com/nacional/noticia/gobierno-descarta-nuevas-filtraciones-en-los-bronces-y-afirma-que-aun-no-se-determina-causa-de-muerte-de-aves-en-laguna-de-club-de-golf/"
     }
    ]
   }
