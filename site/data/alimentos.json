@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T09:32:00-03:00",
+ "revisado": "2026-12-31T01:32:00-03:00",
  "general": [
   {
    "quien": "Ministro de Agricultura, Jaime Campos",
@@ -11,6 +11,19 @@
      "medio": "La Tercera",
      "titulo": "Ministro Campos descarta riesgo en verduras regadas por el Mapocho y dice que Anglo American “tendrá que pagar todos los daños”",
      "url": "https://www.latercera.com/pulso/noticia/ministro-campos-descarta-riesgo-en-verduras-regadas-por-el-mapocho-y-dice-que-anglo-american-tendra-que-pagar-todos-los-danos/"
+    }
+   ]
+  },
+  {
+   "quien": "Cadenas de supermercados (Walmart, Cencosud, SMU y Tottus)",
+   "fecha": "2026-12-30",
+   "zona": "Frutas y verduras a la venta",
+   "texto": "Según informa La Tercera, Walmart reforzó el abastecimiento desde Coquimbo y otras zonas; Cencosud pidió análisis actualizados a proveedores y toma muestras al recibir productos; SMU dice que sus lechugas vienen de zonas no afectadas y que verifica origen y riego, y Tottus pide análisis de agua y visita campos. Son medidas informadas por las propias empresas.",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Supermercados refuerzan controles de inocuidad por contingencia en río Mapocho y buscan abastecimiento en otras regiones",
+     "url": "https://www.latercera.com/pulso/noticia/supermercados-refuerzan-controles-de-inocuidad-por-contingencia-en-rio-mapocho-y-buscan-abastecimiento-en-otras-regiones/"
     }
    ]
   },

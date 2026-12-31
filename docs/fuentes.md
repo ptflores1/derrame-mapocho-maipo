@@ -578,3 +578,21 @@ Pendiente de revisión:
   riego prohibido, plataforma de calidad del agua y atribución del disparo del 28.
 
 No se pudo abrir: www.eldinamo.cl y radio.uchile.cl (fuera de la red permitida de la sesión) y theclinic.cl (HTTP 403).
+
+## Actualización del 31-12-2026 (01:32 de Chile)
+Agregado, con las notas abiertas (La Tercera): cese de las filtraciones reportado por Sernageomin y pedido del ministro de
+Minería de primeros pagos en enero (cronología, complementa hechos del 30), y controles informados por las cadenas de
+supermercados (alimentos). Gráficos, línea de tiempo y portada sin cambios: no se encontraron mediciones ni avisos
+sanitarios nuevos.
+
+Pendiente de revisión:
+- Recurso de protección de la senadora Cariola y organizaciones de San Antonio (Corte de Valparaíso, 30-12): visto solo en
+  resultados de búsqueda; g5noticias.cl y puranoticia.pnt.cl no abrieron.
+- Greenpeace amplió su querella por el uso del tranque Pérez Caldera (Cooperativa, 30-12): se basa en documentos
+  filtrados y es una acusación no resuelta; no se publicó.
+- Medidas implementadas: La Tercera da 11 de 17 al martes 29; Diario Financiero daba 14 de 22. No se publicó.
+- Siguen pendientes: análisis del INTA (sin resultados encontrados), Armada en la desembocadura del Maipo, inadmisibilidad
+  en la Corte de San Miguel, "35.000 hectáreas" con riego prohibido, plataforma de calidad del agua y atribución del
+  disparo del 28.
+
+No se pudo abrir (fuera de la red permitida de la sesión): g5noticias.cl, puranoticia.pnt.cl y www.beloud.com.

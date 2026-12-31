@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:32:00-03:00",
+ "actualizado": "2026-12-31T01:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2380,7 +2380,7 @@
    "fecha": "2026-12-30",
    "hora": null,
    "titulo": "El Gobierno informa 0,485 mg/L de manganeso y descarta racionamiento por ahora",
-   "descripcion": "El ministro de Minería, Daniel Mas, dio la medición de las 7:00 en la bocatoma San Enrique y dijo que el manganeso lleva cuatro días bajo la norma. Informó un deshielo de 4.660 m³ por hora, piscinas de la mina al 52 % y las 19 bocatomas de riego abiertas.",
+   "descripcion": "El ministro de Minería, Daniel Mas, dio la medición de las 7:00 en la bocatoma San Enrique y dijo que el manganeso lleva cuatro días bajo la norma. Informó un deshielo de 4.660 m³ por hora, piscinas de la mina al 52 % y las 19 bocatomas de riego abiertas. Según La Tercera, Sernageomin reportó el cese de las filtraciones, que hasta la jornada anterior eran de cerca de 1 litro por segundo, aunque agua limpia sigue en contacto con restos ácidos en el sector de Trampa de Piedra.",
    "tipo": "agua",
    "estado": "confirmado",
    "fuentes": [
@@ -2388,6 +2388,11 @@
      "medio": "Meganoticias",
      "titulo": "Gobierno descarta racionamiento de agua por emergencia en el río Mapocho: Manganeso se mantiene bajo la norma",
      "url": "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: gobierno asegura que obras resisten el aumento de los deshielos y pide a la empresa iniciar compensaciones en enero",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
     }
    ]
   },
@@ -2396,7 +2401,7 @@
    "fecha": "2026-12-30",
    "hora": null,
    "titulo": "Anglo American anuncia un fondo de US$100 millones para los afectados",
-   "descripcion": "Es una primera fase de apoyo a agricultores, empresas y personas afectadas directamente. La empresa dice que no implica reconocer responsabilidad legal y no detalló plazos ni cómo se entregará. El ministro Mas lo llamó “el comienzo de lo mínimo”.",
+   "descripcion": "Es una primera fase de apoyo a agricultores, empresas y personas afectadas directamente. La empresa dice que no implica reconocer responsabilidad legal y no detalló plazos ni cómo se entregará. El ministro Mas lo llamó “el comienzo de lo mínimo”. También pidió que los primeros pagos se concreten en enero.",
    "tipo": "empresa",
    "estado": "confirmado",
    "fuentes": [
@@ -2409,6 +2414,11 @@
      "medio": "Cooperativa",
      "titulo": "Anglo anuncia fondo de ayuda de US$100 millones, Minería enfatiza que es una \"exigencia\"",
      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/anglo-anuncia-fondo-de-ayuda-de-us-100-millones-mineria-enfatiza-que-es/2026-12-30/122301.html"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: gobierno asegura que obras resisten el aumento de los deshielos y pide a la empresa iniciar compensaciones en enero",
+     "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
     }
    ]
   }
