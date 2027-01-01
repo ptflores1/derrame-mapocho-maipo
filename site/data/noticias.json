@@ -1,6 +1,67 @@
 {
  "noticias": [
   {
+   "id": "eb1fa74f689db77f",
+   "titulo": "De la cordillera a Santo Domingo: zoom a los puntos de monitoreo para evaluar el impacto de la contaminación del Mapocho",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/de-la-cordillera-a-santo-domingo-zoom-a-los-puntos-de-monitoreo-para-evaluar-el-impacto-de-la-contaminacion-del-mapocho/",
+   "publicado": "2027-01-01T19:18:39Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "f157c33f469151f5",
+   "titulo": "Los Bronces enfrenta el máximo de los deshielos sin nuevos derrames, según el Gobierno",
+   "medio": "Revista Digital Minera REDIMIN",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1RQN0szSjl1LTNYMVpNT0x6U1hDSHl1V043aFp1anZhM0syMTk1Sm41a21wNy1FLVpuMWlMUk9RMXAtNXl5dHNlUkF6YjFvUWRHRVdGOUk2M1N0Z0VNeE5UVGZwc0lzMDQ0eGZ4Tk9tb0VNcmJJc0ExMWEyU1hBdTdJb2ZfOW43dFozeWs1dzBuX1NHQ01wZ2o3bHNvN3BuUEVrRWxGNzhuZEEt",
+   "publicado": "2027-01-01T19:09:56Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "0f6cc81d94e22eac",
+   "titulo": "Académicos alertan por crisis ambientales fuera de Santiago y llaman a “no esperar la próxima emergencia para actuar”",
+   "medio": "Diario y Radio Universidad de Chile",
+   "url": "https://radio.uchile.cl/2027/01/01/academicos-alertan-por-crisis-ambientales-fuera-de-santiago-y-llaman-a-no-esperar-la-proxima-emergencia-para-actuar/",
+   "publicado": "2027-01-01T18:29:47Z",
+   "categorias": [
+    "cientificas"
+   ]
+  },
+  {
+   "id": "0d4b1ffe767511c2",
+   "titulo": "Los nuevos antecedentes que cuestionan la tesis inicial del caso de la manifestante herida en marcha contra Anglo American",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/los-nuevos-antecedentes-que-cuestionan-la-tesis-inicial-del-caso-de-la-manifestante-herida-en-marcha-contra-anglo-american/",
+   "publicado": "2027-01-01T18:24:49Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "6eab6fa77f39c478",
+   "titulo": "Contaminación del Mapocho: expertos alertan sobre riesgos para la salud",
+   "medio": "Portal Metropolitano",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVJOQUE1X1VnUGhBd2pVbXk3MkYzekNON3hqT3Y0dnVkNVFfN09KNTl5TjA0Z2M2WUREb0NRY0ZBWUc1TUsySm5tc1JLcFBUYjBKQUxrV2RnTTJvcXVPbHM1QnY5SnE4VkhXUFQwLUJOSWF3V09JczdqNFNvMnNIYjg2NC1ldjBjeUpwUWdXckotYWZPN3cyWUc1c1k3eEtVSHR2Zw",
+   "publicado": "2027-01-01T18:04:39Z",
+   "categorias": [
+    "cientificas",
+    "salud"
+   ]
+  },
+  {
+   "id": "04e711de864dd8d9",
+   "titulo": "“El sueño es que vamos a recuperar el Mapocho”: Ministro Mas asegura que no ‘bajarán la guardia’ ante contaminación del río",
+   "medio": "The Clinic",
+   "url": "https://www.theclinic.cl/2027/01/01/el-sueno-es-que-vamos-a-recuperar-el-mapocho-ministro-mas-asegura-que-no-bajaran-la-guardia-ante-contaminacion-del-rio/",
+   "publicado": "2027-01-01T17:42:33Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "cfa6e67c065cf978",
    "titulo": "Gobierno respalda a superintendente del Medio Ambiente tras presiones del PNL para removerlo del cargo",
    "medio": "La Tercera",
