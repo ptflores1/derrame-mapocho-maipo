@@ -708,3 +708,16 @@ Pendiente de revisión:
 
 No se pudo abrir: www.reporteminero.cl, portalinnova.cl y www.elciudadano.com (fuera de la red permitida de la sesión) y
 la nota de df.cl sobre Sonami (HTTP 404, dirección tentativa).
+
+## Actualización del 01-01-2027 (17:32 de Chile)
+Agregado, con las notas abiertas: monitoreo de largo plazo del SBAP (BioBioChile; cronología) y detalle de deshielos,
+piscinas y extracción desde el tranque Pérez Caldera en el balance del día (La Tercera; cronología). Alimentos, gráficos,
+línea de tiempo y portada sin cambios: no se encontraron indicaciones ni mediciones nuevas.
+
+Pendiente de revisión:
+- Siguen pendientes los puntos anotados antes (reporte de aviso 45 horas después, recursos de protección por el Maipo,
+  Pacto Global, Armada en la desembocadura, tranque Pérez Caldera según minuta del 24, SAG y la indagación de 2024, Corte
+  de San Miguel, "35.000 hectáreas", medidas implementadas y disparo del 28).
+
+No se pudo abrir: reportediario.cl y biobiochile.cl sin "www" (fuera de la red permitida de la sesión) y theclinic.cl
+(HTTP 403).

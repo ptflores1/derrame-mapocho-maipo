@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:32:00-03:00",
+ "actualizado": "2027-01-01T17:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2564,11 +2564,27 @@
    ]
   },
   {
+   "id": "2027-01-01-monitoreo-sbap",
+   "fecha": "2027-01-01",
+   "hora": null,
+   "titulo": "El SBAP prepara un monitoreo de largo plazo de los ecosistemas",
+   "descripcion": "Según BioBioChile, el Servicio de Biodiversidad y Áreas Protegidas recorre la cuenca desde el 21 de diciembre, desde la cordillera hasta la desembocadura del Maipo, y espera entregar un primer informe a fines de marzo. Advierte que los daños pueden aparecer meses o años después, por lo que proyecta un seguimiento de varios años.",
+   "tipo": "ambiente",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "BioBioChile",
+     "titulo": "SBAP prepara monitoreo a largo plazo para evaluar impacto del derrame en el río Mapocho",
+     "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/sbap-prepara-monitoreo-a-largo-plazo-para-evaluar-impacto-del-derrame-en-el-rio-mapocho.shtml"
+    }
+   ]
+  },
+  {
    "id": "2027-01-01-balance",
    "fecha": "2027-01-01",
    "hora": null,
    "titulo": "El Gobierno reporta 0,416 mg/L en San Enrique y 18 de 30 medidas terminadas",
-   "descripcion": "El ministro Daniel Mas informó que no hay nuevas descargas al estero San Francisco y que el caudal del estero subió por los deshielos. Según Diario Financiero, el manganeso lleva seis días bajo el umbral de 0,6 mg/L para captar agua potable, el número de exigencias a la empresa ha ido aumentando y la Seremi de Salud mantiene cuatro sumarios abiertos.",
+   "descripcion": "El ministro Daniel Mas informó que no hay nuevas descargas al estero San Francisco y que el caudal del estero subió por los deshielos. Según Diario Financiero, el manganeso lleva seis días bajo el umbral de 0,6 mg/L para captar agua potable, el número de exigencias a la empresa ha ido aumentando y la Seremi de Salud mantiene cuatro sumarios abiertos. Según La Tercera, el ministro dijo que se vive el máximo de los deshielos, antes de lo previsto, y que la situación está controlada: las piscinas de la mina están cerca del 52 % y desde el tranque Pérez Caldera se extraen unos 30 litros por segundo de solución ácida, cuando la meta es llegar a 100.",
    "tipo": "agua",
    "estado": "confirmado",
    "fuentes": [
@@ -2581,6 +2597,11 @@
      "medio": "Diario Financiero",
      "titulo": "Los Bronces: Gobierno reporta 18 medidas de mitigación terminadas y descarta nuevas filtraciones en la faena",
      "url": "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "Los Bronces: gobierno ve cada vez menos probable un racionamiento de agua y asegura que deshielos están bajo control",
+     "url": "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
     }
    ]
   }
