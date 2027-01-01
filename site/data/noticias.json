@@ -1,6 +1,16 @@
 {
  "noticias": [
   {
+   "id": "fd8f9ae20195bb16",
+   "titulo": "Contaminación del Mapocho: reportes de fauna muerta",
+   "medio": "veredictum.cl",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RmU5S2xKM0lsU2FHY2piWS1zVnJfRFdGdWh4bVNKQzZaSzhkUnV1bVJUUUhQVndQYXVOdEluTGp6LUU4U2dNX0MxaF9meWtzOXNkVXdtNVoyMTAwTWJDOHo4SXVBTUozS0lqa2R4TU5iM09mOXluXy0tM3ZEQQ",
+   "publicado": "2027-01-01T07:57:09Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "0bd356611dd92027",
    "titulo": "La contaminación del río Mapocho preocupa a Chile",
    "medio": "Listín Diario",
@@ -1241,6 +1251,17 @@
    "publicado": "2026-12-30T20:10:33Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "016c2a2407162c83",
+   "titulo": "CHILE: ministra de Kast les dijo a los agricultores que se busquen otro trabajo tras la contaminación del río Mapocho y una protesta terminó con una mujer gravemente herida",
+   "medio": "La Política Ambiental",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3ItX241VG1PRG42UUxmR3JiTFRQMVZNQnJYY0tDMjY2VmZHUm43ZGVJUHZvYkNsM0YwR0hDVkwtQmJLbllNcmpqS2R3blZmUFhxMFQxNm9ZYVFmcDM5S2RGMnNZYzRpamhxUjhqVmljYUtzdFRIclZJeG8tU0w4Zkt4dWtZV05iVG9tLU1HZnAydzlLX3lmNDM1MzljY1M2cUlFQXRrUFZrXzBEMEVVeUQ1X2lkZzVpWmNTT1k2UVBHUWdxU0prVQ",
+   "publicado": "2026-12-30T20:01:00Z",
+   "sitio": "lapoliticambiental.com.ar",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -4397,6 +4418,16 @@
    "medio": "Bénin Web TV",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQlkxYUIxM2M0R0x3ZXZ4dW5zNXQ3T0ZsTW1CWU5rVjBDaVFLaXRSNVlFSXZTeHBCYTN3STJxVmE1SG44V1VlamdCaDBMR20ySUhHX1FpQng4ZWRpN0dFM2dwMmhhcW00RlZTLUpqb2dQNVNrdWtKNFBuX3FmYWtjbF9ENnlFM2tXdUFr",
    "publicado": "2026-12-29T07:24:49Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "7f5faf7798497a8c",
+   "titulo": "Mujer resulta herida en medio de marcha ambientalista contra contaminación del Mapocho",
+   "medio": "Teletrece",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUFJWcFpMaTY4czBaNzVQZ1N0NHRjQUduMGJqYUFnWGwyV1kxcGFSd3hnUkdvWjE0SkpZcV8zdDVBMTM0aVZ1dkJnRDA5MjRlZEsyMHFObU53dE5EMjFidWo2V2tQUC1rUy02S3NfOUE3QTdkZDkxd21jRXQ4b2VUaUc5ZDBRTjhDakRfMTdnOW9iNEpxMFdlMkNUOUpWZFQ1SVFMcFRsbFNWNFQyUGxqeDBrU0hicFVZ",
+   "publicado": "2026-12-29T06:29:12Z",
    "categorias": [
     "otras"
    ]
