@@ -1,5 +1,19 @@
 # Notas de verificación
 
+## Actualización del 01-01-2027 (13:32 de Chile)
+Agregado, con las notas abiertas (Chilevisión y Diario Financiero): balance del 1-01 (manganeso 0,416 mg/L en San Enrique,
+18 de 30 medidas, sin nuevas descargas, cuatro sumarios sanitarios según Diario Financiero); cronología y gráficos.
+Alimentos, línea de tiempo y portada: sin cambios.
+
+Pendiente de revisión:
+- Recursos de protección por el Maipo ante la Corte de Valparaíso (senadora Cariola con APR y organizaciones de San Antonio;
+  Municipalidad de San Antonio, rol 9632-2026 según un solo sitio local): las notas no abrieron y no hay admisibilidad conocida.
+- Superintendente Ibarra y su gestión previa para Collahuasi (T13, BioBioChile): el PNL pide removerlo y la SMA descarta
+  conflicto de interés. Cuestionamiento contra una persona; no se publicó.
+- Medida de Diario Financiero sobre deshielos (4.739 m³/h) y bombeo desde Pérez Caldera (meta de 100 L/s): una sola fuente.
+
+No se pudo abrir (fuera de la red permitida): www.pauta.cl, sanantoniofotos.cl, canal9.cl, www.elmostrador.cl y www.soychile.cl.
+
 ## Actualización del 28-12-2026 (21:32 de Chile)
 Agregado, con las notas abiertas: la empresa reconoce que siguen filtraciones remanentes al estero San Francisco
 (BioBioChile, Diario Financiero y La Tercera; cronología y línea de tiempo, con período intermitente 23 a 28-12);

@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T01:32:00-03:00",
+ "actualizado": "2027-01-01T13:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2453,20 +2453,20 @@
    ]
   },
   {
-    "id": "2026-12-31-sonami-suspende-anglo",
-    "fecha": "2026-12-31",
-    "hora": null,
-    "titulo": "Sonami suspende temporalmente a Anglo American Sur",
-    "descripcion": "Según La Tercera, el directorio de la Sociedad Nacional de Minería acordó suspender por ahora la participación de la empresa en las actividades del gremio y convocar a su comisión de ética. La decisión se tomó el 28 y se concretó el 31.",
-    "tipo": "empresa",
-    "estado": "confirmado",
-    "fuentes": [
-      {
-        "medio": "La Tercera",
-        "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
-        "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/"
-      }
-    ]
+   "id": "2026-12-31-sonami-suspende-anglo",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "titulo": "Sonami suspende temporalmente a Anglo American Sur",
+   "descripcion": "Según La Tercera, el directorio de la Sociedad Nacional de Minería acordó suspender por ahora la participación de la empresa en las actividades del gremio y convocar a su comisión de ética. La decisión se tomó el 28 y se concretó el 31.",
+   "tipo": "empresa",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
+     "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/"
+    }
+   ]
   },
   {
    "id": "2026-12-31-convenio-fiscalia-uchile",
@@ -2560,6 +2560,27 @@
      "medio": "BioBioChile",
      "titulo": "INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví",
      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-balance",
+   "fecha": "2027-01-01",
+   "hora": null,
+   "titulo": "El Gobierno reporta 0,416 mg/L en San Enrique y 18 de 30 medidas terminadas",
+   "descripcion": "El ministro Daniel Mas informó que no hay nuevas descargas al estero San Francisco y que el caudal del estero subió por los deshielos. Según Diario Financiero, el manganeso lleva seis días bajo el umbral de 0,6 mg/L para captar agua potable, el número de exigencias a la empresa ha ido aumentando y la Seremi de Salud mantiene cuatro sumarios abiertos.",
+   "tipo": "agua",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "Chilevisión",
+     "titulo": "Monitoreo del tranque Pérez Caldera: Ministro Mas reporta aumento del caudal del estero San Francisco por deshielos",
+     "url": "https://www.chilevision.cl/noticias/nacional/monitoreo-del-tranque-perez-caldera-ministro-mas-reporta-aumento-del-caudal-del-estero-san-francisco-por-deshielos"
+    },
+    {
+     "medio": "Diario Financiero",
+     "titulo": "Los Bronces: Gobierno reporta 18 medidas de mitigación terminadas y descarta nuevas filtraciones en la faena",
+     "url": "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "metales": {
   "norma": "NCh 1333/1987, requisitos para aguas de riego",
   "ph_minimo": 5.5,
@@ -330,6 +330,18 @@
    "quien": "Gobierno",
    "texto": "Es unas 2 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,485.",
    "url": "https://www.chilevision.cl/noticias/nacional/catastrofe-del-mapocho-gobierno-anuncio-para-enero-las-primeras-compensaciones-de-anglo-american/",
+   "medio": "Chilevisión"
+  },
+  {
+   "titulo": "Manganeso en San Enrique",
+   "valor": 0.416,
+   "unidad": "mg/L",
+   "fecha": "2027-01-01",
+   "fecha_es": "informada",
+   "punto": "Río Mapocho, captación de San Enrique",
+   "quien": "Gobierno (ministro de Minería)",
+   "texto": "Es unas 2,1 veces el límite de riego de 0,2 mg/L (cálculo de este sitio). El día anterior el Gobierno había informado 0,400.",
+   "url": "https://www.chilevision.cl/noticias/nacional/monitoreo-del-tranque-perez-caldera-ministro-mas-reporta-aumento-del-caudal-del-estero-san-francisco-por-deshielos",
    "medio": "Chilevisión"
   }
  ],
