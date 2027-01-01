@@ -1,6 +1,26 @@
 {
  "noticias": [
   {
+   "id": "0bd356611dd92027",
+   "titulo": "La contaminación del río Mapocho preocupa a Chile",
+   "medio": "Listín Diario",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFFUZnY0SXI2R2hXeVJJcmVvQ3FvNS1tbEw0emhIYmVmcDljQ1VRSEJOdHNiVXh0SEdXM1ptTGlCdklxTDJKZnhrUjZjemx3c04ya043clI2NEtSX2xKUzNjRmRLMEdTbUR2Z0Y1dlhzcGZrdHI5S1l4bHR5RW9Fbnd0a2o3VmlwQVZvNUVUUlF1eENnLXM4WEs5cENWN2JCMlHSAacBQVVfeXFMUGZQSTFCbkpFVHZFdlpJWWVPMFBjbzZqX3VnVGtaQjhNcDNtQUtBWVNkV0w0TzVYUEYzWWlJT1VJNXdEczNmMlFUZTFXV1JJaW9uUDZ3VGxHMWRhQms2YWlJUjRPdFl0NXhJa3V3T1hPQzdNelRIWk9NWU9kYUJ4ajBVRUx6U0EwXy05d3pGZkFoSTZWdUJmaElCX1ZrQ1V5cGo1d3F4dW8",
+   "publicado": "2027-01-01T04:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "69451b6564fef11e",
+   "titulo": "Los Bronces: cuando el agua debe ordenar el territorio",
+   "medio": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWldNWGdXcDQ5ZWpKVjA4N2hTVjZCbDNTYUJqOTdDYUxGUnBCb1NEM2YwWTZUeHl3WENmZXRmN1lma0lMYnV4NHByZ2RSQnZFNUtvYWk5LXh6b1A0TUVCamRjb3RHMFNRT2NXMlFZR0xMaGt6a0JSTWxYY3pqcnU3Nk9ZcjF6ZS1EaDREX0xYd0RDNF9WYTlkbm91cGdvZHBuc1paSUR3cTN1ZTc2S1l0cUQ0cEJmakZEd2c",
+   "publicado": "2027-01-01T03:56:15Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "ede7bd441d9fa7fb",
    "titulo": "“ACÁ HAY DOS CULPABLES”: SENADOR KUSANOVIC APUNTA A ANGLO AMERICAN Y A LAS INSTITUCIONES DEL ESTADO POR DERRAME EN RÍO MAPOCHO",
    "medio": "Radio Polar",
@@ -16,6 +36,16 @@
    "medio": "veredictum.cl",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDlPVkpIODlUa1AxVkJnbWJqX3dSdkNHOU1lQzRKT3Z0MVR6d3pfVWwzYkgxLTZ1SDV6ZGFNdDdlVnFNM1FyNVJpSlNpOERDUldiRklkeC1GOVVVOFIyX01uLS14Qmk4YThHNmhOZ2ZFeDJ2V1NMTlp4aTdjTnZyeEx6cWZ6NEYy",
    "publicado": "2026-12-31T23:11:07Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "50bb6da145067173",
+   "titulo": "Sonami suspende participación de Anglo American Sur en el gremio en medio de crisis ambiental por Los Bronces",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVlWLWdQVlY2VzRwMVdUcUJ0TXhyamJVMUg4UWV3WXQ1ZmFsX09oM2NnbjE2LURROTcwMG1Bem1tS201NlJIQzBwY3VSRTNaelNlTE5mM2xxZ1FYWklGZHpQWTB1MThXNzNLUXU2RVpuSmVrbTZlcTlsVFRDaEhHYkJrQmQ1UElCMGFwRmt6ck1DZ09mYTRBcUR2S1dhRXBLUWd2V1B3dzVtUWhsSXc",
+   "publicado": "2026-12-31T23:00:00Z",
    "categorias": [
     "otras"
    ]
@@ -1465,6 +1495,16 @@
    "publicado": "2026-12-30T18:15:05Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "c0c67b5d838ff4fc",
+   "titulo": "Anglo American y un fondo de ayuda de US$100 millones por derrame en Chile",
+   "medio": "ANSA Latina",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWWMwRkNJdHQ5MGM3NW9YamxKVnVxWEtMR0xfcDM5SDlPUml0YWtJTlFvTFhQWWN6ajVFNzJyVldwOTZONExvNzNHS2Nlc3A3Vm01QXN2a0pheGoxb2lZRlNVTmxKNDJxc25wTGdIc1FEamh2a0dwSkhSTFRPOXNrZTFramlaS2JIT0xMano5aEl5M2ZYNHZoemhRalNRYk1zclVwdTdSWHJuOVd1ckQtdDQ1bV90WnZwdDlZdVMyZmx0ZG9ZbS1tYXhHOER3clE3UnFTSU5vODRVRjNGYkxDUjhCdE9GcnU2YjhuWl90Y2lIY20yOXJ6U1NlMmJoMXF2QnNRSm52a1lHaFN0UGE3dm9LWHRsQV9VTWfSAZoCQVVfeXFMTXlETF9DZHdUWEFwVC1oSXMtQVQwd3JTeWJFeFZuQTd3dmJiM0JMd1BCQmVVb252azd0ZGtCVUNSUjI3MlAwLWxZaGZ5OXRveFFCdTIyQ1JHdDQ1dnAwb3ZpSjZoN1hjT2ktNGRvajBuN1ppTm4tWkU5V2VuSzZEeGlJdjdfd3JQbmVPa19ZaU0xSXRyU2QycmkwM1drQzZhXzV4VVhhV1RlSUYtODB5TkNpczJnZUtpOU5xSFo3VldOaW1UalpIOGZlUGlyUWlOT3R5cWwwZ0JlNjJrblZOajVDY1FNQmlaOVp4Uk5Lc2JQYzVvbWR1aUF5aTV1WVYydldLaXNpOGhVNjBXT1N5dVVGU2h1dE12V1ln",
+   "publicado": "2026-12-30T18:09:00Z",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -7656,6 +7696,16 @@
    "publicado": "2026-12-27T00:45:11Z",
    "categorias": [
     "alimentacion"
+   ]
+  },
+  {
+   "id": "5474f6b0041a88ed",
+   "titulo": "Fiscalía y PDI realizan nuevas diligencias en Los Bronces en medio de querellas y denuncias",
+   "medio": "Emol",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVNEWlBBVFdCVjlqWHUxR1huRkRHUXV1dWhCd2pjVkVxME9HQWV3TVZTMnJmaDk1OFdFNDA0a3dGM1JYdnA0R0NvbnUzTjVPNzNCZVd0WmZONEhodG9jWlZidFRJcGM1YU5PZWRObTJlclg4WGtDUl9NSmVtUUxJb3VuS05nM0lDWWpGWWUzeDJuZGFVaU1CbEFYNjlWZlJXN0VGQjFRZnM",
+   "publicado": "2026-12-27T00:38:00Z",
+   "categorias": [
+    "legales"
    ]
   },
   {
@@ -16002,6 +16052,16 @@
    "titulo": "Del Mapocho al mar: la preocupación por el posible alcance de la contaminación minera",
    "medio": "El Martutino",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJqeXhfVXB5RUZ1MXkzNHlURGx5RWRNazFRQzE5SHE1blo3S19HWWhvNFpOd0lCQ0JSMUtCR3JwdlRmWUY4MHRpRnZxbGlpTzZ2N3pnVzBDWFlvWVg4a0ZUdWlRSEhUYjNpV2JfOVUxNV9Ta2FhLTlqS3dXZVgxREJJd1ZoQ0RSblYxZXotM0JNNF9XaUpRd0hXWkZfWEgtUWRDaFZGZGNFS2Jmbk55TERFOE1xc3JpM1FkMEQ5YVV3YU9qazZfTGZpZmJOUQ",
+   "publicado": "2026-12-17T08:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "54debaff112bfec3",
+   "titulo": "Delegado Millones asegura que el río Maipo está bajo monitoreo tras contaminación del Mapocho por derrame de Los Bronces",
+   "medio": "Puranoticia",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXZJNnpJeG9xcE9DaC1XWmJOd1k3QVZSekx6MjZObDIybHRvdmJobnFNVGZZNVBIMG13Z2Z3VlpHMEVhQ0dZVXk5dTdzVk5QQy1tUWpsd2R4dmJTTF9xRkF2ZlRVM2Y1N2JaNTZfU1dadjY4M0ZrbWRMUEF2ejNjYkQ1ZWpQQmM2Wmx2QnA5ZHpLd1V4Q3h4WVdWMXJWSGlXa1hmUXpXakNaNGFYVEwxUGVB",
    "publicado": "2026-12-17T08:00:00Z",
    "categorias": [
     "otras"
