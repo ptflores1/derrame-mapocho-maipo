@@ -1,6 +1,46 @@
 {
  "noticias": [
   {
+   "id": "cfa6e67c065cf978",
+   "titulo": "Gobierno respalda a superintendente del Medio Ambiente tras presiones del PNL para removerlo del cargo",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/ministro-mas-respalda-a-superintendente-del-medio-ambiente-tras-solicitud-de-kaiser-de-removerlo-del-cargo/",
+   "publicado": "2027-01-01T17:08:08Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "a5bdeef38fb6693d",
+   "titulo": "Los Bronces: Gobierno informa que no hay nuevos derrames y que Anglo American completó 18 de las 30 medidas de mitigación",
+   "medio": "CNN Chile",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbGhqamlNVVhLblZUYUkxak5MNG80N0dsbS1BRVlTWllwOXB5ODRySVN2cGxBUjUtejFCR3Y5Ymo4azhnMmh5N3dFVHJkVzFrUHhGaTdvOU1aRGI1V0tGTHpxU3hpWUl6SkV6X1Z1ZlU2cnpfaG1PTW9rZ2dPMHlhUER1OFhaQ3ZwcFJ6SjJyM0NNNmhfTXVzX3hLRnFDUERrZVh3Vks2eDk0LS1BdzE4SGxlLWxmczRmajhIYkFqTTZWU1lTVGZHbFlBRGFfRUJ3aGRfWm5IaThSWWQ5c3ltYjRYVXp4QQ",
+   "publicado": "2027-01-01T17:06:20Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "d2dfe2e2447b2c1a",
+   "titulo": "Sonami suspende a Anglo American Sur por crisis del Mapocho",
+   "medio": "DUPLOS.CL",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTG1yckk2YXRaZXhTaVdoUndzVHlWcFF1Wjh2dTFUT1VEeWNjdUlLN2dqa1JGd1VVWm9aZC1iMWdHellnY1otWl9PY1lWUUxOdTA5VlVzcENVMlZ4NVN3RHpHTmZDcGtzSnBMeDF5czVwWXN3ejQxT3ZscEk2WFNnRHpPenJPRmZIeThkdXRMamJjTHFjYl9hWnY2Mkx1MmVNcTdzVm5zam14OC1vLUt3bHZXVGcyUnpwR1pR",
+   "publicado": "2027-01-01T17:05:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "851839b8d1a535a8",
+   "titulo": "Los Bronces: gobierno ve cada vez menos probable un racionamiento de agua y asegura que deshielos están bajo control",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/",
+   "publicado": "2027-01-01T16:27:12Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "b2178c40889c416c",
    "titulo": "Crisis en Los Bronces: Sonami suspendió la participación de Anglo American y convocó a su Comisión de Ética",
    "medio": "Cooperativa",
