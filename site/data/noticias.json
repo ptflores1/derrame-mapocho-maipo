@@ -1,6 +1,86 @@
 {
  "noticias": [
   {
+   "id": "b2178c40889c416c",
+   "titulo": "Crisis en Los Bronces: Sonami suspendió la participación de Anglo American y convocó a su Comisión de Ética",
+   "medio": "Cooperativa",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMjZlVlphRTM1WDg3aTM4UDZhTzJnMzB1bkd5N1dHVUR3NFJhZC1iNlNEcEhfa1RpMGhuUnZMLUE4RFZIUzk2OGxNUEZKeDBpZmVEeHpYZ2RCMXlRUHdZZHVkOEhHZ1pnWEJvTnFYazhodXNWc2ppeTJVOXdJU3RWY1hISEoyZ0F6Y3Jwakp5bWRxdDY0QkQ1S2M3Szl1WkdGd3dWUTJ5ajM2TmZJMU84OC1nWXJxd2YtUklicFFHLWdEcGRpYzJybEI0dzRSVmJzRHRabW5yYzlWaUducFVoQ0FKNFNsRjJHNTNZdNIBjAFBVV95cUxQdDNuSEhtdVRxQzNkR3k5alVRNmRKQlVPZE5qQUN3Tm5SYTlCVEVCdEs5TEZpd0dKd0l5VmduckdjTkN1aDhpRm54STlyTVllb3Y0QV9DTmlVb1VNT0NWRFllLXNiYnExci1mZlMwdWZLRGpITi1RZVJheUY1TkJXckNhODZ3Y2YzTGhiYg",
+   "publicado": "2027-01-01T15:51:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "8fb4f78378ad7c86",
+   "titulo": "Los Bronces: Gobierno reporta 18 medidas de mitigación terminadas y descarta nuevas filtraciones en la faena",
+   "medio": "Diario Financiero",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMnVyVm1iNFkwUjVKQ3owcklNTGNZVmkxN3Ftb3VQMmwxd2NhT244cEpUelZJdUJDNW0yQ1NDS1d6aXFERS1fVVpBZWZIaGhFd3B2VHlqMExNd2ZoLUtrR0JnSWVBbHUwcTdpUUQyeFdvN0pCU2pidHBvWkw2ckduVnJkMEZTZnY2MnNOcXdLcmk2b05FaHlEWWtNVjJ3Nm5Jb2NZ",
+   "publicado": "2027-01-01T15:50:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "438db2fbc5476407",
+   "titulo": "Los Bronces: Mas reporta 18 de 30 medidas terminadas y descarta nuevos derrames y filtraciones en la faena",
+   "medio": "Radio Pauta 100.5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckI1YTJjWkJsTU8ySTdrWl81S09sV05HOGRPNmNhZnVhSEhlYzY0SWtvaWszTXF6ZDE2cTd2MTlsOUNjLUhGVnYyMGdtUmVGQ2lsTFZFOWZfdXZ1cXFjRXVyWmcyM0NJTjRvRGhUUjJtT1VsdkFBZ0hmdktxUE1UQVBTZmFnVjRnYkpxa29Za1hEZkxyeXM3MlE1NUZmaEpzNTNZODFMUmFyNE44LXkwZWM2bWgyOVRFdEFGV0dEeWVEeUlIT1lpaG13Tmp6NmlCallxSksxV0R4X3dLcVhYRTNXdVVodTUz",
+   "publicado": "2027-01-01T15:30:58Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "e10c9991bd91ac04",
+   "titulo": "MAÑALICH CUESTIONA AL GOBIERNO POR NO DECRETAR ESTADO DE CATÁSTROFE ANTE DERRAMES DE LOS BRONCES",
+   "medio": "Radio Polar",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGhpbUVLRkZwVnNNUXlPV2lJMUUxMXk0anE4V1pURGJIQlNhOTJUbHlUdnhEeS1rZjgtVzk1NUFVdXVvNnlVbG0wdVlfM3o0NU9vMko4eVZzVzJnVGhMUXJNZkpqQVlBQlZITFdkejE5SHY2c0tBLXV2ZUIxSHJJcWJldFBMUWJpTGNuMUJ5SzVhZlZjdWc",
+   "publicado": "2027-01-01T15:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "67eefdb904525905",
+   "titulo": "SBAP prepara monitoreo a largo plazo para evaluar impacto del derrame en el río Mapocho",
+   "medio": "BioBioChile",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNldHX0dKbXZzU21VTFAwRWVlaGF1UF9vQmdmOHZxbUV2SVJYNUYzMXZRWUdBWGtvaERKNFRObnBJN3poN0FNMWUxWVQ2OURPVHQyeHBfNHQxT1hCaFhhTTF5TDJybmNJdXJ1SUZlcnN5cmtlVnVzSHllbEJ0T0RMR0ZoZFN1TWxYUnFFakZzd2NiUHJmQWIyYmtoOVBxMENfZWY4WnVCS1c2TVdfMXFUUndsaTFkb2tGdWt6VF9LSnZEa002X3A1WFprQzFqRnZ0M2R0QXh0eHpkTGI4MDlQQVQ4eFJmODhpRXZ0Smo0OXRfMGIwQm9NOEd6aWdMcEk",
+   "publicado": "2027-01-01T14:07:53Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2c5ee544f7301da7",
+   "titulo": "“La situación se está manejando bien”: exministro Paris descarta que sea necesario decretar Estado de Catástrofe por contaminación del Mapocho",
+   "medio": "El Dínamo",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNkxUWE9meHhDQVhCRS1nTG5MbndEV2F1WkljbFpxamlCZUxRWFp1by1IUTctWEl5b3kwR3JDXzZXYkZiSFBHLUhSeWZRYWlYMDJEV1FxaGlqUVo5b1RkVWl2b0YtQm9Lb00xS3Zya3haZEZkN0Y2dk1NVURIejcydkRNUEl4bi1SRVhDMjExd3Nla1ljejY2RE9NcHZDdjN6Ri1HLUoxSUp4T3JRZlcwQktGQXBnbFNndWJmTWU2TVozNVc1ajBfbUNuYW9XcUo3WXhKX3BlQ2xKTHNWUTZvT1hsbG9MR0xFSFhmZk91TlRLQWtJbGFrNmxaNXRZcHFfY1FjcWxUSGtyT29IaUlpWEZR",
+   "publicado": "2027-01-01T13:54:27Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "854ec34d1256f109",
+   "titulo": "Crisis en el río Mapocho: la importancia de los bioensayos para evaluar la contaminación",
+   "medio": "Universidad Católica de la Santísima Concepción",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejFzSjFGQm9xSE94Qk5INHBNa1hqQW52Y0g5LXRYeFVVMWtpMU1fdE8tZ1A0UnJLcG15TmpBMXVVcGNyNHd1eGF3clV2RnVMaXJpc0pKdVpDaXA5V09FejJUQVZmeGdLU0VPUzBkMm9rY0xkb3N2NV9ZbjI0emVhQmdHZ2JqQ1NGN3JUNWtMVDZCUjZrVFg2TVBmUUdkQUpvbkluaA",
+   "publicado": "2027-01-01T12:00:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "cb44ed704559425f",
+   "titulo": "Anglo American (LSE:AAL) Suspends Los Bronces Copper Mine Operations In Chile",
+   "medio": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTC1JM1pUdElIMWI0YUhYMmlQWUlkWFhkUzF3TkpIV3BwbGdXbVU1MjNKeDA0UTBEYmQ5Q284Uzl5RG1aR2ZMU1JXSElDdldGU291Nl9VTVZUcXJ0MGhzRl96N18zaklCWHQwT1dSVGVuMnN0d0FDS2dMRTRkTmdtSU9PTi1ZUjBsQkZiN1JtX3p2OWJVWkwtMEtWakg5WFpqTHM4",
+   "publicado": "2027-01-01T11:06:18Z",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
    "id": "fd8f9ae20195bb16",
    "titulo": "Contaminación del Mapocho: reportes de fauna muerta",
    "medio": "veredictum.cl",
@@ -745,6 +825,17 @@
    "publicado": "2026-12-31T04:09:13Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "c54db799bda8118b",
+   "titulo": "Minera Anglo American dará US$100 millones de ayuda por derrame tóxico en Chile",
+   "medio": "El Sureño",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1dRTi1mMzI1ZDJIUnJGTHJoOVdTYlU3OER5cG90TGtISWdES25TbEhCQWhidGJkcWNjSVVaYmt3UW1mM0NDdHBIb29GdjMwbVZ6dkZEcDZSSzVHcGw3OVhBOFZaaERmTlh4LW9zZE5jNlZySzRYQmptSERmVmc2MTcxWm05RFJXd3FYdjJDWVEybVBJeWpUUGlXYVR5Mi1sczZXUDJpM1NwUQ",
+   "publicado": "2026-12-31T04:00:03Z",
+   "sitio": "www.surenio.com.ar",
+   "categorias": [
+    "internacionales"
    ]
   },
   {
@@ -2696,6 +2787,17 @@
    "publicado": "2026-12-29T22:31:32Z",
    "categorias": [
     "otras"
+   ]
+  },
+  {
+   "id": "642c70733c0d1fc3",
+   "titulo": "Contaminación del Mapocho: experta en Salud Pública detalla los riesgos del manganeso",
+   "medio": "ACCDiS",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb2lteGtIcFFBeDRGSVUtY0UyLUFHSmdiX0lwaERCeWt4QnQ4MTlfMm4tMUgwckE2LTRCdm9kdjdzZlFVQXdqUW92RTAtLUZSd3IyMDVJX2lncXF6a3hTMTJYNk5uODktaXZPN3U2bTEwa1ZiX2d3d2ZvcldoVDdVMnBYV0VUQ0s5VlZzdHlvSC1KZk9wZktFYkszbk1RWEhSVEdXbTZn",
+   "publicado": "2026-12-29T22:28:23Z",
+   "categorias": [
+    "cientificas",
+    "salud"
    ]
   },
   {
@@ -14428,6 +14530,18 @@
    "medio": "Clarin.com",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNejZ0SERyS1ZRUWNYQUx1bEJMVWJhY0pneEhpUEozUEw0YmxGM25Ha3JBaTBaTFRSRV9TTENydi1wd0JWX1JHLUxETGZrSm1tZHJ4MXQxaHp4c3lXR0IzcTJ1Z3BTWEVKUmVHS1NJS3I0NThfUDR1d3puZEJPN29Bd0RsU3N4aVJpOFAzNVRWU2xVOG9ESkRpQnlqLVF2T090ZFpEUlc2VGd3emhzYmRIYlZZdE1VMUYtM0ZVRXFoRjNyOTZFNGNJaFlxUGF4cXlDMlRB",
    "publicado": "2026-12-22T22:49:43Z",
+   "categorias": [
+    "legales",
+    "internacionales"
+   ]
+  },
+  {
+   "id": "9961ef15a53e5606",
+   "titulo": "Contaminación del río Mapocho en Chile: Avanza ofensiva judicial y habló CEO global de Anglo American",
+   "medio": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83MW4tRmM2ZjBSNzBQdjVVRVZZMWcwUlR1Y2c2TUJodXZlTThHRS1wTHZ0ZzlQWjRSaGRuaWxxRzRGMGZsZnlPVkFNQXNyLTNQaVlxWFltdFZ4TklMemc",
+   "publicado": "2026-12-22T22:38:57Z",
+   "sitio": "www.examedia.com.ar",
    "categorias": [
     "legales",
     "internacionales"
