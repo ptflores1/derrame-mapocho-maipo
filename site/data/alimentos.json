@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T17:32:00-03:00",
+ "revisado": "2026-12-31T21:32:00-03:00",
  "general": [
   {
    "quien": "Ministro de Agricultura, Jaime Campos",
@@ -188,8 +188,21 @@
    "id": "lechugas-surco",
    "grupo": "reparos",
    "nombre": "Lechugas regadas por surcos con agua del Mapocho",
-   "resumen": "El 26 de diciembre Salud levantó la restricción de venta, salvo en el predio donde halló una muestra contaminada. El 31, el INTA recomendó una conducta preventiva, sobre todo en embarazadas y menores de cinco años.",
+   "resumen": "El 26 de diciembre Salud levantó la restricción de venta, salvo en el predio donde halló una muestra contaminada, y el 31 respondió que las lechugas se pueden consumir, lavadas con agua potable. Ese día el INTA recomendó prevención, sobre todo en embarazadas y menores de cinco años.",
    "dichos": [
+    {
+     "quien": "Ministerio de Salud",
+     "fecha": "2026-12-31",
+     "zona": "Lechugas, respuesta general",
+     "texto": "Respondió en redes sociales que sí se pueden consumir, tras informar que las 11 muestras analizadas cumplen la norma. Recomendó lavar siempre los alimentos con agua potable y anunció que seguirá analizando hortalizas y agua de riego con el INTA.",
+     "fuentes": [
+      {
+       "medio": "Meganoticias",
+       "titulo": "¿Se puede comer lechuga tras la contaminación del río Mapocho? Minsal aclara si es seguro consumirla",
+       "url": "https://www.meganoticias.cl/nacional/539929-minsal-lechugas-contaminacion-rio-mapocho-resultados-analisis-31-12-2026.html"
+      }
+     ]
+    },
     {
      "quien": "INTA (U. de Chile), directora (s) María Luisa Garmendia",
      "fecha": "2026-12-31",

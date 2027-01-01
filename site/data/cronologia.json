@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:32:00-03:00",
+ "actualizado": "2026-12-31T21:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2449,6 +2449,22 @@
      "medio": "La Tercera",
      "titulo": "Los Bronces: gobierno asegura que obras resisten el aumento de los deshielos y pide a la empresa iniciar compensaciones en enero",
      "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-convenio-fiscalia-uchile",
+   "fecha": "2026-12-31",
+   "hora": null,
+   "titulo": "La Fiscalía suma apoyo científico de la Universidad de Chile",
+   "descripcion": "Según La Tercera, la Fiscalía Nacional y la universidad suscribieron un convenio, informado el 31, que permite asesoría de académicos, informes periciales y uso de laboratorios para investigar delitos complejos. Se enmarca en la causa por los vertimientos de Los Bronces.",
+   "tipo": "justicia",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Descargas de Los Bronces al Mapocho: Fiscalía suscribe convenio con U. de Chile para apoyo científico en investigaciones",
+     "url": "https://www.latercera.com/nacional/noticia/descargas-de-los-bronces-al-mapocho-fiscalia-suscribe-convenio-con-u-de-chile-para-apoyo-cientifico-en-investigaciones/"
     }
    ]
   },

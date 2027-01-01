@@ -661,3 +661,21 @@ Pendiente de revisión:
 
 No se pudo abrir: www.pactoglobal.cl, www.pauta.cl y duplos.cl (fuera de la red permitida de la sesión) y
 gob.cl/reportemapocho (HTTP 403).
+
+## Actualización del 31-12-2026 (21:32 de Chile)
+Agregado, con las notas abiertas: convenio entre la Fiscalía y la Universidad de Chile (La Tercera; cronología; la nota no
+dice el día de la firma, solo que fue posterior a una reunión del 28) y respuesta del Minsal sobre el consumo de lechugas
+(Meganoticias; alimentos). Gráficos, línea de tiempo y portada sin cambios: no se encontraron mediciones nuevas.
+
+Pendiente de revisión:
+- Reporte de la empresa a la SMA que mostraría un aviso casi 45 horas después del inicio de la descarga del 27-11 (T13,
+  abierta; Ex-Ante, sin abrir). Se refiere a la conducta de la empresa, no hay resolución al respecto en la nota. No se
+  publicó.
+- Recurso de protección del municipio de San Antonio (Corte de Valparaíso, rol 9632-2026 según resultados de búsqueda) y
+  el de la senadora Cariola: las notas siguen sin abrir. No se publicaron.
+- Siguen pendientes: Armada en la desembocadura del Maipo, riesgo del tranque Pérez Caldera según minuta del 24, SAG y la
+  indagación de 2024, inadmisibilidad en la Corte de San Miguel, "35.000 hectáreas" con riego prohibido, medidas
+  implementadas y atribución del disparo del 28.
+
+No se pudo abrir: sanantoniofotos.cl, www.eldinamo.cl, portaluchile.uchile.cl y www.radioagricultura.cl (fuera de la red
+permitida de la sesión) y theclinic.cl (HTTP 403).
