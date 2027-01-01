@@ -1,6 +1,26 @@
 {
  "noticias": [
   {
+   "id": "85d21059d3e52fe5",
+   "titulo": "El papel clave que juega una mayor fiscalización en el desarrollo minero",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/editorial/noticia/el-papel-clave-que-juega-una-mayor-fiscalizacion-en-el-desarrollo-minero/",
+   "publicado": "2027-01-01T23:30:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "243a50105e7b455d",
+   "titulo": "Seremi de Salud abre cuatro sumarios sanitarios contra Los Bronces por emergencia en el río Mapocho",
+   "medio": "ADN Radio",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkhLUlQxdkhOR0owVXRSaGVvVjJUZW1Ddk81d2NVa1pnS1h2OGVlRWRCR0lhVkh3VUp4dm1SNjI3b2Job1pZOXVnZUVEXzBsM1R1RTQ4UEVvOURXUl9URDN3UHVyTTFlc0dRQU9JNW9KdEhZSHQyMVluT2dMVWdsM0NneW1IWDk0Tlc1LWlNUXBibGQ3SWhZQ3R5WGVfazlSWkJSZHA3alViZG1zeDBnY2hkd0ZZMlRWRWlSRzdmVE1TcTVOQ0phSHhWRGJiY2560gHkAUFVX3lxTE1VNnphS1Z2Q043LW1SdlcwTkFXekpHWkUzVDhDaUxEMG1PYVRwdGxENml6YVdRYmd5UWkwR0E2MFRhZmVwWTJZdFM2UXNSb2dFckhpLTB2TkpCVWpXT0lMb1ZmRUdlY0QwcmtNV1JWQVF5QmdJdVFJOWIwT1NwSFNiVE55QVFlejVJTHJPQmdrTGx2WWl3ZHRibGwwM2d2ak9md090NmZVXzVmS3Z6NFl0blFWYzVHRms5VmpOVTlNX3ZXaFpUVDQycWlfTnhZdGRoeGlLNmhBQThyTGRVLXVCRG9jbw",
+   "publicado": "2027-01-01T22:39:49Z",
+   "categorias": [
+    "salud"
+   ]
+  },
+  {
    "id": "eb1fa74f689db77f",
    "titulo": "De la cordillera a Santo Domingo: zoom a los puntos de monitoreo para evaluar el impacto de la contaminación del Mapocho",
    "medio": "La Tercera",
@@ -179,6 +199,16 @@
    "publicado": "2027-01-01T11:06:18Z",
    "categorias": [
     "internacionales"
+   ]
+  },
+  {
+   "id": "d9c486406fc0d343",
+   "titulo": "Anglo American: el derrame en Chile alerta a la minería argentina",
+   "medio": "el Inversor Energético",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmJySG9MWjBwclRtNHdUeFdaV1IxSURkZWtoOUxaSGdiRnptZE9Iak9ZWjM1bnZiTkhfZ085RkIzZ1RabWE4TzlWaUUxNXRWb2lTYVl2bEk1SkxGZXZWNm40QUhGZXN3RDljQzVNQWVEUS10UkNFbHVWU1NxSEhwQkxLX2s4ajRuY0NLTm9SRUxrUnZ4U3N3cElVcXlNZUE",
+   "publicado": "2027-01-01T10:36:45Z",
+   "categorias": [
+    "otras"
    ]
   },
   {
@@ -14032,6 +14062,18 @@
    "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
    "publicado": "2026-12-23T15:37:13Z",
    "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "ae8ee024fcce231b",
+   "titulo": "La contaminación con manganeso en el Río Mapocho en Chile genera preocupación por efectos en la salud",
+   "medio": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSTJMVFdHd1BPWklCLUUxMHA1XzFjNE1XT2dVaVlPQlVwS0dYV2pHR2JGSWFJY3g4eXZDdHlLUzBGVElycnl1VDR4dzBmU0xYRndEU25UUjRwaTNhc2c",
+   "publicado": "2026-12-23T15:27:12Z",
+   "sitio": "www.examedia.com.ar",
+   "categorias": [
+    "salud",
     "internacionales"
    ]
   },
