@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:32:00-03:00",
+ "actualizado": "2027-01-01T01:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2451,6 +2451,22 @@
      "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/"
     }
    ]
+  },
+  {
+    "id": "2026-12-31-sonami-suspende-anglo",
+    "fecha": "2026-12-31",
+    "hora": null,
+    "titulo": "Sonami suspende temporalmente a Anglo American Sur",
+    "descripcion": "Según La Tercera, el directorio de la Sociedad Nacional de Minería acordó suspender por ahora la participación de la empresa en las actividades del gremio y convocar a su comisión de ética. La decisión se tomó el 28 y se concretó el 31.",
+    "tipo": "empresa",
+    "estado": "confirmado",
+    "fuentes": [
+      {
+        "medio": "La Tercera",
+        "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
+        "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/"
+      }
+    ]
   },
   {
    "id": "2026-12-31-convenio-fiscalia-uchile",

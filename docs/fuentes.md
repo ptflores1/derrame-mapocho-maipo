@@ -679,3 +679,18 @@ Pendiente de revisión:
 
 No se pudo abrir: sanantoniofotos.cl, www.eldinamo.cl, portaluchile.uchile.cl y www.radioagricultura.cl (fuera de la red
 permitida de la sesión) y theclinic.cl (HTTP 403).
+
+## Actualización del 01-01-2027 (01:32 de Chile)
+Agregado, con la nota abierta: suspensión temporal de Anglo American Sur en Sonami (La Tercera; cronología; el día 28 sale
+de "este lunes"). Alimentos, gráficos, línea de tiempo y portada sin cambios: no se encontraron mediciones ni indicaciones
+nuevas.
+
+Pendiente de revisión:
+- Pacto Global Chile habría revocado un reconocimiento a Anglo American y dejado en revisión su participación: varios
+  medios en resultados de búsqueda, con fechas distintas (28 o 29); ninguna nota abrió. No se publicó.
+- Siguen pendientes los puntos anotados el 31 (reporte de aviso 45 horas después, recursos de protección por el Maipo,
+  Armada en la desembocadura, tranque Pérez Caldera, SAG y la indagación de 2024, Corte de San Miguel, "35.000
+  hectáreas", medidas implementadas y disparo del 28).
+
+No se pudo abrir: www.reporteminero.cl, portalinnova.cl y www.elciudadano.com (fuera de la red permitida de la sesión) y
+la nota de df.cl sobre Sonami (HTTP 404, dirección tentativa).
