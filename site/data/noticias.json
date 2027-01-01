@@ -1,6 +1,16 @@
 {
  "noticias": [
   {
+   "id": "e13b08edb7672935",
+   "titulo": "Sonami suspende la participación de Anglo American Sur en el gremio minero por crisis ambiental que generó Los Bronces",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/sonami-suspende-la-participacion-de-anglo-american-sur-en-el-gremio-minero-por-crisis-ambiental-que-genero-los-bronces/",
+   "publicado": "2026-12-31T21:05:43Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "e749c053165c85a3",
    "titulo": "Caso Los Bronces: Fiscalía suma apoyo científico de la Universidad de Chile para investigar contaminación",
    "medio": "El Dínamo",
