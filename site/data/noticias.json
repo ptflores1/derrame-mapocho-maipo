@@ -1,6 +1,16 @@
 {
  "noticias": [
   {
+   "id": "fafa8ff2c20c5bbd",
+   "titulo": "Gobierno elevó a 30 las medidas a Anglo American por emergencia en el río Mapocho",
+   "medio": "Cooperativa",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaGxZTHE1eUE0R21KVHR6cDVlc0dGSXJ5WnFqNlJRN0gyT1o5YjJyREIzcFVqRE9nSDRtUEk1SlQ3YjloM00yOHhTMFdScW1oZm1VblVuWVowOUUzd2tURkRKem0tRWxadWFNeXY2RmRLQXo2aWdlN2MxY2Zack1mZG1fWnNMTzV3X3E5QVFRMElxSlhfTnY4dVZIRFFfZ2QxMU9pZTBhY2dsRDBoX0xFMXR1cHhfWXdBVEI0TEl4SFctbGhmUjBRRjc4cmlvTGxaamw4bnlFdmt4ZldoRG54SzU4NkRyZFVaNVM0MXhKN1AxVEHSAYwBQVVfeXFMT3M3UHdQalVHZXgtT3NPdEVIVXZOcUd4b0tya1U3S2ZhaHpXRk5Kb3drWl9mRkxCY3Q1N0wySXJ0MThaZ0Q3QUVFVHZ5NUdiSlRxLXR5bWRsemNxZDZ3endLVnFUaTZSMU1vaTVZUG5qY0J3VDNnejRydEh1UW5lYVNBeGFtd0tBX2hxNXg",
+   "publicado": "2027-01-02T03:40:00Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
    "id": "85d21059d3e52fe5",
    "titulo": "El papel clave que juega una mayor fiscalización en el desarrollo minero",
    "medio": "La Tercera",
@@ -177,6 +187,27 @@
    "medio": "El Dínamo",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNkxUWE9meHhDQVhCRS1nTG5MbndEV2F1WkljbFpxamlCZUxRWFp1by1IUTctWEl5b3kwR3JDXzZXYkZiSFBHLUhSeWZRYWlYMDJEV1FxaGlqUVo5b1RkVWl2b0YtQm9Lb00xS3Zya3haZEZkN0Y2dk1NVURIejcydkRNUEl4bi1SRVhDMjExd3Nla1ljejY2RE9NcHZDdjN6Ri1HLUoxSUp4T3JRZlcwQktGQXBnbFNndWJmTWU2TVozNVc1ajBfbUNuYW9XcUo3WXhKX3BlQ2xKTHNWUTZvT1hsbG9MR0xFSFhmZk91TlRLQWtJbGFrNmxaNXRZcHFfY1FjcWxUSGtyT29IaUlpWEZR",
    "publicado": "2027-01-01T13:54:27Z",
+   "categorias": [
+    "otras"
+   ]
+  },
+  {
+   "id": "2141c8eb40ae0a25",
+   "titulo": "Minera Anglo American dará US$100 millones de ayuda por derrame tóxico en Chile - Diario El Sureño",
+   "medio": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOcWFjWlpYZl91Vkd3SDRvVVBFNEROS2VJcmV6eG1jTVlSUVEyckluVUNsMUF4MGg0LXYxbEYwcVJrYmtMUmJ1a3ZQZ0lBeVJ1Qjd1OUt0Ym9PdFMwVXc",
+   "publicado": "2027-01-01T13:00:47Z",
+   "sitio": "www.examedia.com.ar",
+   "categorias": [
+    "internacionales"
+   ]
+  },
+  {
+   "id": "ef99435daf324f8d",
+   "titulo": "La Sociedad Nacional de Minería de Chile suspendió a Anglo American y podría expulsarla por la crisis de Los Bronces",
+   "medio": "Minería & Desarrollo",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVGxRcnRTTmVxY2RYeHk1WjdnMGVKZnBiZ094QU5YS0Eycll1MkdpZG1YVzN1OVUzMkd3NXZjQ1VNUlhZUWxqMjA5MU5Tc3hQUDFwUVd4a1lhREpPREF0ZUZ5elpVaC1PdjVQSVBEVVlFbWtmSFpMNDA2Q3p1bU1pd2R5cnFaVWN5WGNBSzhObXFNRU83a1dyeDZ4eUQyUlZNdWhlNW1HaHk2YUdfTExJR2dmM0Z0NFBsNVg2MDA4bGk5N1FZTUVrdy02YWl1ZWxmTzJCbGU0a1UwX0s5WUo4WExFTFBldi13RTFPdU9xX2RleHlXMWdsRllfQVhkVGJZVllxV29xYzfSAY4CQVVfeXFMUHNuOEwwRXROU3ZfR3dsWkhTWjVYb2VCWElDX3QybXRVWWtxbWV6UUozbU5ZeU95QW9VSnoxN1oySlJXNVNIdXlMUFlwdTAxdmJBUk42SDYxZlZmSUNJRTN6cWRYY2J4SWNDc3BfWWZvRGVGT2N4aEo4ODJwUENSMnNDa3VwY01ETjE0SDhLNjFEWF80eVlNQ1ppOEVndTFnNFFRYzBRdXp3WnBYYjNfSnlDY2lUNW1KTDdzWk44bVFiU2FOQTdfd2wwNVh6NjhiT1ZRWlJDSVd2emRnSWxOUFk5anlKWUM5RFRqT3dUemVzYnJDSWJGUWtlTkhUUXpEYnVzSVhsNlBiUkMwcDZ3",
+   "publicado": "2027-01-01T12:21:08Z",
    "categorias": [
     "otras"
    ]
