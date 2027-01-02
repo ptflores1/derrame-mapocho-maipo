@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:32:00-03:00",
+ "actualizado": "2027-01-01T21:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2301,6 +2301,27 @@
      "medio": "BioBioChile",
      "titulo": "Anglo advierte que sedimentos podrían reactivar contaminación en el Mapocho y mapea 62 mil hectáreas",
      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/anglo-advierte-que-sedimentos-podrian-reactivar-contaminacion-en-el-mapocho-y-mapea-62-mil-hectareas.shtml"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-cuarto-sumario",
+   "fecha": "2026-12-29",
+   "hora": null,
+   "titulo": "Salud abre un cuarto sumario sanitario, por salud de los trabajadores",
+   "descripcion": "La Seremi de Salud Metropolitana inició un cuarto sumario contra Los Bronces, relacionado con materias de salud ocupacional; los anteriores son del 26 de noviembre, el 1 y el 19 de diciembre. Lo confirmó el 1 de enero y dijo que seguirá muestreando predios agrícolas.",
+   "tipo": "autoridades",
+   "estado": "confirmado",
+   "fuentes": [
+    {
+     "medio": "La Tercera",
+     "titulo": "Seremi de Salud confirma cuarto sumario sanitario contra Los Bronces",
+     "url": "https://www.latercera.com/nacional/noticia/seremi-de-salud-confirma-cuarto-sumario-sanitario-contra-los-bronces/"
+    },
+    {
+     "medio": "T13",
+     "titulo": "Los Bronces: Seremi de Salud confirma cuatro sumarios sanitarios contra la minera y anuncia nuevas fiscalizaciones",
+     "url": "https://www.t13.cl/noticia/nacional/los-bronces-seremi-salud-confirma-cuatro-sumarios-sanitarios-contra-minera-anun-1-1-2027"
     }
    ]
   },

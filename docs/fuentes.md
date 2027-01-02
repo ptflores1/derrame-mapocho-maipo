@@ -1,5 +1,13 @@
 # Notas de verificación
 
+## Actualización del 01-01-2027 (21:32 de Chile)
+Agregado a la cronología, con las notas abiertas (La Tercera y T13): el cuarto sumario sanitario contra Los Bronces, del 29-12,
+por salud ocupacional. Alimentos, línea de tiempo, gráficos y portada: sin cambios. No se encontraron otras novedades.
+
+Pendiente de revisión:
+- Manifestante herida en la protesta del 28-12: hay versiones opuestas sobre el origen de la lesión y sobre la actuación de
+  Carabineros (La Tercera, abierta). Toca a personas y sigue en investigación; no se publicó.
+
 ## Actualización del 01-01-2027 (13:32 de Chile)
 Agregado, con las notas abiertas (Chilevisión y Diario Financiero): balance del 1-01 (manganeso 0,416 mg/L en San Enrique,
 18 de 30 medidas, sin nuevas descargas, cuatro sumarios sanitarios según Diario Financiero); cronología y gráficos.
