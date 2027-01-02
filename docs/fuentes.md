@@ -729,3 +729,17 @@ Pendiente de revisión:
 
 No se pudo abrir: reportediario.cl y biobiochile.cl sin "www" (fuera de la red permitida de la sesión) y theclinic.cl
 (HTTP 403).
+
+## Actualización del 02-01-2027 (01:32 de Chile)
+Agregado, con la nota abierta: detalle de las estaciones del plan de monitoreo ambiental (La Tercera, 1 de enero;
+complementa la entrada del 29 en la cronología). Alimentos, gráficos, línea de tiempo y portada sin cambios: no se
+encontraron indicaciones, mediciones ni actuaciones nuevas desde las 21:32.
+
+Pendiente de revisión:
+- Mujer herida en la marcha del 28: La Tercera (1, abierta) informa antecedentes que ubicarían a la persona en una
+  barricada y que Carabineros revisa el uso de escopetas antidisturbios; sin conclusión de la Fiscalía. No se publicó.
+- Siguen pendientes los puntos anotados antes (reporte de aviso 45 horas después, recursos de protección por el Maipo,
+  Pacto Global, Armada en la desembocadura, tranque Pérez Caldera según minuta del 24, SAG y la indagación de 2024, Corte
+  de San Miguel, "35.000 hectáreas" y medidas implementadas).
+
+No se pudo abrir: eldesconcierto.cl (fuera de la red permitida de la sesión).

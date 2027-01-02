@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:32:00-03:00",
+ "actualizado": "2027-01-02T01:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2156,7 +2156,7 @@
    "fecha": "2026-12-29",
    "hora": null,
    "titulo": "Medio Ambiente prevé un primer informe del daño a fines de marzo",
-   "descripcion": "La ministra Francisca Toledo informó que ya comenzó el monitoreo de agua y de flora y fauna en las cuencas del Mapocho y del Maipo, con un equipo asesor y un sitio web para recibir mediciones. Las medidas de reparación se definirán según los resultados.",
+   "descripcion": "La ministra Francisca Toledo informó que ya comenzó el monitoreo de agua y de flora y fauna en las cuencas del Mapocho y del Maipo, con un equipo asesor y un sitio web para recibir mediciones. Las medidas de reparación se definirán según los resultados. Según La Tercera, que detalló el plan el 1 de enero, los puntos van desde el río San Francisco hasta Santo Domingo: 137 estaciones de Agricultura (bocatomas de riego y suelos cultivados), 31 de Sernapesca, 16 de la DGA, 11 de Medio Ambiente y 2 de Directemar.",
    "tipo": "autoridades",
    "estado": "confirmado",
    "fuentes": [
@@ -2164,6 +2164,11 @@
      "medio": "La Tercera",
      "titulo": "Toledo anuncia que esperan tener hacia finales de marzo un informe con el daño ambiental tras derrames ácidos de Los Bronces",
      "url": "https://www.latercera.com/nacional/noticia/toledo-anuncia-que-esperan-tener-hacia-finales-de-marzo-un-informe-con-el-dano-ambiental-tras-derrames-acidos-de-los-bronces/"
+    },
+    {
+     "medio": "La Tercera",
+     "titulo": "De la cordillera a Santo Domingo: zoom a los puntos de monitoreo para evaluar el impacto de la contaminación del Mapocho",
+     "url": "https://www.latercera.com/nacional/noticia/de-la-cordillera-a-santo-domingo-zoom-a-los-puntos-de-monitoreo-para-evaluar-el-impacto-de-la-contaminacion-del-mapocho/"
     }
    ]
   },
