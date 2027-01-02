@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T01:32:00-03:00",
+ "actualizado": "2027-01-02T05:32:00-03:00",
  "eventos": [
   {
    "id": "2019-01-01-rebalse-rio-colina",
@@ -2610,7 +2610,7 @@
    "fecha": "2027-01-01",
    "hora": null,
    "titulo": "El Gobierno reporta 0,416 mg/L en San Enrique y 18 de 30 medidas terminadas",
-   "descripcion": "El ministro Daniel Mas informó que no hay nuevas descargas al estero San Francisco y que el caudal del estero subió por los deshielos. Según Diario Financiero, el manganeso lleva seis días bajo el umbral de 0,6 mg/L para captar agua potable, el número de exigencias a la empresa ha ido aumentando y la Seremi de Salud mantiene cuatro sumarios abiertos. Según La Tercera, el ministro dijo que se vive el máximo de los deshielos, antes de lo previsto, y que la situación está controlada: las piscinas de la mina están cerca del 52 % y desde el tranque Pérez Caldera se extraen unos 30 litros por segundo de solución ácida, cuando la meta es llegar a 100.",
+   "descripcion": "El ministro Daniel Mas informó que no hay nuevas descargas al estero San Francisco y que el caudal del estero subió por los deshielos. Según Diario Financiero, el manganeso lleva seis días bajo el umbral de 0,6 mg/L para captar agua potable, el número de exigencias a la empresa ha ido aumentando y la Seremi de Salud mantiene cuatro sumarios abiertos. Según La Tercera, el ministro dijo que se vive el máximo de los deshielos, antes de lo previsto, y que la situación está controlada: las piscinas de la mina están cerca del 52 % y desde el tranque Pérez Caldera se extraen unos 30 litros por segundo de solución ácida, cuando la meta es llegar a 100. Según Cooperativa, el Gobierno señaló además que no se han detectado casos de intoxicación aguda por metales vinculados a esta emergencia.",
    "tipo": "agua",
    "estado": "confirmado",
    "fuentes": [
@@ -2628,6 +2628,11 @@
      "medio": "La Tercera",
      "titulo": "Los Bronces: gobierno ve cada vez menos probable un racionamiento de agua y asegura que deshielos están bajo control",
      "url": "https://www.latercera.com/nacional/noticia/ministro-mas-destaca-avances-en-la-contencion-de-la-crisis-de-los-bronces-y-asegura-que-no-se-han-registrado-nuevos-derrames/"
+    },
+    {
+     "medio": "Cooperativa",
+     "titulo": "Gobierno elevó a 30 las medidas a Anglo American por emergencia en el río Mapocho",
+     "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-elevo-a-30-las-medidas-a-anglo-american-por-emergencia-en-el/2027-01-02/003736.html"
     }
    ]
   }

@@ -743,3 +743,14 @@ Pendiente de revisión:
   de San Miguel, "35.000 hectáreas" y medidas implementadas).
 
 No se pudo abrir: eldesconcierto.cl (fuera de la red permitida de la sesión).
+
+## Actualización del 02-01-2027 (05:32 de Chile)
+Agregado, con la nota abierta (Cooperativa, 2 de enero): según el Gobierno, no se han detectado casos de intoxicación aguda
+por metales vinculados a la emergencia (complementa el balance del 1 en la cronología). Alimentos, gráficos, línea de
+tiempo y portada sin cambios: no se encontraron indicaciones, mediciones ni actuaciones nuevas desde la 01:32.
+
+Pendiente de revisión: siguen los puntos anotados antes (mujer herida en la marcha del 28, reporte de aviso 45 horas
+después, recursos de protección por el Maipo, Pacto Global, Armada en la desembocadura, tranque Pérez Caldera según minuta
+del 24, SAG y la indagación de 2024, Corte de San Miguel, "35.000 hectáreas" y medidas implementadas).
+
+No se pudo abrir: duplos.cl (fuera de la red permitida de la sesión) y theclinic.cl (HTTP 403).
